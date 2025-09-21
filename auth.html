@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>MahalluConnect - Registration</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&amp;display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#a7c957",
+                        "primary-foreground": "#ffffff",
+                        background: "#ffffff",
+                        "background-dark": "#0a100c",
+                        "card-light": "rgba(255, 255, 255, 0.8)",
+                        "card-dark": "rgba(10, 16, 12, 0.5)",
+                        "border-light": "rgba(0, 0, 0, 0.1)",
+                        "border-dark": "rgba(255, 255, 255, 0.2)",
+                        "text-light": "#0a100c",
+                        "text-dark": "#e9f5db",
+                        "text-muted-light": "rgba(10, 16, 12, 0.5)",
+                        "text-muted-dark": "rgba(233, 245, 219, 0.6)",
+                    },
+                    fontFamily: {
+                        sora: ["Sora", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.75rem",
+                        lg: "1rem",
+                        xl: "1.5rem",
+                        full: "9999px",
+                    },
+                    boxShadow: {
+                        "glow-primary": "0 0 20px 5px rgba(167, 201, 87, 0.5)",
+                    },
+                    backdropBlur: {
+                        xl: "20px",
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        body {
+            font-family: "Sora", sans-serif;
+        }
+
+        .glassmorphism {
+            background: var(--card-bg);
+            -webkit-backdrop-filter: blur(20px);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--border-color);
+        }
+    </style>
+</head>
+
+<body class="bg-background text-text-light font-sora">
+    <div class="relative min-h-screen w-full overflow-x-hidden">
+        <div class="absolute inset-0 z-[-1]"></div>
+        <header class="sticky top-0 z-50">
+            <nav class="glassmorphism [--card-bg:theme(colors.card-light)] [--border-color:theme(colors.border-light)]">
+                <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                    <div class="flex h-20 items-center justify-between">
+                        <div class="flex items-center gap-4">
+                            <div class="h-8 w-8 text-primary">
+                                <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                    <path clip-rule="evenodd"
+                                        d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z"
+                                        fill="currentColor" fill-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <h1 class="text-xl font-bold">MahalluConnect</h1>
+                        </div>
+                        <div class="hidden items-center gap-2 lg:flex">
+                            <a class="text-sm font-medium text-text-light hover:text-primary transition-colors px-3 py-2 rounded-md" href="./homepage.html">Home</a>
+                            <div class="relative group">
+                                <button class="text-sm font-medium text-text-light hover:text-primary transition-colors px-3 py-2 rounded-md flex items-center">
+                                    <span>About Us</span>
+                                    <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                </button>
+                                <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Federation (SMF)</a>
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Vision & Mission</a>
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Leadership Team</a>
+                                </div>
+                            </div>
+                            <div class="relative group">
+                                <button class="text-sm font-medium text-text-light hover:text-primary transition-colors px-3 py-2 rounded-md flex items-center">
+                                    <span>Services</span>
+                                    <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                </button>
+                                <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Community Support</a>
+                                    <a href="./communityIssues.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Issues & Fatwas Hub</a>
+                                    <a href="./MuslimAppeal.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Muslim Appeal</a>
+                                    <a href="./aashwas.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Aashwas (Counselling)</a>
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Mahallu Help Desk</a>
+                                </div>
+                            </div>
+                            <div class="relative group">
+                                <button class="text-sm font-medium text-text-light hover:text-primary transition-colors px-3 py-2 rounded-md flex items-center">
+                                    <span>Education</span>
+                                    <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                </button>
+                                <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-56 z-10">
+                                    <a href="./educatinalHub.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Courses & Learning Hub</a>
+                                    <a href="./CampaignAntiDrug.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Campaign Against Drug Addiction</a>
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Career Guidance</a>
+                                </div>
+                            </div>
+                            <a class="text-sm font-medium text-text-light hover:text-primary transition-colors px-3 py-2 rounded-md" href="./sundookAndZakath.html">Financial</a>
+                            <a class="text-sm font-medium text-text-light hover:text-primary transition-colors px-3 py-2 rounded-md" href="./mahallDetails.html">Mahall Finder</a>
+                            <a class="text-sm font-medium text-text-light hover:text-primary transition-colors px-3 py-2 rounded-md" href="./SquadVisitor.html">Community</a>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <button
+                                class="rounded-lg bg-primary px-5 py-2.5 text-sm font-bold text-primary-foreground shadow-lg shadow-primary/20 transition-all hover:bg-primary/90 hover:shadow-primary/40 focus:outline-none focus:ring-4 focus:ring-primary/50">Login / Register</button>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main class="flex min-h-[calc(100vh-80px)] items-center justify-center py-16 px-4">
+            <div class="w-full max-w-2xl">
+                <div
+                    class="glassmorphism [--card-bg:theme(colors.card-light)] [--border-color:theme(colors.border-light)] w-full rounded-xl p-8 md:p-12 shadow-2xl shadow-primary/5">
+                    <div class="text-center">
+                        <h2 class="text-3xl font-bold tracking-tight text-text-light sm:text-4xl">Create Your Account
+                        </h2>
+                        <p class="mt-3 text-text-muted-light">Join our community and stay connected.</p>
+                    </div>
+                    <div class="mt-10">
+                        <div class="relative mb-6">
+                            <div aria-hidden="true" class="absolute inset-0 flex items-center">
+                                <div class="w-full border-t border-border-light"></div>
+                            </div>
+                            <div class="relative flex justify-center">
+                                <span class="bg-card-light px-2 text-sm font-medium text-text-muted-light">Step 1:
+                                    Account Details</span>
+                            </div>
+                        </div>
+                        <form action="#" class="space-y-6" method="POST">
+                            <div>
+                                <label class="block text-sm font-semibold leading-6 text-text-light" for="email">Google
+                                    Mail</label>
+                                <div class="mt-2">
+                                    <input autocomplete="email"
+                                        class="form-input block w-full rounded-lg border-0 bg-gray-100/80 p-4 text-text-light placeholder:text-text-muted-light shadow-sm ring-1 ring-inset ring-border-light focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6"
+                                        id="email" name="email" placeholder="you@example.com" required=""
+                                        type="email" />
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold leading-6 text-text-light"
+                                    for="password">Password</label>
+                                <div class="mt-2">
+                                    <input autocomplete="new-password"
+                                        class="form-input block w-full rounded-lg border-0 bg-gray-100/80 p-4 text-text-light placeholder:text-text-muted-light shadow-sm ring-1 ring-inset ring-border-light focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6"
+                                        id="password" name="password" placeholder="••••••••" required=""
+                                        type="password" />
+                                </div>
+                            </div>
+                            <div class="relative pt-6">
+                                <div aria-hidden="true" class="absolute inset-0 flex items-center">
+                                    <div class="w-full border-t border-border-light"></div>
+                                </div>
+                                <div class="relative flex justify-center">
+                                    <span class="bg-card-light px-2 text-sm font-medium text-text-muted-light">Step 2:
+                                        Authentication</span>
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold leading-6 text-text-light"
+                                    for="aadhaar">Aadhaar Card Number</label>
+                                <div class="mt-2">
+                                    <input
+                                        class="form-input block w-full rounded-lg border-0 bg-gray-100/80 p-4 text-text-light placeholder:text-text-muted-light shadow-sm ring-1 ring-inset ring-border-light focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6"
+                                        id="aadhaar" name="aadhaar" placeholder="XXXX XXXX XXXX" required=""
+                                        type="text" />
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold leading-6 text-text-light"
+                                    for="ration-card">Ration Card Number</label>
+                                <div class="mt-2">
+                                    <input
+                                        class="form-input block w-full rounded-lg border-0 bg-gray-100/80 p-4 text-text-light placeholder:text-text-muted-light shadow-sm ring-1 ring-inset ring-border-light focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6"
+                                        id="ration-card" name="ration-card" placeholder="Enter your Ration Card number"
+                                        required="" type="text" />
+                                </div>
+                            </div>
+                            <div class="pt-6">
+                                <button
+                                    class="flex w-full justify-center rounded-lg bg-primary px-3 py-4 text-base font-bold text-primary-foreground shadow-lg shadow-primary/30 transition-all hover:bg-primary/90 hover:shadow-primary/40 focus:outline-none focus:ring-4 focus:ring-primary/50"
+                                    type="submit">
+                                    Register
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>

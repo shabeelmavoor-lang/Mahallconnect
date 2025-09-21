@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>MahalluConnect - Registration Services</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <style type="text/tailwindcss">
+        :root {
+          --brand-primary: #2c6e49;
+          --brand-background: #e9f5db;
+          --brand-primary-light: #4c9a6e;
+          --brand-primary-dark: #1a4a2f;
+          --brand-background-light: #f4faed;
+          --brand-background-dark: #d3eac2;
+        }
+        body {
+          font-family: 'Sora', sans-serif;
+          background-color: var(--brand-background);
+          color: #1a202c;
+        }
+        .glassmorphism {
+          background: rgba(255, 255, 255, 0.2);
+          -webkit-backdrop-filter: blur(10px);
+          backdrop-filter: blur(10px);
+          border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .bg-gradient-brand {
+            background-image: linear-gradient(to right, var(--brand-primary), var(--brand-primary-light));
+        }
+        .text-brand-primary {
+          color: var(--brand-primary);
+        }
+      </style>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+
+<body class="bg-[var(--brand-background)]">
+    <div class="flex flex-col min-h-screen">
+        <header class="sticky top-0 z-50 bg-white shadow-sm">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-20">
+                    <div class="flex items-center gap-4">
+                        <div class="text-[var(--brand-primary)] size-10">
+                            <svg class="size-full" fill="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M12 2L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-3zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V13H5V6.3l7-3.11v10.8z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h1 class="text-3xl font-bold text-[var(--brand-primary)]">MahalluConnect</h1>
+                    </div>
+                    <nav class="hidden md:flex items-center gap-2 text-base font-medium">
+                        <a class="text-gray-700 hover:text-[var(--brand-primary)] transition-colors px-3 py-2 rounded-md" href="./homepage.html">Home</a>
+                        <div class="relative group">
+                            <button class="text-gray-700 hover:text-[var(--brand-primary)] transition-colors px-3 py-2 rounded-md flex items-center">
+                                <span>About Us</span>
+                                <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Federation (SMF)</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Vision & Mission</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Leadership Team</a>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="text-gray-700 hover:text-[var(--brand-primary)] transition-colors px-3 py-2 rounded-md flex items-center">
+                                <span>Services</span>
+                                <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Community Support</a>
+                                <a href="./communityIssues.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Issues & Fatwas Hub</a>
+                                <a href="./MuslimAppeal.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Muslim Appeal</a>
+                                <a href="./aashwas.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Aashwas (Counselling)</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Mahallu Help Desk</a>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="text-gray-700 hover:text-[var(--brand-primary)] transition-colors px-3 py-2 rounded-md flex items-center">
+                                <span>Education</span>
+                                <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-56 z-10">
+                                <a href="./educatinalHub.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Courses & Learning Hub</a>
+                                <a href="./CampaignAntiDrug.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Campaign Against Drug Addiction</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Career Guidance</a>
+                            </div>
+                        </div>
+                        <a class="text-gray-700 hover:text-[var(--brand-primary)] transition-colors px-3 py-2 rounded-md" href="./sundookAndZakath.html">Financial</a>
+                        <a class="text-gray-700 hover:text-[var(--brand-primary)] transition-colors px-3 py-2 rounded-md" href="./mahallDetails.html">Mahall Finder</a>
+                        <a class="text-gray-700 hover:text-[var(--brand-primary)] transition-colors px-3 py-2 rounded-md" href="./SquadVisitor.html">Community</a>
+                    </nav>
+                    <div class="flex items-center gap-4">
+                        <div class="size-12 rounded-full bg-cover bg-center border-2 border-white"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDVFPA0nh-EXx-G9zStbcJDCrxnOY53g9TJpCqpZwDKlFMojTwR6FH9iD9rBdzjpm9S_fxZGb8poRg3Mo1Suwxe9fBlCnDJ08OZYXTc_L1c1SKqv33oSygKGooueebi6jkANWUUMdt-9EJFNlMoiX86nIaCko2sRGp_oGei3o2Lg9U0pmAsASQbHOFV5vx4EHPgrSQecKTz1lH_gxst2d5q1FeXK5qNbXr25N866ScWdxGin18BYFCSWPJWbyQzYk36RUSoY4SIW2W1");'>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-24">
+            <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-2xl p-16">
+                <div class="text-center mb-16">
+                    <h2 class="text-7xl font-extrabold tracking-tight text-[var(--brand-primary)]">Registration</h2>
+                    <p class="mt-6 text-2xl text-gray-600">Securely register Waqf properties and new Mahall units.</p>
+                </div>
+                <div class="space-y-12">
+                    <div class="border-b border-gray-200 pb-12">
+                        <h3 class="text-5xl font-bold text-[var(--brand-primary-dark)] mb-6">Waqf Property Registration
+                        </h3>
+                        <p class="text-xl text-gray-700 mb-8">Ensure the legal recognition and protection of community
+                            Waqf properties. This module requires detailed information about the property, its purpose,
+                            and management structure.</p>
+                        <div class="grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-6">
+                            <div class="sm:col-span-3">
+                                <label for="waqf-name" class="block text-xl font-semibold text-gray-900">Waqf Property
+                                    Name</label>
+                                <div class="mt-2">
+                                    <input type="text" name="waqf-name" id="waqf-name" autocomplete="given-name"
+                                        class="block w-full rounded-md border-0 py-4 px-4 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-[var(--brand-primary-light)] sm:text-xl" />
+                                </div>
+                            </div>
+                            <div class="sm:col-span-3">
+                                <label for="waqf-address" class="block text-xl font-semibold text-gray-900">Property
+                                    Address</label>
+                                <div class="mt-2">
+                                    <input type="text" name="waqf-address" id="waqf-address" autocomplete="family-name"
+                                        class="block w-full rounded-md border-0 py-4 px-4 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-[var(--brand-primary-light)] sm:text-xl" />
+                                </div>
+                            </div>
+                            <div class="sm:col-span-6">
+                                <label for="waqf-description"
+                                    class="block text-xl font-semibold text-gray-900">Description & Purpose</label>
+                                <div class="mt-2">
+                                    <textarea id="waqf-description" name="waqf-description" rows="4"
+                                        class="block w-full rounded-md border-0 py-4 px-4 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-[var(--brand-primary-light)] sm:text-xl sm:leading-6"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-12 text-right">
+                            <button
+                                class="bg-gradient-brand text-white font-bold py-4 px-10 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[var(--brand-primary-light)] text-xl">
+                                Register Waqf Property
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="pb-12">
+                        <h3 class="text-5xl font-bold text-[var(--brand-primary-dark)] mb-6">New Mahall Unit
+                            Registration</h3>
+                        <p class="text-xl text-gray-700 mb-8">Onboard a new Mahall unit to the central system. Submit
+                            details about the unit's structure, leadership, and operational guidelines.</p>
+                        <div class="grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-6">
+                            <div class="sm:col-span-3">
+                                <label for="mahall-name" class="block text-xl font-semibold text-gray-900">Mahall Unit
+                                    Name</label>
+                                <div class="mt-2">
+                                    <input type="text" name="mahall-name" id="mahall-name" autocomplete="given-name"
+                                        class="block w-full rounded-md border-0 py-4 px-4 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-[var(--brand-primary-light)] sm:text-xl" />
+                                </div>
+                            </div>
+                            <div class="sm:col-span-3">
+                                <label for="mahall-location"
+                                    class="block text-xl font-semibold text-gray-900">Location</label>
+                                <div class="mt-2">
+                                    <input type="text" name="mahall-location" id="mahall-location"
+                                        autocomplete="family-name"
+                                        class="block w-full rounded-md border-0 py-4 px-4 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-[var(--brand-primary-light)] sm:text-xl" />
+                                </div>
+                            </div>
+                            <div class="sm:col-span-3">
+                                <label for="mahall-leader" class="block text-xl font-semibold text-gray-900">Unit Leader
+                                    Name</label>
+                                <div class="mt-2">
+                                    <input type="text" name="mahall-leader" id="mahall-leader" autocomplete="email"
+                                        class="block w-full rounded-md border-0 py-4 px-4 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-[var(--brand-primary-light)] sm:text-xl" />
+                                </div>
+                            </div>
+                            <div class="sm:col-span-3">
+                                <label for="mahall-contact" class="block text-xl font-semibold text-gray-900">Contact
+                                    Number</label>
+                                <div class="mt-2">
+                                    <input type="text" name="mahall-contact" id="mahall-contact" autocomplete="tel"
+                                        class="block w-full rounded-md border-0 py-4 px-4 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-[var(--brand-primary-light)] sm:text-xl" />
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-12 text-right">
+                            <button
+                                class="bg-gradient-brand text-white font-bold py-4 px-10 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[var(--brand-primary-light)] text-xl">
+                                Register New Mahall
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer class="mt-auto py-8 text-center text-gray-600 text-lg">
+            <p>Need assistance? <a href="mailto:support@mahalluconnect.com"
+                    class="font-semibold text-brand-primary hover:underline">support@mahalluconnect.com</a> or call <a
+                    href="tel:555-123-4567" class="font-semibold text-brand-primary hover:underline">(555) 123-4567</a>.
+            </p>
+        </footer>
+    </div>
+</body>
+
+</html>

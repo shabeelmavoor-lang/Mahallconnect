@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>MahalluConnect - Admin Dashboard</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <style type="text/tailwindcss">
+        :root {
+      --brand-primary: #a7c957;
+      --brand-background: #ffffff;
+      --brand-primary-light: #c5dd93;
+      --brand-primary-dark: #82a046;
+      --brand-text-primary: #1e293b;
+      --brand-text-secondary: #475569;
+      --brand-surface: #f8fafc;
+      --brand-border: #e2e8f0;
+    }
+    body {
+      font-family: 'Sora', sans-serif;
+      background-color: var(--brand-background);
+      color: var(--brand-text-primary);
+    }
+    .glassmorphism {
+      background: rgba(248, 250, 252, 0.7);
+      -webkit-backdrop-filter: blur(10px);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--brand-border);
+    }
+    .text-brand-primary {
+      color: var(--brand-primary);
+    }
+  </style>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+
+<body class="bg-[var(--brand-background)]">
+    <div class="flex flex-col min-h-screen">
+        <header class="sticky top-0 z-50 glassmorphism">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-20">
+                    <div class="flex items-center gap-4">
+                        <div class="text-[var(--brand-primary)] size-10">
+                            <svg class="size-full" fill="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M12 2L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-3zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V13H5V6.3l7-3.11v10.8z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h1 class="text-2xl font-bold text-brand-primary">MahalluConnect</h1>
+                    </div>
+                    <nav class="hidden md:flex items-center gap-2 text-base font-medium">
+                        <a class="text-[var(--brand-text-secondary)] hover:text-[var(--brand-primary)] transition-colors px-3 py-2 rounded-md" href="./homepage.html">Home</a>
+                        <div class="relative group">
+                            <button class="text-[var(--brand-text-secondary)] hover:text-[var(--brand-primary)] transition-colors px-3 py-2 rounded-md flex items-center">
+                                <span>About Us</span>
+                                <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Federation (SMF)</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Vision & Mission</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Leadership Team</a>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="text-[var(--brand-text-secondary)] hover:text-[var(--brand-primary)] transition-colors px-3 py-2 rounded-md flex items-center">
+                                <span>Services</span>
+                                <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Community Support</a>
+                                <a href="./communityIssues.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Issues & Fatwas Hub</a>
+                                <a href="./MuslimAppeal.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Muslim Appeal</a>
+                                <a href="./aashwas.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Aashwas (Counselling)</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Mahallu Help Desk</a>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="text-[var(--brand-text-secondary)] hover:text-[var(--brand-primary)] transition-colors px-3 py-2 rounded-md flex items-center">
+                                <span>Education</span>
+                                <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-56 z-10">
+                                <a href="./educatinalHub.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Courses & Learning Hub</a>
+                                <a href="./CampaignAntiDrug.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Campaign Against Drug Addiction</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Career Guidance</a>
+                            </div>
+                        </div>
+                        <a class="text-[var(--brand-text-secondary)] hover:text-[var(--brand-primary)] transition-colors px-3 py-2 rounded-md" href="./sundookAndZakath.html">Financial</a>
+                        <a class="text-[var(--brand-text-secondary)] hover:text-[var(--brand-primary)] transition-colors px-3 py-2 rounded-md" href="./mahallDetails.html">Mahall Finder</a>
+                        <a class="text-[var(--brand-text-secondary)] hover:text-[var(--brand-primary)] transition-colors px-3 py-2 rounded-md" href="./SquadVisitor.html">Community</a>
+                    </nav>
+                    <div class="flex items-center gap-4">
+                        <button
+                            class="p-2 rounded-full text-[var(--brand-text-secondary)] hover:text-[var(--brand-primary)] hover:bg-gray-100/50 transition-colors">
+                            <span class="material-symbols-outlined">notifications</span>
+                        </button>
+                        <div class="size-12 rounded-full bg-cover bg-center border-2 border-[var(--brand-primary-light)]"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDVFPA0nh-EXx-G9zStbcJDCrxnOY53g9TJpCqpZwDKlFMojTwR6FH9iD9rBdzjpm9S_fxZGb8poRg3Mo1Suwxe9fBlCnDJ08OZYXTc_L1c1SKqv33oSygKGooueebi6jkANWUUMdt-9EJFNlMoiX86nIaCko2sRGp_oGei3o2Lg9U0pmAsASQbHOFV5vx4EHPgrSQecKTz1lH_gxst2d5q1FeXK5qNbXr25N866ScWdxGin18BYFCSWPJWbyQzYk36RUSoY4SIW2W1");'>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="flex flex-col lg:flex-row gap-12">
+                <aside class="lg:w-1/3 xl:w-1/4">
+                    <div class="glassmorphism rounded-2xl shadow-lg p-6 sticky top-28">
+                        <h3 class="text-2xl font-bold text-[var(--brand-text-primary)] mb-6">Admin Dashboard</h3>
+                        <div class="space-y-4">
+                            <div
+                                class="flex items-center justify-between p-4 rounded-lg bg-[var(--brand-surface)] border border-[var(--brand-border)]">
+                                <div>
+                                    <p class="text-sm text-[var(--brand-text-secondary)]">Total Pending</p>
+                                    <p class="text-3xl font-bold text-[var(--brand-primary-dark)]">12</p>
+                                </div>
+                                <span
+                                    class="material-symbols-outlined text-4xl text-[var(--brand-primary-light)]">pending_actions</span>
+                            </div>
+                            <div
+                                class="flex items-center justify-between p-4 rounded-lg bg-[var(--brand-surface)] border border-[var(--brand-border)]">
+                                <div>
+                                    <p class="text-sm text-[var(--brand-text-secondary)]">Approved</p>
+                                    <p class="text-3xl font-bold text-[var(--brand-primary)]">45</p>
+                                </div>
+                                <span
+                                    class="material-symbols-outlined text-4xl text-[var(--brand-primary)]">check_circle</span>
+                            </div>
+                            <div
+                                class="flex items-center justify-between p-4 rounded-lg bg-[var(--brand-surface)] border border-[var(--brand-border)]">
+                                <div>
+                                    <p class="text-sm text-[var(--brand-text-secondary)]">Rejected</p>
+                                    <p class="text-3xl font-bold text-red-500">3</p>
+                                </div>
+                                <span class="material-symbols-outlined text-4xl text-red-400">cancel</span>
+                            </div>
+                        </div>
+                        <h4 class="text-xl font-semibold text-[var(--brand-text-primary)] mt-8 mb-4">Recent Activity
+                        </h4>
+                        <div class="space-y-3 text-sm">
+                            <div
+                                class="flex justify-between items-center p-3 rounded-md bg-[var(--brand-surface)] border border-[var(--brand-border)]">
+                                <p class="font-medium text-[var(--brand-text-secondary)]">Waqf ID: #58921</p>
+                                <span
+                                    class="px-2 py-1 text-xs font-semibold text-yellow-800 bg-yellow-100 rounded-full">Pending</span>
+                            </div>
+                            <div
+                                class="flex justify-between items-center p-3 rounded-md bg-[var(--brand-surface)] border border-[var(--brand-border)]">
+                                <p class="font-medium text-[var(--brand-text-secondary)]">Mahall ID: #78345</p>
+                                <span
+                                    class="px-2 py-1 text-xs font-semibold text-green-800 bg-green-100 rounded-full">Approved</span>
+                            </div>
+                            <div
+                                class="flex justify-between items-center p-3 rounded-md bg-[var(--brand-surface)] border border-[var(--brand-border)]">
+                                <p class="font-medium text-[var(--brand-text-secondary)]">Waqf ID: #58920</p>
+                                <span
+                                    class="px-2 py-1 text-xs font-semibold text-red-800 bg-red-100 rounded-full">Rejected</span>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+                <div class="lg:w-2/3 xl:w-3/4">
+                    <div class="mb-12">
+                        <h2 class="text-4xl font-bold tracking-tight text-brand-primary sm:text-5xl">Registration
+                            Management</h2>
+                        <p class="mt-4 text-lg text-[var(--brand-text-secondary)]">Register new Waqf properties and
+                            Mahall units, and manage existing submissions.</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                        <div class="glassmorphism rounded-2xl shadow-lg overflow-hidden group">
+                            <div class="p-8">
+                                <div class="flex items-start gap-6">
+                                    <div
+                                        class="flex-shrink-0 bg-[var(--brand-primary)] text-white p-4 rounded-xl shadow-md">
+                                        <span class="material-symbols-outlined text-4xl">holiday_village</span>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-2xl font-bold text-[var(--brand-text-primary)]">Waqf Property
+                                            Registration</h3>
+                                        <p class="mt-3 text-[var(--brand-text-secondary)]">Register a new Waqf property.
+                                            Provide details for legal recognition.</p>
+                                    </div>
+                                </div>
+                                <div class="mt-8 text-right">
+                                    <button
+                                        class="bg-[var(--brand-primary)] text-white font-semibold py-3 px-6 rounded-lg shadow-md hover:bg-[var(--brand-primary-dark)] transition-all duration-300 transform hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[var(--brand-primary-light)]">
+                                        Register New Waqf
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="glassmorphism rounded-2xl shadow-lg overflow-hidden group">
+                            <div class="p-8">
+                                <div class="flex items-start gap-6">
+                                    <div
+                                        class="flex-shrink-0 bg-[var(--brand-primary)] text-white p-4 rounded-xl shadow-md">
+                                        <span class="material-symbols-outlined text-4xl">groups</span>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-2xl font-bold text-[var(--brand-text-primary)]">New Mahall Unit
+                                            Registration</h3>
+                                        <p class="mt-3 text-[var(--brand-text-secondary)]">Onboard a new Mahall unit
+                                            into the central system.</p>
+                                    </div>
+                                </div>
+                                <div class="mt-8 text-right">
+                                    <button
+                                        class="bg-[var(--brand-primary)] text-white font-semibold py-3 px-6 rounded-lg shadow-md hover:bg-[var(--brand-primary-dark)] transition-all duration-300 transform hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[var(--brand-primary-light)]">
+                                        Register New Mahall
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="glassmorphism rounded-2xl shadow-lg p-8">
+                        <h3 class="text-2xl font-bold text-[var(--brand-text-primary)] mb-6">All Registrations</h3>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left">
+                                <thead>
+                                    <tr class="border-b-2 border-[var(--brand-border)]">
+                                        <th class="p-4 font-semibold text-[var(--brand-text-primary)]">Registration ID
+                                        </th>
+                                        <th class="p-4 font-semibold text-[var(--brand-text-primary)]">Type</th>
+                                        <th class="p-4 font-semibold text-[var(--brand-text-primary)]">Submission Date
+                                        </th>
+                                        <th class="p-4 font-semibold text-[var(--brand-text-primary)]">Status</th>
+                                        <th class="p-4 font-semibold text-[var(--brand-text-primary)]">Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr
+                                        class="border-b border-[var(--brand-border)] hover:bg-[var(--brand-surface)]/80">
+                                        <td class="p-4 text-[var(--brand-text-secondary)]">#58921</td>
+                                        <td class="p-4 text-[var(--brand-text-secondary)]">Waqf Property</td>
+                                        <td class="p-4 text-[var(--brand-text-secondary)]">2023-10-26</td>
+                                        <td class="p-4"><span
+                                                class="px-2 py-1 text-xs font-semibold text-yellow-800 bg-yellow-100 rounded-full">Pending</span>
+                                        </td>
+                                        <td class="p-4"><a
+                                                class="font-semibold text-[var(--brand-primary)] hover:underline"
+                                                href="#">View</a></td>
+                                    </tr>
+                                    <tr
+                                        class="border-b border-[var(--brand-border)] hover:bg-[var(--brand-surface)]/80">
+                                        <td class="p-4 text-[var(--brand-text-secondary)]">#78345</td>
+                                        <td class="p-4 text-[var(--brand-text-secondary)]">Mahall Unit</td>
+                                        <td class="p-4 text-[var(--brand-text-secondary)]">2023-10-25</td>
+                                        <td class="p-4"><span
+                                                class="px-2 py-1 text-xs font-semibold text-green-800 bg-green-100 rounded-full">Approved</span>
+                                        </td>
+                                        <td class="p-4"><a
+                                                class="font-semibold text-[var(--brand-primary)] hover:underline"
+                                                href="#">View</a></td>
+                                    </tr>
+                                    <tr
+                                        class="border-b border-[var(--brand-border)] hover:bg-[var(--brand-surface)]/80">
+                                        <td class="p-4 text-[var(--brand-text-secondary)]">#58920</td>
+                                        <td class="p-4 text-[var(--brand-text-secondary)]">Waqf Property</td>
+                                        <td class="p-4 text-[var(--brand-text-secondary)]">2023-10-24</td>
+                                        <td class="p-4"><span
+                                                class="px-2 py-1 text-xs font-semibold text-red-800 bg-red-100 rounded-full">Rejected</span>
+                                        </td>
+                                        <td class="p-4"><a
+                                                class="font-semibold text-[var(--brand-primary)] hover:underline"
+                                                href="#">View</a></td>
+                                    </tr>
+                                    <tr class="hover:bg-[var(--brand-surface)]/80">
+                                        <td class="p-4 text-[var(--brand-text-secondary)]">#78344</td>
+                                        <td class="p-4 text-[var(--brand-text-secondary)]">Mahall Unit</td>
+                                        <td class="p-4 text-[var(--brand-text-secondary)]">2023-10-22</td>
+                                        <td class="p-4"><span
+                                                class="px-2 py-1 text-xs font-semibold text-green-800 bg-green-100 rounded-full">Approved</span>
+                                        </td>
+                                        <td class="p-4"><a
+                                                class="font-semibold text-[var(--brand-primary)] hover:underline"
+                                                href="#">View</a></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>

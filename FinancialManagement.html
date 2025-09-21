@@ -1,0 +1,236 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>MahalluConnect - Payment Dashboard</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <style type="text/tailwindcss">
+        :root {
+            --brand-highlight: #2c6e49;
+            --brand-background: #e9f5db;
+        }
+        body {
+            font-family: 'Sora', sans-serif;
+            background-color: var(--brand-background);
+            color: #1a202c;
+        }
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 16px;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .gradient-bg {
+            background-image: linear-gradient(to right, #2c6e49, #4c956c);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="flex min-h-screen w-full flex-col">
+        <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md dark:bg-gray-900/80">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="flex h-16 items-center justify-between">
+                    <div class="flex items-center gap-4">
+                        <svg class="h-8 w-8 text-[--brand-highlight]" fill="none" viewBox="0 0 48 48"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path clip-rule="evenodd"
+                                d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z"
+                                fill="currentColor" fill-rule="evenodd"></path>
+                        </svg>
+                        <h1 class="text-xl font-bold text-gray-800 dark:text-white">MahalluConnect</h1>
+                    </div>
+                    <nav class="hidden items-center gap-8 lg:flex">
+                        <a class="text-sm font-medium text-gray-600 hover:text-[--brand-highlight] dark:text-gray-300 dark:hover:text-[--brand-highlight]"
+                            href="#">Governance</a>
+                        <a class="text-sm font-medium text-gray-600 hover:text-[--brand-highlight] dark:text-gray-300 dark:hover:text-[--brand-highlight]"
+                            href="#">Social Welfare</a>
+                        <a class="text-sm font-medium text-gray-600 hover:text-[--brand-highlight] dark:text-gray-300 dark:hover:text-[--brand-highlight]"
+                            href="#">Legal Guidance</a>
+                        <a class="text-sm font-medium text-gray-600 hover:text-[--brand-highlight] dark:text-gray-300 dark:hover:text-[--brand-highlight]"
+                            href="#">Financial Management</a>
+                        <a class="text-sm font-medium text-gray-600 hover:text-[--brand-highlight] dark:text-gray-300 dark:hover:text-[--brand-highlight]"
+                            href="SquadVisitor.html">Community Engagement</a>
+                        <a class="text-sm font-medium text-gray-600 hover:text-[--brand-highlight] dark:text-gray-300 dark:hover:text-[--brand-highlight]"
+                            href="#">Sufi Thareeqa</a>
+                    </nav>
+                    <div class="flex items-center gap-4">
+                        <button
+                            class="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-gray-100 hover:bg-gray-200 dark:bg-gray-800 dark:hover:bg-gray-700">
+                            <span class="material-symbols-outlined text-gray-600 dark:text-gray-400"> notifications
+                            </span>
+                        </button>
+                        <div class="h-10 w-10 rounded-full bg-cover bg-center bg-no-repeat"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCgoXJQxmEeijU0MrDgdUT18_K8gdVaQe5TYTC17Clz302VQ4zG39C4QfAEIyz08uZpJ1RfN82zSkVc30emH5bAsuQ6rYwx9jP-44WuEZzBsyysh9N-SaHqIm3dqR0kBJuEFyS5BatFi1fJh1e_FiJz2iAObUubS4PezEKUD3G8QrQmhg0u2n_O9rkuLELnGg5Rf1kdlcs56FwrATiU5zS14q_rqr4HGPorbAJqXd8IrguIqkejAqHsZSxp6RS_ayFPSe4A_MMD2itd");'>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main class="flex-1 px-4 py-8 sm:px-6 lg:px-8">
+            <div class="mx-auto max-w-7xl">
+                <div class="mb-8 flex flex-wrap items-center justify-between gap-4">
+                    <h2 class="text-4xl font-bold text-gray-900">Payment Dashboard</h2>
+                    <div class="flex items-center gap-4">
+                        <div class="flex items-center gap-2">
+                            <select
+                                class="rounded-lg border-gray-300 bg-white/50 px-3 py-2 text-sm text-gray-600 shadow-sm focus:border-[--brand-highlight] focus:ring-[--brand-highlight]">
+                                <option value="all">All Status</option>
+                                <option value="successful">Successful</option>
+                                <option value="pending">Pending</option>
+                                <option value="failed">Failed</option>
+                                <option value="refunded">Refunded</option>
+                            </select>
+                            <button
+                                class="inline-flex items-center justify-center rounded-lg border border-gray-300 bg-white/50 px-3 py-2 text-sm font-medium text-gray-600 shadow-sm hover:bg-gray-50">
+                                <span class="material-symbols-outlined -ml-1 mr-2 text-base"> filter_list </span> Filter
+                            </button>
+                        </div>
+                        <button
+                            class="gradient-bg inline-flex items-center justify-center rounded-lg px-5 py-2.5 text-sm font-semibold text-white shadow-lg transition-all hover:shadow-xl hover:brightness-110">
+                            <span class="material-symbols-outlined -ml-1 mr-2"> add_card </span>
+                            New Payment
+                        </button>
+                    </div>
+                </div>
+                <div class="glassmorphism overflow-hidden rounded-2xl">
+                    <div class="overflow-x-auto">
+                        <table class="min-w-full text-sm">
+                            <thead class="bg-black/5">
+                                <tr>
+                                    <th class="px-6 py-4 text-left font-semibold text-gray-800" scope="col">
+                                        <div class="flex items-center gap-1">Date <span
+                                                class="material-symbols-outlined text-base text-gray-500"> swap_vert
+                                            </span></div>
+                                    </th>
+                                    <th class="px-6 py-4 text-left font-semibold text-gray-800" scope="col">
+                                        <div class="flex items-center gap-1">Amount <span
+                                                class="material-symbols-outlined text-base text-gray-500"> swap_vert
+                                            </span></div>
+                                    </th>
+                                    <th class="px-6 py-4 text-left font-semibold text-gray-800" scope="col">Purpose</th>
+                                    <th class="px-6 py-4 text-left font-semibold text-gray-800" scope="col">Status</th>
+                                    <th class="px-6 py-4 text-left font-semibold text-gray-800" scope="col">Receipt</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-white/20">
+                                <tr>
+                                    <td class="whitespace-nowrap px-6 py-4 text-gray-700">2024-03-15</td>
+                                    <td class="whitespace-nowrap px-6 py-4 font-medium text-gray-800">$50.00</td>
+                                    <td class="whitespace-nowrap px-6 py-4 text-gray-700">Community Donation</td>
+                                    <td class="whitespace-nowrap px-6 py-4">
+                                        <span
+                                            class="inline-flex items-center gap-2 rounded-full bg-green-100 px-3 py-1 text-xs font-semibold text-green-800">
+                                            <span class="material-symbols-outlined text-base"> check_circle </span>
+                                            Successful
+                                        </span>
+                                    </td>
+                                    <td class="whitespace-nowrap px-6 py-4">
+                                        <button
+                                            class="inline-flex items-center gap-2 text-sm font-medium text-[--brand-highlight] hover:text-[#225739]">
+                                            <span class="material-symbols-outlined text-base"> download </span> Download
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="whitespace-nowrap px-6 py-4 text-gray-700">2024-03-14</td>
+                                    <td class="whitespace-nowrap px-6 py-4 font-medium text-gray-800">$75.00</td>
+                                    <td class="whitespace-nowrap px-6 py-4 text-gray-700">Membership Fee</td>
+                                    <td class="whitespace-nowrap px-6 py-4">
+                                        <span
+                                            class="inline-flex items-center gap-2 rounded-full bg-yellow-100 px-3 py-1 text-xs font-semibold text-yellow-800">
+                                            <span class="material-symbols-outlined text-base"> pending </span> Pending
+                                        </span>
+                                    </td>
+                                    <td class="whitespace-nowrap px-6 py-4">
+                                        <span class="text-gray-400">N/A</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="whitespace-nowrap px-6 py-4 text-gray-700">2024-03-12</td>
+                                    <td class="whitespace-nowrap px-6 py-4 font-medium text-gray-800">$30.00</td>
+                                    <td class="whitespace-nowrap px-6 py-4 text-gray-700">Event Ticket</td>
+                                    <td class="whitespace-nowrap px-6 py-4">
+                                        <span
+                                            class="inline-flex items-center gap-2 rounded-full bg-red-100 px-3 py-1 text-xs font-semibold text-red-800">
+                                            <span class="material-symbols-outlined text-base"> cancel </span> Failed
+                                        </span>
+                                    </td>
+                                    <td class="whitespace-nowrap px-6 py-4">
+                                        <span class="text-gray-400">N/A</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="whitespace-nowrap px-6 py-4 text-gray-700">2024-02-20</td>
+                                    <td class="whitespace-nowrap px-6 py-4 font-medium text-gray-800">$100.00</td>
+                                    <td class="whitespace-nowrap px-6 py-4 text-gray-700">Zakat Payment</td>
+                                    <td class="whitespace-nowrap px-6 py-4">
+                                        <span
+                                            class="inline-flex items-center gap-2 rounded-full bg-green-100 px-3 py-1 text-xs font-semibold text-green-800">
+                                            <span class="material-symbols-outlined text-base"> check_circle </span>
+                                            Successful
+                                        </span>
+                                    </td>
+                                    <td class="whitespace-nowrap px-6 py-4">
+                                        <button
+                                            class="inline-flex items-center gap-2 text-sm font-medium text-[--brand-highlight] hover:text-[#225739]">
+                                            <span class="material-symbols-outlined text-base"> download </span> Download
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="whitespace-nowrap px-6 py-4 text-gray-700">2024-02-15</td>
+                                    <td class="whitespace-nowrap px-6 py-4 font-medium text-gray-800">$50.00</td>
+                                    <td class="whitespace-nowrap px-6 py-4 text-gray-700">Community Donation</td>
+                                    <td class="whitespace-nowrap px-6 py-4">
+                                        <span
+                                            class="inline-flex items-center gap-2 rounded-full bg-blue-100 px-3 py-1 text-xs font-semibold text-blue-800">
+                                            <span class="material-symbols-outlined text-base"> refresh </span> Refunded
+                                        </span>
+                                    </td>
+                                    <td class="whitespace-nowrap px-6 py-4">
+                                        <button
+                                            class="inline-flex items-center gap-2 text-sm font-medium text-[--brand-highlight] hover:text-[#225739]">
+                                            <span class="material-symbols-outlined text-base"> download </span> Download
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="whitespace-nowrap px-6 py-4 text-gray-700">2024-01-05</td>
+                                    <td class="whitespace-nowrap px-6 py-4 font-medium text-gray-800">$25.00</td>
+                                    <td class="whitespace-nowrap px-6 py-4 text-gray-700">Event Registration</td>
+                                    <td class="whitespace-nowrap px-6 py-4">
+                                        <span
+                                            class="inline-flex items-center gap-2 rounded-full bg-green-100 px-3 py-1 text-xs font-semibold text-green-800">
+                                            <span class="material-symbols-outlined text-base"> check_circle </span>
+                                            Successful
+                                        </span>
+                                    </td>
+                                    <td class="whitespace-nowrap px-6 py-4">
+                                        <button
+                                            class="inline-flex items-center gap-2 text-sm font-medium text-[--brand-highlight] hover:text-[#225739]">
+                                            <span class="material-symbols-outlined text-base"> download </span> Download
+                                        </button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>

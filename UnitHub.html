@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>MahalluConnect - Mahall Unit Coordination Hub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <style type="text/tailwindcss">
+        :root {
+      --brand-highlight: #a7c957;
+      --brand-background: #ffffff; 
+      --brand-highlight-darker: #89a942;
+      --brand-background-lighter: #f7f9f3;
+      --brand-background-darker: #eef3e5;
+    }
+    body {
+      font-family: 'Sora', sans-serif;
+    }
+    .glassmorphism {
+        background: rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+  </style>
+</head>
+
+<body class="bg-[var(--brand-background)] text-[#333]">
+    <div class="flex min-h-screen flex-col">
+        <header class="sticky top-0 z-50 glassmorphism shadow-md">
+            <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+                <div class="flex items-center gap-3">
+                    <img alt="MahalluConnect Logo" class="h-10 w-10"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNceekifeI43aZ6gmkhVXLaey1D3Ru4kTWJO3YXZEH0cFLXm7eSen0zLIsKweMA3Hn7KbboIy08W5ru9dW085hH_fQ0Szv5CAtYnUo3Fs8JU2WAhL03jJ1Jus96f9Z_cit3BrFZ5XcH8bVbQwx4G5nkWfPpEmGec72KbtfpWUB_A9P71atF5iCZHyVgwuoZk2j_EzlpuDJFh9N6PXEdZi6TVbUCZTb7INWHgn66yJPDus9RZSteuxRaQYF-0FxoCdz5m8rucYyCbMy" />
+                    <h1 class="text-2xl font-bold text-[var(--brand-highlight)]">MahalluConnect</h1>
+                </div>
+                <nav class="hidden md:flex items-center space-x-2">
+                    <a class="text-gray-600 hover:text-[var(--brand-highlight)] transition-colors px-3 py-2 rounded-md" href="./homepage.html">Home</a>
+                    <div class="relative group">
+                        <button class="text-gray-600 hover:text-[var(--brand-highlight)] transition-colors px-3 py-2 rounded-md flex items-center">
+                            <span>About Us</span>
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Federation (SMF)</a>
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Vision & Mission</a>
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Leadership Team</a>
+                        </div>
+                    </div>
+                    <div class="relative group">
+                        <button class="text-gray-600 hover:text-[var(--brand-highlight)] transition-colors px-3 py-2 rounded-md flex items-center">
+                            <span>Services</span>
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Community Support</a>
+                            <a href="./communityIssues.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Issues & Fatwas Hub</a>
+                            <a href="./MuslimAppeal.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Muslim Appeal</a>
+                            <a href="./aashwas.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Aashwas (Counselling)</a>
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Mahallu Help Desk</a>
+                        </div>
+                    </div>
+                    <div class="relative group">
+                        <button class="text-gray-600 hover:text-[var(--brand-highlight)] transition-colors px-3 py-2 rounded-md flex items-center">
+                            <span>Education</span>
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-56 z-10">
+                            <a href="./educatinalHub.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Courses & Learning Hub</a>
+                            <a href="./CampaignAntiDrug.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Campaign Against Drug Addiction</a>
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Career Guidance</a>
+                        </div>
+                    </div>
+                    <a class="text-gray-600 hover:text-[var(--brand-highlight)] transition-colors px-3 py-2 rounded-md" href="./sundookAndZakath.html">Financial</a>
+                    <a class="text-gray-600 hover:text-[var(--brand-highlight)] transition-colors px-3 py-2 rounded-md" href="./mahallDetails.html">Mahall Finder</a>
+                    <a class="font-semibold text-[var(--brand-highlight)] transition-colors px-3 py-2 rounded-md" href="./SquadVisitor.html">Community</a>
+                </nav>
+                <div class="flex items-center gap-4">
+                    <button class="p-2 rounded-full hover:bg-white/50 transition-colors">
+                        <svg class="h-6 w-6 text-gray-600" fill="none" height="24" stroke="currentColor"
+                            stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"
+                            width="24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path>
+                            <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path>
+                        </svg>
+                    </button>
+                    <img alt="User Avatar" class="w-10 h-10 rounded-full border-2 border-[var(--brand-highlight)]"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-zqSaywGbkoNulZfcTvGA69xg9bxtPgGd1UDgewdJ1DRmh7Uki1B42Br9NHVAZDHWCDGy3vWNesjXUS-cJvusH9B0BD33UbKpu7vIquJjdQgihDj43nus3GZaqBI4Nkb6G_D4MeqFK6X0zvEyW_1LuctalNRBfVjVBWF10xtc9NlSNKfCT2s_C_yRtQGJk2QhBrIrUHwl3htKv5aX7AresJU3wM5-HEIB3U27E_6DxGnhS_CiAilLf961xUIhwtTRTvNuwpBZYRyh" />
+                </div>
+            </div>
+        </header>
+        <main class="flex-1 flex container mx-auto px-6 py-8">
+            <div
+                class="w-full flex flex-col bg-white/30 backdrop-blur-xl border border-white/50 rounded-2xl shadow-lg overflow-hidden">
+                <header class="p-6 border-b border-white/50 bg-[var(--brand-background-lighter)]">
+                    <h1 class="text-3xl font-bold text-[var(--brand-highlight-darker)]">Mahall Unit Coordination Hub
+                    </h1>
+                    <p class="text-gray-600 mt-1">Secure and efficient coordination for office-bearers.</p>
+                </header>
+                <div class="flex-1 flex flex-col overflow-y-auto p-6 space-y-8 bg-[var(--brand-background-lighter)]/50">
+                    <section>
+                        <h2 class="text-2xl font-bold mb-4 text-[var(--brand-highlight)]">Committee Chat</h2>
+                        <div class="space-y-6">
+                            <div class="flex items-end gap-3">
+                                <img alt="Aisha Khan" class="w-10 h-10 rounded-full shrink-0 border-2 border-white"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcHvQBZ-WLmomIFbfR4LRx1kAuzj_aLpmrkUcSOy9xaWfbC9-d0TYh0L6ADYXUm_rgLNuaW9h6RyBWpsGrvEqjV23QM-wv0liYeaUixiaCSI0Uph4EKJ1mb_woxa31kbDq4DnCFwFnyBkE3btbvHOuBRMLQJmAU-LbTf4Lu1s5GWfDfd2DZ-vtM289krUxfqiI-KR2ZziPYuOHXQFi5kayoJZfiMjBI3MA29zeQ0A8iD96Xgut6WBaWmhFI2JvfqGeQUbfpscFJRs6" />
+                                <div class="flex flex-col gap-1 items-start">
+                                    <span class="text-sm text-gray-500">Aisha Khan</span>
+                                    <div
+                                        class="relative max-w-md rounded-xl rounded-bl-none px-4 py-3 bg-white shadow-md">
+                                        <p class="text-gray-700">Assalamu Alaikum, everyone. Let's discuss the upcoming
+                                            community event.</p>
+                                        <div class="absolute bottom-0 -left-2 w-2 h-2 bg-white"
+                                            style="clip-path: polygon(100% 0, 0 100%, 100% 100%);"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-end gap-3 justify-end">
+                                <div class="flex flex-col gap-1 items-end">
+                                    <span class="text-sm text-gray-500">Omar Hassan</span>
+                                    <div
+                                        class="relative max-w-md rounded-xl rounded-br-none px-4 py-3 bg-[var(--brand-highlight)] text-white shadow-lg">
+                                        <p>Wa Alaikum Assalam, Aisha. I've already started drafting the event plan. Will
+                                            share it shortly.</p>
+                                        <div class="absolute bottom-0 -right-2 w-2 h-2 bg-[var(--brand-highlight)]"
+                                            style="clip-path: polygon(0 0, 0 100%, 100% 100%);"></div>
+                                    </div>
+                                </div>
+                                <img alt="Omar Hassan" class="w-10 h-10 rounded-full shrink-0 border-2 border-white"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8jOcyTOrXwnBpggfEij-7t6QQq0vWNxTBRa3ISqx-DPpBIl81KrgKJg9faED9vBE9Ef5xPeZA6aTR1K_cxD9-RBmF16Fgs4ZWJPUQJbu9mkqmD4_1n2y6pSQRYtgP00Ijmfhf2xF8ngPu1gRfwLBIcR5rtFbVha4DpMhgjYXpUM-J9i1zWbG-mh8obQ5tBPRiDm3K1YA8euJzGVDEIic6D3Y_x56jCRiNBz_oA8K21fndZxYA0DoK7Nl_OfAfA9RGrskzH8K7l_xl" />
+                            </div>
+                            <div class="flex items-end gap-3">
+                                <img alt="Fatima Ali" class="w-10 h-10 rounded-full shrink-0 border-2 border-white"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAM5n8WBXBvrpNIn8JjOwoLn-Ck7YzzcxFn9ErR1Smr5Vqx4Vdr5V_pPLRQ-w7ZUiv6pMSKKCmw2MRve-5bHbAqL1Q1CYD1YuR1mIGIkaUQ0ywZeyDdA5C9bqgfQEx6d59kBdSPcQV_5P_PNPHoY4OdaqGamSG2HPSzj4aQURJXH-kxQkFCPXiSaM5NHYxincweKUnValBmuWlrBjBLvb9KD4WnHOIjxdFtOD-Q1HMcE-VBIr7naK20AgGLd4Nk-q9OMjrzPEhjWwLw" />
+                                <div class="flex flex-col gap-1 items-start">
+                                    <span class="text-sm text-gray-500">Fatima Ali</span>
+                                    <div
+                                        class="relative max-w-md rounded-xl rounded-bl-none px-4 py-3 bg-white shadow-md">
+                                        <p class="text-gray-700">Jazakallah Khair, Omar. Looking forward to reviewing
+                                            it.</p>
+                                        <div class="absolute bottom-0 -left-2 w-2 h-2 bg-white"
+                                            style="clip-path: polygon(100% 0, 0 100%, 100% 100%);"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section>
+                        <h2 class="text-2xl font-bold mb-4 text-[var(--brand-highlight)]">Official Broadcast</h2>
+                        <div class="space-y-6">
+                            <div
+                                class="flex items-start gap-4 p-4 rounded-xl bg-white border border-gray-200 shadow-sm">
+                                <img alt="Central Administration"
+                                    class="w-10 h-10 rounded-full shrink-0 mt-1 border-2 border-white"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9SYnpmfmNeEg5MarwlapKBFenpyF3Xy7Xllon8SV1vh_LXCZBz4jr-L2lHUBKidwYVH5kbe4kD8eHp_vnxYD9KLzxV--Zg4KFcaYPmIfXbn-6ScWS8CfXR_zw3YTplbCozlmdK9KeLEtm-5nl46cPs80NDkPBWfGdCwtVSamm6DkfTyEeLNz1CGIATJAXq0eBWWNsmbToYMaSW4scH_LWJ5OWEYzXX0l1a8ZWHt5ME2PrAhDkeWsZefHMoFYthKBCX0G-XSKv1Et4" />
+                                <div class="flex flex-col gap-1">
+                                    <span class="text-sm font-semibold text-[var(--brand-highlight-darker)]">Central
+                                        Administration</span>
+                                    <p class="text-gray-600">
+                                        Important: All Mahallu units are requested to submit their quarterly reports by
+                                        the end of this month. Please ensure all financial transactions are accurately
+                                        documented.
+                                    </p>
+                                </div>
+                            </div>
+                            <div
+                                class="flex items-start gap-4 p-4 rounded-xl bg-white border border-gray-200 shadow-sm">
+                                <img alt="Central Administration"
+                                    class="w-10 h-10 rounded-full shrink-0 mt-1 border-2 border-white"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDU0iNnOKhZ2Qvs6OwKnhduOI0KD9yZPM_-SRbdNbTm2K00wjnNGuFym2q7yqRx4rn2a8HAjXEaTzcPP5hHLXiaT6MXOYT-QCWKbeF7kg4uLHjnaGOQL2KnD8vXUf3bDHiV1IK4lapOP9aWhxD0kkHvfZeiPm8bnCF2nxlukXTDFmWQZYRSQUCxTBrhGq4JLj5Wcs9xwe_TED4-3BHC0QSqxu6Vr8d6RT85TKBFJxE3gQYPGzmdYgOI2faMU5yX00yM1mxK-yZ-se4-" />
+                                <div class="flex flex-col gap-1">
+                                    <span class="text-sm font-semibold text-[var(--brand-highlight-darker)]">Central
+                                        Administration</span>
+                                    <p class="text-gray-600">
+                                        Reminder: The annual general meeting is scheduled for next month. Details
+                                        regarding the venue and agenda will be shared soon.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+                <footer class="p-4 bg-white/50 border-t border-white/50 mt-auto">
+                    <div class="flex items-center gap-4">
+                        <div class="flex-1">
+                            <input
+                                class="w-full bg-white/70 border-2 border-transparent rounded-lg px-4 py-3 focus:ring-2 focus:ring-[var(--brand-highlight)] focus:border-[var(--brand-highlight)] placeholder:text-gray-500 transition-all"
+                                placeholder="Type your message..." type="text" />
+                        </div>
+                        <button
+                            class="p-3 rounded-lg hover:bg-white/70 transition-colors text-gray-500 hover:text-[var(--brand-highlight)]">
+                            <svg class="h-6 w-6" fill="none" height="24" stroke="currentColor" stroke-linecap="round"
+                                stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48">
+                                </path>
+                            </svg>
+                        </button>
+                        <button
+                            class="bg-[var(--brand-highlight)] text-white font-semibold px-6 py-3 rounded-lg shadow-md hover:shadow-lg hover:bg-[var(--brand-highlight-darker)] transition-all transform hover:-translate-y-0.5">
+                            Send
+                        </button>
+                    </div>
+                </footer>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>

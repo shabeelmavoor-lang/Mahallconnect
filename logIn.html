@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>MahalluConnect - Login/Register</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&amp;display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+    <style>
+        body {
+            font-family: 'Sora', sans-serif;
+        }
+
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.25);
+            -webkit-backdrop-filter: blur(10px);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+
+        .dark .glassmorphism {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#a7c957",
+                        "background-light": "#f8fcf4",
+                        "background-dark": "#1a1a1a",
+                        "highlight": "#a7c957",
+                        "secondary-light": "#eef4e6",
+                        "text-light": "#333333",
+                        "text-dark": "#f0f0f0",
+                        "subtle-text-light": "#666666",
+                        "subtle-text-dark": "#a0a0a0"
+                    },
+                    fontFamily: {
+                        "display": ["Sora", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+
+<body class="bg-background-light text-text-light">
+    <div class="relative min-h-screen w-full overflow-x-hidden">
+        <div class="absolute inset-0 z-0 opacity-50">
+            <div
+                class="absolute bottom-0 left-[-20%] right-0 top-[-10%] h-[500px] w-[500px] rounded-full bg-primary/20 blur-3xl">
+            </div>
+            <div
+                class="absolute bottom-[-10%] right-[-20%] top-0 h-[500px] w-[500px] rounded-full bg-primary/20 blur-3xl">
+            </div>
+        </div>
+        <div class="relative z-10 flex h-full grow flex-col">
+            <header class="flex items-center justify-between whitespace-nowrap px-6 sm:px-10 py-4">
+                <div class="flex items-center gap-3 text-highlight">
+                    <svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M24 4C12.9543 4 4 12.9543 4 24C4 35.0457 12.9543 44 24 44C35.0457 44 44 35.0457 44 24C44 12.9543 35.0457 4 24 4ZM24 8C32.8366 8 40 15.1634 40 24C40 28.5375 37.9334 32.5857 34.6663 35.492C32.1488 33.5133 28.6183 32 24.5 32H23.5C19.3817 32 15.8512 33.5133 13.3337 35.492C10.0666 32.5857 8 28.5375 8 24C8 15.1634 15.1634 8 24 8ZM15.5 21C17.433 21 19 19.433 19 17.5C19 15.567 17.433 14 15.5 14C13.567 14 12 15.567 12 17.5C12 19.433 13.567 21 15.5 21ZM32.5 21C34.433 21 36 19.433 36 17.5C36 15.567 34.433 14 32.5 14C30.567 14 29 15.567 29 17.5C29 19.433 30.567 21 32.5 21Z"
+                            fill="currentColor"></path>
+                    </svg>
+                    <h2 class="text-xl font-bold text-text-light">MahalluConnect</h2>
+                </div>
+                <nav class="hidden md:flex items-center gap-2 text-sm font-medium text-subtle-text-light">
+                    <a class="hover:text-primary px-3 py-2 rounded-md" href="./homepage.html">Home</a>
+                    <div class="relative group">
+                        <button class="hover:text-primary px-3 py-2 rounded-md flex items-center">
+                            <span>About Us</span>
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10 text-gray-700">
+                            <a href="#" class="block px-4 py-2 text-sm hover:bg-gray-100">Our Federation (SMF)</a>
+                            <a href="#" class="block px-4 py-2 text-sm hover:bg-gray-100">Our Vision & Mission</a>
+                            <a href="#" class="block px-4 py-2 text-sm hover:bg-gray-100">Leadership Team</a>
+                        </div>
+                    </div>
+                    <div class="relative group">
+                        <button class="hover:text-primary px-3 py-2 rounded-md flex items-center">
+                            <span>Services</span>
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10 text-gray-700">
+                            <a href="#" class="block px-4 py-2 text-sm hover:bg-gray-100">Community Support</a>
+                            <a href="./communityIssues.html" class="block px-4 py-2 text-sm hover:bg-gray-100">Issues & Fatwas Hub</a>
+                            <a href="./MuslimAppeal.html" class="block px-4 py-2 text-sm hover:bg-gray-100">Muslim Appeal</a>
+                            <a href="./aashwas.html" class="block px-4 py-2 text-sm hover:bg-gray-100">Aashwas (Counselling)</a>
+                            <a href="#" class="block px-4 py-2 text-sm hover:bg-gray-100">Mahallu Help Desk</a>
+                        </div>
+                    </div>
+                    <div class="relative group">
+                        <button class="hover:text-primary px-3 py-2 rounded-md flex items-center">
+                            <span>Education</span>
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-56 z-10 text-gray-700">
+                            <a href="./educatinalHub.html" class="block px-4 py-2 text-sm hover:bg-gray-100">Courses & Learning Hub</a>
+                            <a href="./CampaignAntiDrug.html" class="block px-4 py-2 text-sm hover:bg-gray-100">Campaign Against Drug Addiction</a>
+                            <a href="#" class="block px-4 py-2 text-sm hover:bg-gray-100">Career Guidance</a>
+                        </div>
+                    </div>
+                    <a class="hover:text-primary px-3 py-2 rounded-md" href="./sundookAndZakath.html">Financial</a>
+                    <a class="hover:text-primary px-3 py-2 rounded-md" href="./mahallDetails.html">Mahall Finder</a>
+                    <a class="hover:text-primary px-3 py-2 rounded-md" href="./SquadVisitor.html">Community</a>
+                </nav>
+            </header>
+            <main class="flex flex-1 items-center justify-center py-12 sm:px-6 lg:px-8">
+                <div class="w-full max-w-md space-y-8">
+                    <div class="text-center">
+                        <h1 class="text-3xl font-bold tracking-tight text-text-light sm:text-4xl">
+                            Welcome Back
+                        </h1>
+                        <p class="mt-2 text-sm text-subtle-text-light">
+                            Sign in to manage your community.
+                        </p>
+                    </div>
+                    <div class="glassmorphism rounded-xl p-8 shadow-lg">
+                        <form action="#" class="space-y-6" method="POST">
+                            <div>
+                                <label class="block text-sm font-medium text-subtle-text-light" for="email">Email
+                                    address</label>
+                                <div class="mt-1">
+                                    <input autocomplete="email"
+                                        class="form-input block w-full appearance-none rounded-lg border-none bg-secondary-light/50 px-3 py-2 placeholder-subtle-text-light/70 shadow-sm focus:border-primary focus:outline-none focus:ring-primary sm:text-sm h-12 text-text-light"
+                                        id="email" name="email" required="" type="email" />
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-subtle-text-light"
+                                    for="password">Password</label>
+                                <div class="mt-1">
+                                    <input autocomplete="current-password"
+                                        class="form-input block w-full appearance-none rounded-lg border-none bg-secondary-light/50 px-3 py-2 placeholder-subtle-text-light/70 shadow-sm focus:border-primary focus:outline-none focus:ring-primary sm:text-sm h-12 text-text-light"
+                                        id="password" name="password" required="" type="password" />
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <input class="h-4 w-4 rounded border-gray-300 text-primary focus:ring-primary"
+                                        id="remember-me" name="remember-me" type="checkbox" />
+                                    <label class="ml-2 block text-sm text-subtle-text-light" for="remember-me">Remember
+                                        me</label>
+                                </div>
+                                <div class="text-sm">
+                                    <a class="font-medium text-primary hover:text-primary/80" href="#">Forgot your
+                                        password?</a>
+                                </div>
+                            </div>
+                            <div>
+                                <button
+                                    class="flex w-full justify-center rounded-lg bg-primary px-3 py-3 text-sm font-semibold text-white shadow-sm hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                                    type="submit">
+                                    Login
+                                </button>
+                            </div>
+                        </form>
+                        <div class="mt-6">
+                            <div class="relative">
+                                <div class="absolute inset-0 flex items-center">
+                                    <div class="w-full border-t border-gray-300/50"></div>
+                                </div>
+                                <div class="relative flex justify-center text-sm">
+                                    <span class="bg-background-light px-2 text-subtle-text-light rounded-full">Or</span>
+                                </div>
+                            </div>
+                            <div class="mt-6 text-center">
+                                <p class="text-sm text-subtle-text-light">
+                                    Don't have an account?
+                                    <a class="font-medium text-primary hover:text-primary/80" href="#">
+                                        Register now
+                                    </a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+</body>
+
+</html>

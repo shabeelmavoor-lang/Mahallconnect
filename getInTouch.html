@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>MahalluConnect - Contact Us</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#a7c957",
+                        "background-light": "#ffffff",
+                        "background-dark": "#1a1a1a",
+                        "foreground-light": "#333333",
+                        "foreground-dark": "#f0f2f0",
+                        "card-light": "rgba(255, 255, 255, 0.8)",
+                        "card-dark": "rgba(255, 255, 255, 0.1)",
+                        "card-border-light": "rgba(255, 255, 255, 0.9)",
+                        "card-border-dark": "rgba(255, 255, 255, 0.2)",
+                        "input-light": "rgba(243, 244, 246, 0.7)",
+                        "input-dark": "rgba(255, 255, 255, 0.1)",
+                        "subtle-light": "#9ca3af",
+                        "subtle-dark": "#a0b5a9"
+                    },
+                    fontFamily: {
+                        "display": ["Sora", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "1.5rem",
+                        "xl": "2rem",
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        'glass': '0 8px 32px 0 rgba(31, 38, 135, 0.1)',
+                    },
+                    backdropFilter: {
+                        'none': 'none',
+                        'blur': 'blur(4px)',
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .glassmorphism {
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-radius: 16px;
+            border: 1px solid var(--card-border);
+        }
+
+        body {
+            font-family: 'Sora', sans-serif;
+            background-color: #ffffff;
+        }
+
+        .dark body {
+            background-color: #1a1a1a;
+        }
+
+        .bg-dots {
+            background-image: radial-gradient(#d1d5db 1px, transparent 1px);
+            background-size: 16px 16px;
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-foreground-light dark:text-foreground-dark font-display antialiased">
+    <div class="relative min-h-screen w-full">
+        <div class="absolute inset-0 z-0 bg-dots">
+            <div
+                class="absolute inset-0 bg-background-light dark:bg-background-dark [mask-image:radial-gradient(ellipse_at_center,transparent_20%,black)]">
+            </div>
+        </div>
+        <div class="relative z-10 flex h-full flex-col">
+            <header
+                class="sticky top-0 z-20 bg-background-light/80 dark:bg-background-dark/80 backdrop-filter backdrop-blur-lg">
+                <nav class="container mx-auto flex items-center justify-between px-6 py-4">
+                    <a class="flex items-center gap-2 text-2xl font-bold text-primary" href="#">
+                        <span class="material-symbols-outlined text-3xl">mosque</span>
+                        MahalluConnect
+                    </a>
+                    <div class="hidden items-center gap-2 md:flex text-sm font-medium text-foreground-light dark:text-foreground-dark">
+                        <a class="transition-colors hover:text-primary px-3 py-2 rounded-md" href="./homepage.html">Home</a>
+                        <div class="relative group">
+                            <button class="transition-colors hover:text-primary px-3 py-2 rounded-md flex items-center">
+                                <span>About Us</span>
+                                <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white dark:bg-gray-800 rounded-md shadow-lg py-2 w-48 z-10">
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">Our Federation (SMF)</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">Our Vision & Mission</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">Leadership Team</a>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="transition-colors hover:text-primary px-3 py-2 rounded-md flex items-center">
+                                <span>Services</span>
+                                <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white dark:bg-gray-800 rounded-md shadow-lg py-2 w-48 z-10">
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">Community Support</a>
+                                <a href="./communityIssues.html" class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">Issues & Fatwas Hub</a>
+                                <a href="./MuslimAppeal.html" class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">Muslim Appeal</a>
+                                <a href="./aashwas.html" class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">Aashwas (Counselling)</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">Mahallu Help Desk</a>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="transition-colors hover:text-primary px-3 py-2 rounded-md flex items-center">
+                                <span>Education</span>
+                                <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white dark:bg-gray-800 rounded-md shadow-lg py-2 w-56 z-10">
+                                <a href="./educatinalHub.html" class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">Courses & Learning Hub</a>
+                                <a href="./CampaignAntiDrug.html" class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">Campaign Against Drug Addiction</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">Career Guidance</a>
+                            </div>
+                        </div>
+                        <a class="transition-colors hover:text-primary px-3 py-2 rounded-md" href="./sundookAndZakath.html">Financial</a>
+                        <a class="transition-colors hover:text-primary px-3 py-2 rounded-md" href="./mahallDetails.html">Mahall Finder</a>
+                        <a class="transition-colors hover:text-primary px-3 py-2 rounded-md" href="./SquadVisitor.html">Community</a>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <button class="rounded-full p-2 transition-colors hover:bg-primary/10">
+                            <span class="material-symbols-outlined">notifications</span>
+                        </button>
+                        <div class="h-10 w-10 rounded-full bg-cover bg-center"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB5ufkugv22oFdPNtMLCjuNpOQvikYemdeEf0UxQoqm_VqRoe_gP65njgAIMBhcLsM7nylw4Yd7EdZdKO0OMqEK9vWq4M6krtokCa_urgiAe5VD_HBWudRhmjK0p-6x9AoO5CC7M0GxRL_9jOz5e2NC0sFVnc-5XplQOjhyqoZe3C4Dczh7hSSmHK88mIFptabR_zDatl7mrKOHnJOpWYps0D6CAs4HeHu_z3e4RvPaCdiGMdV0la9PDgSZtgZz6DGE9K4qcHb5DnIp");'>
+                        </div>
+                    </div>
+                </nav>
+            </header>
+            <main class="container mx-auto flex-grow px-6 py-12 md:py-20">
+                <div class="mx-auto max-w-4xl">
+                    <div class="text-center">
+                        <h1 class="text-4xl font-bold tracking-tight text-primary sm:text-5xl md:text-6xl">Get in Touch
+                        </h1>
+                        <p class="mt-4 text-lg text-subtle-light dark:text-subtle-dark">We're here to help and answer
+                            any question you might have. We look forward to hearing from you.</p>
+                    </div>
+                    <div class="mt-16 grid grid-cols-1 gap-12 lg:grid-cols-5">
+                        <div class="lg:col-span-3">
+                            <div
+                                class="glassmorphism rounded-xl border border-card-border-light bg-card-light p-8 shadow-glass dark:border-card-border-dark dark:bg-card-dark">
+                                <h2 class="mb-6 text-2xl font-bold text-primary">Send us a Message</h2>
+                                <form action="#" class="space-y-6" method="POST">
+                                    <div>
+                                        <label
+                                            class="block text-sm font-medium text-foreground-light dark:text-foreground-dark"
+                                            for="name">Your Name</label>
+                                        <div class="mt-1">
+                                            <input autocomplete="name"
+                                                class="block w-full rounded-md border-0 bg-input-light px-4 py-3 text-foreground-light placeholder-subtle-light focus:ring-2 focus:ring-inset focus:ring-primary dark:bg-input-dark dark:text-foreground-dark dark:placeholder-subtle-dark"
+                                                id="name" name="name" placeholder="Enter your name" type="text" />
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <label
+                                            class="block text-sm font-medium text-foreground-light dark:text-foreground-dark"
+                                            for="email">Email Address</label>
+                                        <div class="mt-1">
+                                            <input autocomplete="email"
+                                                class="block w-full rounded-md border-0 bg-input-light px-4 py-3 text-foreground-light placeholder-subtle-light focus:ring-2 focus:ring-inset focus:ring-primary dark:bg-input-dark dark:text-foreground-dark dark:placeholder-subtle-dark"
+                                                id="email" name="email" placeholder="Enter your email" type="email" />
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <label
+                                            class="block text-sm font-medium text-foreground-light dark:text-foreground-dark"
+                                            for="subject">Subject</label>
+                                        <div class="mt-1">
+                                            <input
+                                                class="block w-full rounded-md border-0 bg-input-light px-4 py-3 text-foreground-light placeholder-subtle-light focus:ring-2 focus:ring-inset focus:ring-primary dark:bg-input-dark dark:text-foreground-dark dark:placeholder-subtle-dark"
+                                                id="subject" name="subject" placeholder="What is this about?"
+                                                type="text" />
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <label
+                                            class="block text-sm font-medium text-foreground-light dark:text-foreground-dark"
+                                            for="message">Message</label>
+                                        <div class="mt-1">
+                                            <textarea
+                                                class="block w-full resize-none rounded-md border-0 bg-input-light px-4 py-3 text-foreground-light placeholder-subtle-light focus:ring-2 focus:ring-inset focus:ring-primary dark:bg-input-dark dark:text-foreground-dark dark:placeholder-subtle-dark"
+                                                id="message" name="message" placeholder="Type your message here..."
+                                                rows="4"></textarea>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <button
+                                            class="w-full rounded-lg bg-primary px-6 py-3 text-base font-semibold text-white shadow-sm transition-transform hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                                            type="submit">
+                                            Submit Message
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                        <div class="space-y-8 lg:col-span-2">
+                            <div
+                                class="glassmorphism rounded-xl border border-card-border-light bg-card-light p-6 shadow-glass dark:border-card-border-dark dark:bg-card-dark">
+                                <h3 class="mb-4 text-xl font-bold text-primary">Contact Information</h3>
+                                <div class="space-y-4">
+                                    <div class="flex items-start gap-4">
+                                        <div
+                                            class="mt-1 flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+                                            <span class="material-symbols-outlined">phone</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-semibold text-foreground-light dark:text-foreground-dark">
+                                                Phone</h4>
+                                            <p class="text-sm text-subtle-light dark:text-subtle-dark">+1-555-123-4567
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-4">
+                                        <div
+                                            class="mt-1 flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+                                            <span class="material-symbols-outlined">mail</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-semibold text-foreground-light dark:text-foreground-dark">
+                                                Email</h4>
+                                            <p class="text-sm text-subtle-light dark:text-subtle-dark">
+                                                support@mahalluconnect.org</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-4">
+                                        <div
+                                            class="mt-1 flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+                                            <span class="material-symbols-outlined">location_on</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-semibold text-foreground-light dark:text-foreground-dark">
+                                                Address</h4>
+                                            <p class="text-sm text-subtle-light dark:text-subtle-dark">123 Community
+                                                Lane, Unity City, 45678</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="glassmorphism rounded-xl border border-card-border-light bg-card-light p-6 shadow-glass dark:border-card-border-dark dark:bg-card-dark">
+                                <h3 class="mb-4 text-xl font-bold text-primary">FAQs</h3>
+                                <div class="space-y-2">
+                                    <details class="group rounded-md bg-input-light p-3 dark:bg-input-dark">
+                                        <summary
+                                            class="flex cursor-pointer list-none items-center justify-between text-sm font-medium text-foreground-light dark:text-foreground-dark">
+                                            How do I register?
+                                            <span class="transition-transform group-open:rotate-180">
+                                                <span class="material-symbols-outlined">expand_more</span>
+                                            </span>
+                                        </summary>
+                                        <p class="mt-2 text-sm text-subtle-light dark:text-subtle-dark">Registration can
+                                            be done through our mobile app or website. You will need to provide basic
+                                            information and verification from your local Mahallu committee.</p>
+                                    </details>
+                                    <details class="group rounded-md bg-input-light p-3 dark:bg-input-dark">
+                                        <summary
+                                            class="flex cursor-pointer list-none items-center justify-between text-sm font-medium text-foreground-light dark:text-foreground-dark">
+                                            What services do you offer?
+                                            <span class="transition-transform group-open:rotate-180">
+                                                <span class="material-symbols-outlined">expand_more</span>
+                                            </span>
+                                        </summary>
+                                        <p class="mt-2 text-sm text-subtle-light dark:text-subtle-dark">We offer a wide
+                                            range of services including matrimonial assistance, legal guidance,
+                                            financial support schemes, and community event organization.</p>
+                                    </details>
+                                    <details class="group rounded-md bg-input-light p-3 dark:bg-input-dark">
+                                        <summary
+                                            class="flex cursor-pointer list-none items-center justify-between text-sm font-medium text-foreground-light dark:text-foreground-dark">
+                                            How can I contribute?
+                                            <span class="transition-transform group-open:rotate-180">
+                                                <span class="material-symbols-outlined">expand_more</span>
+                                            </span>
+                                        </summary>
+                                        <p class="mt-2 text-sm text-subtle-light dark:text-subtle-dark">You can
+                                            contribute by volunteering for community events, donating to our welfare
+                                            funds, or sharing your expertise in our guidance programs.</p>
+                                    </details>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+</body>
+
+</html>

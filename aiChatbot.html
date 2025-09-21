@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="utf-8" />
+    <title>MahalluConnect - AI Chatbot</title>
+    <link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <style type="text/tailwindcss">
+        :root {
+            --primary-color: #17cf17;
+            --primary-light: #e8f9e8;
+            --primary-dark: #12a812;
+            --background-light: #f1f5f9;
+            --background-dark: #020617;
+            --text-light: #475569;
+            --text-dark: #e2e8f0;
+            --card-light: #ffffff;
+            --card-dark: #0f172a;
+    }
+    body {
+      font-family: 'Sora', sans-serif;
+    }
+    .glassmorphism {
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+    .dark .glassmorphism {
+        background: rgba(15, 23, 42, 0.2);
+        border: 1px solid rgba(23, 207, 23, 0.1);
+    }
+    .brand-gradient {
+      background: linear-gradient(to right, var(--primary-color), #4e8d6a);
+    }
+  </style>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "var(--primary-color)",
+                        "primary-light": "var(--primary-light)",
+                        "primary-dark": "var(--primary-dark)",
+                        "background-light": "var(--background-light)",
+                        "background-dark": "var(--background-dark)",
+                        "text-light": "var(--text-light)",
+                        "text-dark": "var(--text-dark)",
+                        "card-light": "var(--card-light)",
+                        "card-dark": "var(--card-dark)",
+                    },
+                },
+            },
+        };
+    </script>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+    <div class="flex flex-col min-h-screen">
+        <header class="bg-white/30 backdrop-blur-lg sticky top-0 z-20 border-b border-white/40">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-20">
+                    <div class="flex items-center gap-3">
+                        <div class="flex-shrink-0">
+                            <svg class="h-10 w-10 text-primary" fill="none" viewBox="0 0 48 48"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path clip-rule="evenodd"
+                                    d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z"
+                                    fill="currentColor" fill-rule="evenodd"></path>
+                            </svg>
+                        </div>
+                        <h1 class="text-2xl font-bold text-text-light dark:text-text-dark">MahalluConnect</h1>
+                    </div>
+                    <nav class="hidden md:flex items-center space-x-2">
+                        <a class="text-base font-medium text-text-light dark:text-text-dark hover:text-primary transition-colors px-3 py-2 rounded-md" href="./homepage.html">Home</a>
+                        <div class="relative group">
+                            <button class="text-base font-medium text-text-light dark:text-text-dark hover:text-primary transition-colors px-3 py-2 rounded-md flex items-center">
+                                <span>About Us</span>
+                                <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-card-light dark:bg-card-dark rounded-md shadow-lg py-2 w-48 z-10">
+                                <a href="#" class="block px-4 py-2 text-sm text-text-light dark:text-text-dark hover:bg-primary-light dark:hover:bg-primary-dark/20">Our Federation (SMF)</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-text-light dark:text-text-dark hover:bg-primary-light dark:hover:bg-primary-dark/20">Our Vision & Mission</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-text-light dark:text-text-dark hover:bg-primary-light dark:hover:bg-primary-dark/20">Leadership Team</a>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="text-base font-medium text-text-light dark:text-text-dark hover:text-primary transition-colors px-3 py-2 rounded-md flex items-center">
+                                <span>Services</span>
+                                <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-card-light dark:bg-card-dark rounded-md shadow-lg py-2 w-48 z-10">
+                                <a href="#" class="block px-4 py-2 text-sm text-text-light dark:text-text-dark hover:bg-primary-light dark:hover:bg-primary-dark/20">Community Support</a>
+                                <a href="./communityIssues.html" class="block px-4 py-2 text-sm text-text-light dark:text-text-dark hover:bg-primary-light dark:hover:bg-primary-dark/20">Issues & Fatwas Hub</a>
+                                <a href="./MuslimAppeal.html" class="block px-4 py-2 text-sm text-text-light dark:text-text-dark hover:bg-primary-light dark:hover:bg-primary-dark/20">Muslim Appeal</a>
+                                <a href="./aashwas.html" class="block px-4 py-2 text-sm text-text-light dark:text-text-dark hover:bg-primary-light dark:hover:bg-primary-dark/20">Aashwas (Counselling)</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-text-light dark:text-text-dark hover:bg-primary-light dark:hover:bg-primary-dark/20">Mahallu Help Desk</a>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="text-base font-medium text-text-light dark:text-text-dark hover:text-primary transition-colors px-3 py-2 rounded-md flex items-center">
+                                <span>Education</span>
+                                <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-card-light dark:bg-card-dark rounded-md shadow-lg py-2 w-56 z-10">
+                                <a href="./educatinalHub.html" class="block px-4 py-2 text-sm text-text-light dark:text-text-dark hover:bg-primary-light dark:hover:bg-primary-dark/20">Courses & Learning Hub</a>
+                                <a href="./CampaignAntiDrug.html" class="block px-4 py-2 text-sm text-text-light dark:text-text-dark hover:bg-primary-light dark:hover:bg-primary-dark/20">Campaign Against Drug Addiction</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-text-light dark:text-text-dark hover:bg-primary-light dark:hover:bg-primary-dark/20">Career Guidance</a>
+                            </div>
+                        </div>
+                        <a class="text-base font-medium text-text-light dark:text-text-dark hover:text-primary transition-colors px-3 py-2 rounded-md" href="./sundookAndZakath.html">Financial</a>
+                        <a class="text-base font-medium text-text-light dark:text-text-dark hover:text-primary transition-colors px-3 py-2 rounded-md" href="./mahallDetails.html">Mahall Finder</a>
+                        <a class="text-base font-medium text-text-light dark:text-text-dark hover:text-primary transition-colors px-3 py-2 rounded-md" href="./SquadVisitor.html">Community</a>
+                    </nav>
+                    <div class="flex items-center gap-4">
+                        <button
+                            class="p-2 rounded-full text-text-light dark:text-text-dark hover:bg-white/50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-light">
+                            <span class="material-symbols-outlined">notifications</span>
+                        </button>
+                        <div class="w-12 h-12 rounded-full bg-cover bg-center border-2 border-white/80 shadow-md"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBwbJIcE8FkFdA5ZL0Dm7xLy4DqKsZwVV4jMdx7MiGMcFvNPzi0B_gafOpt3irxhIfO5w_IthOI_ihI4aQLyWczu4_iJfvPwCB0bFwZAqC7TzNY_KXVWAAB1vRtYIIxR6ksIKjLMLLu5tKbnX9-m_ikb2n0xjhOJZz0uGr793QczkGQ5X_PZCWm9B8u5h4RlbVOQGfvwH21glKZVr56MwkAUN2P4h0kcPraE261bs8DUlCozL2hHKchNZJrSKLTuAORBegtD8owwASm');">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main class="flex-grow flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+            <div class="w-full max-w-5xl mx-auto space-y-8">
+                <div class="text-center">
+                    <h2 class="text-4xl font-bold text-text-light dark:text-text-dark sm:text-5xl">AI Chatbot</h2>
+                    <p class="mt-4 text-lg text-text-light dark:text-text-dark">Your intelligent assistant for all things MahalluConnect.</p>
+                </div>
+                <div class="glassmorphism rounded-2xl shadow-2xl p-6 space-y-6">
+                    <div class="space-y-6 h-[60vh] overflow-y-auto pr-4">
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-10 h-10 rounded-full brand-gradient flex items-center justify-center flex-shrink-0 shadow-lg">
+                                <span class="material-symbols-outlined text-white text-xl">smart_toy</span>
+                            </div>
+                            <div class="bg-white/60 p-4 rounded-xl rounded-tl-none max-w-lg shadow-md">
+                                <p class="text-base text-text-light dark:text-text-dark">السلام عليكم (As-salamu alaykum)! How can I assist
+                                    you today? Feel free to ask about our services, Islamic guidance, or community
+                                    events.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 justify-end">
+                            <div class="bg-primary p-4 rounded-xl rounded-tr-none max-w-lg shadow-lg">
+                                <p class="text-base text-white">What are the timings for the daily prayers (Salat)?</p>
+                            </div>
+                            <div class="w-10 h-10 rounded-full bg-gray-300 flex-shrink-0 bg-cover bg-center shadow-md"
+                                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBwbJIcE8FkFdA5ZL0Dm7xLy4DqKsZwVV4jMdx7MiGMcFvNPzi0B_gafOpt3irxhIfO5w_IthOI_ihI4aQLyWczu4_iJfvPwCB0bFwZAqC7TzNY_KXVWAAB1vRtYIIxR6ksIKjLMLLu5tKbnX9-m_ikb2n0xjhOJZz0uGr793QczkGQ5X_PZCWm9B8u5h4RlbVOQGfvwH21glKZVr56MwkAUN2P4h0kcPraE261bs8DUlCozL2hHKchNZJrSKLTuAORBegtD8owwASm');">
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-10 h-10 rounded-full brand-gradient flex items-center justify-center flex-shrink-0 shadow-lg">
+                                <span class="material-symbols-outlined text-white text-xl">smart_toy</span>
+                            </div>
+                            <div class="bg-white/60 p-4 rounded-xl rounded-tl-none max-w-lg shadow-md">
+                                <p class="text-base text-text-light dark:text-text-dark">Of course. Could you please share your location so I
+                                    can provide the accurate prayer times for your area? إن شاء الله (Insha'Allah).</p>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 text-center">
+                            <div
+                                class="glassmorphism p-3 rounded-lg text-sm text-text-light dark:text-text-dark cursor-pointer hover:bg-white/40 transition">
+                                ما هو الزكاة؟ (What is Zakat?)</div>
+                            <div
+                                class="glassmorphism p-3 rounded-lg text-sm text-text-light dark:text-text-dark cursor-pointer hover:bg-white/40 transition">
+                                Community Events</div>
+                            <div
+                                class="glassmorphism p-3 rounded-lg text-sm text-text-light dark:text-text-dark cursor-pointer hover:bg-white/40 transition">
+                                Legal Aid Request</div>
+                            <div
+                                class="glassmorphism p-3 rounded-lg text-sm text-text-light dark:text-text-dark cursor-pointer hover:bg-white/40 transition">
+                                كيف يمكنني التطوع؟ (How can I volunteer?)</div>
+                        </div>
+                    </div>
+                    <div class="pt-6 border-t border-white/30">
+                        <div class="relative">
+                            <textarea
+                                class="form-textarea w-full resize-none rounded-xl border-white/50 bg-white/40 focus:ring-primary focus:border-primary transition duration-150 ease-in-out py-3 pl-4 pr-14 text-base text-text-light dark:text-text-dark placeholder-gray-500"
+                                placeholder="Type your message here..." rows="2"></textarea>
+                            <button
+                                class="absolute right-3 top-1/2 -translate-y-1/2 p-2.5 rounded-full brand-gradient text-white hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-light shadow-lg">
+                                <span class="material-symbols-outlined">send</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>

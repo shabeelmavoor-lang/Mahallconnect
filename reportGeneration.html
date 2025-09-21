@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>MahalluConnect - Report Generation</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&amp;display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": {
+                            DEFAULT: "#a7c957",
+                            "light": "#d4e4b8",
+                            "dark": "#82a043"
+                        },
+                        "background": {
+                            DEFAULT: "#ffffff",
+                            "light": "#ffffff",
+                            "dark": "#121821"
+                        },
+                        "foreground": {
+                            DEFAULT: "#000000",
+                            "light": "#000000",
+                            "dark": "#ffffff"
+                        },
+                        "card": {
+                            DEFAULT: "rgba(255, 255, 255, 0.4)",
+                            "light": "rgba(255, 255, 255, 0.4)",
+                            "dark": "rgba(255, 255, 255, 0.1)"
+                        },
+                        "border": {
+                            DEFAULT: "rgba(0, 0, 0, 0.1)",
+                            "light": "rgba(0, 0, 0, 0.1)",
+                            "dark": "rgba(255, 255, 255, 0.2)"
+                        },
+                    },
+                    fontFamily: {
+                        'sora': ['Sora', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        'xl': '1rem',
+                        '2xl': '1.5rem',
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Sora', sans-serif;
+        }
+
+        .glassmorphism {
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid var(--border-color);
+        }
+
+        .dark .glassmorphism {
+            --card-bg: theme('colors.card.dark');
+            --border-color: theme('colors.border.dark');
+        }
+
+        .light .glassmorphism {
+            --card-bg: rgba(255, 255, 255, 0.7);
+            --border-color: rgba(230, 230, 230, 0.9);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light text-foreground-light">
+    <div class="flex flex-col min-h-screen">
+        <header class="sticky top-0 z-50">
+            <nav class="glassmorphism rounded-b-2xl mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-20">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0">
+                            <h1 class="text-2xl font-bold text-primary">MahalluConnect</h1>
+                        </div>
+                    </div>
+                    <div class="hidden md:block">
+                        <div class="ml-10 flex items-baseline space-x-1">
+                            <a class="px-3 py-2 rounded-xl text-sm font-medium text-gray-700 hover:bg-primary/20 transition-colors" href="./homepage.html">Home</a>
+                            <div class="relative group">
+                                <button class="px-3 py-2 rounded-xl text-sm font-medium text-gray-700 hover:bg-primary/20 transition-colors flex items-center">
+                                    <span>About Us</span>
+                                    <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                </button>
+                                <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Federation (SMF)</a>
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Vision & Mission</a>
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Leadership Team</a>
+                                </div>
+                            </div>
+                            <div class="relative group">
+                                <button class="px-3 py-2 rounded-xl text-sm font-medium text-gray-700 hover:bg-primary/20 transition-colors flex items-center">
+                                    <span>Services</span>
+                                    <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                </button>
+                                <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Community Support</a>
+                                    <a href="./communityIssues.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Issues & Fatwas Hub</a>
+                                    <a href="./MuslimAppeal.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Muslim Appeal</a>
+                                    <a href="./aashwas.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Aashwas (Counselling)</a>
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Mahallu Help Desk</a>
+                                </div>
+                            </div>
+                            <div class="relative group">
+                                <button class="px-3 py-2 rounded-xl text-sm font-medium text-gray-700 hover:bg-primary/20 transition-colors flex items-center">
+                                    <span>Education</span>
+                                    <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                </button>
+                                <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-56 z-10">
+                                    <a href="./educatinalHub.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Courses & Learning Hub</a>
+                                    <a href="./CampaignAntiDrug.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Campaign Against Drug Addiction</a>
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Career Guidance</a>
+                                </div>
+                            </div>
+                            <a class="px-3 py-2 rounded-xl text-sm font-medium text-gray-700 hover:bg-primary/20 transition-colors" href="./sundookAndZakath.html">Financial</a>
+                            <a class="px-3 py-2 rounded-xl text-sm font-medium text-gray-700 hover:bg-primary/20 transition-colors" href="./mahallDetails.html">Mahall Finder</a>
+                            <a class="px-3 py-2 rounded-xl text-sm font-medium text-gray-700 hover:bg-primary/20 transition-colors" href="./SquadVisitor.html">Community</a>
+                            <div class="relative group">
+                                <button class="px-3 py-2 rounded-xl text-sm font-medium text-gray-700 hover:bg-primary/20 transition-colors flex items-center">
+                                    <span>Admin Tools</span>
+                                    <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                </button>
+                                <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-56 z-10">
+                                    <a href="./registrationManagment.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Admin Dashboard</a>
+                                    <a href="./reportGeneration.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Financial Reports</a>
+                                    <a href="./q&AManagment.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Legal Appeal Management</a>
+                                    <a href="./UnitHub.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Unit Dashboard</a>
+                                    <a href="./CampaignAntiDrug.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Drug Campaign Reporting</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <button class="p-2 rounded-full text-gray-700 hover:bg-primary/20 transition-colors">
+                            <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341A6.002 6.002 0 006 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"
+                                    stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                            </svg>
+                        </button>
+                        <div class="w-10 h-10 rounded-full bg-cover bg-center"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAvRf1emgU-lL399IAhzPRNSgOfCziP01irF_fh2I9Agffe9O5jNXjKPQ-EkTQzQEuALuXj9nOjJv-RdDcSTZIFQ-jE9r8R7OBtiP2qzxBupMeIPKQWj3jknbNDaj-tQZUzLkOjwrB678MsKQDeWkO8AgCB1DTs76E7ZaSw-2JT9eUJyqSy71SPJ4Z4dPb03ryINmynSJ6JhbO8G0DrROvuqjJ2JZX1NFx_z0_WsjGNeN5N_A2fKQPlnzQJ_3_Eg3KCzssLkAtFpZXk')">
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="max-w-7xl mx-auto">
+                <div class="mb-12 text-center">
+                    <h2 class="text-4xl md:text-5xl font-bold text-gray-800">Report Generation &amp; Publishing</h2>
+                    <p class="mt-4 text-lg text-gray-500">Create, visualize, and publish official financial reports.</p>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <div class="lg:col-span-1 space-y-8">
+                        <div class="glassmorphism rounded-2xl p-6">
+                            <h3 class="text-xl font-bold text-gray-800 mb-4">Report Parameters</h3>
+                            <div class="space-y-4">
+                                <select
+                                    class="w-full bg-white/50 border-border border rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary text-gray-700">
+                                    <option>Select Report Type</option>
+                                    <option>Annual Financial Statement</option>
+                                    <option>Quarterly Expense Report</option>
+                                    <option>Donation Summary</option>
+                                </select>
+                                <div class="grid grid-cols-2 gap-4">
+                                    <input
+                                        class="w-full bg-white/50 border-border border rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary text-gray-700"
+                                        placeholder="Start Date" type="date" />
+                                    <input
+                                        class="w-full bg-white/50 border-border border rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary text-gray-700"
+                                        placeholder="End Date" type="date" />
+                                </div>
+                                <select
+                                    class="w-full bg-white/50 border-border border rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary text-gray-700">
+                                    <option>Select Categories</option>
+                                    <option>All Categories</option>
+                                    <option>Operational Costs</option>
+                                    <option>Charity &amp; Zakat</option>
+                                    <option>Event Expenses</option>
+                                </select>
+                                <button
+                                    class="w-full bg-primary text-white font-bold py-3 px-4 rounded-xl hover:opacity-90 transition-opacity">Generate
+                                    Report</button>
+                            </div>
+                        </div>
+                        <div class="glassmorphism rounded-2xl p-6">
+                            <h3 class="text-xl font-bold text-gray-800 mb-4">Publishing &amp; Signatures</h3>
+                            <div class="space-y-4">
+                                <input
+                                    class="w-full bg-white/50 border-border border rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary text-gray-700"
+                                    placeholder="Treasurer's Name" type="text" />
+                                <input
+                                    class="w-full bg-white/50 border-border border rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary text-gray-700"
+                                    placeholder="Treasurer's Email" type="email" />
+                                <button
+                                    class="w-full bg-primary/20 text-primary-dark font-bold py-3 px-4 rounded-xl hover:bg-primary/30 transition-colors">Request
+                                    E-Signature</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-2 space-y-8">
+                        <div class="glassmorphism rounded-2xl p-6">
+                            <h3 class="text-xl font-bold text-gray-800 mb-4">Report Preview</h3>
+                            <div
+                                class="aspect-w-16 aspect-h-9 bg-gray-50 rounded-xl overflow-hidden border border-border">
+                                <img alt="Report Preview" class="object-cover w-full h-full"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8hqrsLXoA5sccDZWAliCr6wnmrSnYmtWCbufi3VL5XF2ouGLuAnldd5R0BY8ES6wmMBJXN08iWVd7VHlsS0QFp9xEe-j7ABEsz_yw1aqS1OxY9sFOcBJun_D12QUSra7OERRtZOnIKAJB2gOYcMeDFGNO7FcRTh0-ffA32jH4xlsYaYzewBjEQKYxT1mivdxlajZH7NKZqahJKzBowFuPpadEvXvlKZFSVlCUK1Z9qSTwNw1cYtDDHu16vc15UbbSpqoU0bqsyeAH" />
+                            </div>
+                            <p class="mt-4 text-sm text-gray-500">Preview the generated financial report. This includes
+                                all selected parameters, data visualizations, and e-signature fields.</p>
+                        </div>
+                        <div class="glassmorphism rounded-2xl p-6">
+                            <h3 class="text-xl font-bold text-gray-800 mb-4">Data Visualizations</h3>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div class="bg-white/30 rounded-xl p-4 border border-border">
+                                    <p class="font-semibold text-gray-700">Income vs. Expenses</p>
+                                    <p class="text-2xl font-bold text-primary">$120,000</p>
+                                    <div class="h-40 mt-4">
+                                        <svg height="100%" preserveAspectRatio="none" viewBox="0 0 200 100"
+                                            width="100%">
+                                            <rect fill="#a7c957" height="80" rx="4" width="20" x="10" y="20"></rect>
+                                            <rect fill="#d4e4b8" height="60" rx="4" width="20" x="40" y="40"></rect>
+                                            <rect fill="#a7c957" height="40" rx="4" width="20" x="70" y="60"></rect>
+                                            <rect fill="#d4e4b8" height="90" rx="4" width="20" x="100" y="10"></rect>
+                                            <rect fill="#a7c957" height="50" rx="4" width="20" x="130" y="50"></rect>
+                                            <rect fill="#d4e4b8" height="70" rx="4" width="20" x="160" y="30"></rect>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="bg-white/30 rounded-xl p-4 border border-border">
+                                    <p class="font-semibold text-gray-700">Category-wise Spending</p>
+                                    <p class="text-2xl font-bold text-primary-dark">$85,000</p>
+                                    <div class="h-40 mt-4">
+                                        <svg height="100%" viewBox="0 0 100 100" width="100%">
+                                            <circle cx="50" cy="50" fill="transparent" r="40" stroke="#f0f0f0"
+                                                stroke-width="10"></circle>
+                                            <circle cx="50" cy="50" fill="transparent" r="40" stroke="#a7c957"
+                                                stroke-dasharray="251.2" stroke-dashoffset="62.8" stroke-width="10"
+                                                transform="rotate(-90 50 50)"></circle>
+                                            <circle cx="50" cy="50" fill="transparent" r="40" stroke="#d4e4b8"
+                                                stroke-dasharray="251.2" stroke-dashoffset="150.72" stroke-width="10"
+                                                transform="rotate(90 50 50)"></circle>
+                                            <text class="font-bold" fill="currentColor" font-size="12"
+                                                text-anchor="middle" x="50" y="55">75%</text>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-8 flex justify-end">
+                            <button
+                                class="bg-primary text-white font-bold py-4 px-8 rounded-xl text-lg hover:opacity-90 transition-opacity shadow-lg shadow-primary/30">Publish
+                                Report</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>

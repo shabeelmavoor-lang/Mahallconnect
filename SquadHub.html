@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>MahalluConnect - User Hub</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#333333",
+                        "secondary": "#F8F9FA",
+                        "accent": "#a7c957",
+                        "background": "#FFFFFF",
+                        "highlight": "#a7c957"
+                    },
+                    fontFamily: {
+                        "sora": ["Sora", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.75rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        "glass": "0 4px 30px rgba(0, 0, 0, 0.1)",
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+
+<body class="font-sora bg-background text-primary">
+    <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+        <div
+            class="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-highlight/20 via-highlight/5 to-secondary opacity-30">
+        </div>
+        <div class="relative flex h-full grow flex-col z-10">
+            <header class="flex items-center justify-between whitespace-nowrap px-10 py-4 glassmorphism shadow-glass">
+                <div class="flex items-center gap-3 text-primary">
+                    <svg class="h-8 w-8 text-highlight" fill="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15.5v-3.5L7.5 14v-1.5L11 10V8.5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5v3.5l3.5.01v1.5L14 15.5v3.5h-3z">
+                        </path>
+                    </svg>
+                    <h1 class="text-2xl font-bold">MahalluConnect</h1>
+                </div>
+                <nav class="hidden md:flex items-center gap-2 font-medium text-gray-700">
+                    <a class="hover:text-highlight transition-colors px-3 py-2 rounded-md" href="./homepage.html">Home</a>
+                    <div class="relative group">
+                        <button class="hover:text-highlight transition-colors px-3 py-2 rounded-md flex items-center">
+                            <span>About Us</span>
+                            <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                        </button>
+                        <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Federation (SMF)</a>
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Vision & Mission</a>
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Leadership Team</a>
+                        </div>
+                    </div>
+                    <div class="relative group">
+                        <button class="hover:text-highlight transition-colors px-3 py-2 rounded-md flex items-center">
+                            <span>Services</span>
+                            <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                        </button>
+                        <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Community Support</a>
+                            <a href="./communityIssues.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Issues & Fatwas Hub</a>
+                            <a href="./MuslimAppeal.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Muslim Appeal</a>
+                            <a href="./aashwas.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Aashwas (Counselling)</a>
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Mahallu Help Desk</a>
+                        </div>
+                    </div>
+                    <div class="relative group">
+                        <button class="hover:text-highlight transition-colors px-3 py-2 rounded-md flex items-center">
+                            <span>Education</span>
+                            <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                        </button>
+                        <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-56 z-10">
+                            <a href="./educatinalHub.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Courses & Learning Hub</a>
+                            <a href="./CampaignAntiDrug.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Campaign Against Drug Addiction</a>
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Career Guidance</a>
+                        </div>
+                    </div>
+                    <a class="hover:text-highlight transition-colors px-3 py-2 rounded-md" href="./sundookAndZakath.html">Financial</a>
+                    <a class="hover:text-highlight transition-colors px-3 py-2 rounded-md" href="./mahallDetails.html">Mahall Finder</a>
+                    <a class="text-highlight font-semibold px-3 py-2 rounded-md" href="./SquadVisitor.html">Community</a>
+                </nav>
+                <div class="flex items-center gap-4">
+                    <button class="relative rounded-full p-2 hover:bg-gray-100 transition-colors">
+                        <svg class="h-6 w-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341A6.002 6.002 0 006 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"
+                                stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                        </svg>
+                        <span
+                            class="absolute top-1 right-1 block h-2 w-2 rounded-full bg-accent ring-2 ring-background"></span>
+                    </button>
+                    <div class="h-10 w-10 rounded-full bg-cover bg-center"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDRx_-qikpOksyDdsu2XA7xVgqPg-_WpPncZAbtB-TPmVJRI1ggO-xBPGT7it6L4F-HWDCKQoOriYofeDU_AOWD-8ll7Ay6sfTm8hyDcRx_iSVRhTrl6b2qy1qOLKks-ppfIpPB6-4qSFPAn6iTxHrRWrZx9LyQkvNRtrJckjAM5Dtr50HlLhA8tcHAZAJ-o_mMSrGvl3qpNrQyT1FMHfY5B9yAdBsw2c8q1sD5KZrUIU01yDLOH9XM7JlhpzH_PLk58OCcyu7SWyhl");'>
+                    </div>
+                </div>
+            </header>
+            <main class="flex flex-1 p-4 md:p-6 lg:p-8 gap-6">
+                <aside class="w-full max-w-xs flex-col gap-4 hidden md:flex">
+                    <div class="glassmorphism rounded-xl shadow-glass p-4 flex-1 flex flex-col">
+                        <div class="flex border-b border-gray-200 mb-4">
+                            <button
+                                class="flex-1 text-center py-2 text-sm font-semibold border-b-2 border-highlight text-highlight">Direct</button>
+                            <button
+                                class="flex-1 text-center py-2 text-sm font-medium text-gray-500 hover:text-primary transition-colors">Groups</button>
+                            <button
+                                class="flex-1 text-center py-2 text-sm font-medium text-gray-500 hover:text-primary transition-colors">Nearby</button>
+                        </div>
+                        <div class="flex-1 space-y-2 overflow-y-auto">
+                            <div class="flex items-center gap-4 p-3 rounded-lg bg-highlight/10 cursor-pointer">
+                                <div class="relative">
+                                    <div class="h-12 w-12 rounded-full bg-cover bg-center"
+                                        style='background-image: url("./assets/women\ 3.jpg");'>
+                                    </div>
+                                    <span
+                                        class="absolute bottom-0 right-0 block h-3 w-3 rounded-full bg-accent ring-2 ring-white"></span>
+                                </div>
+                                <div class="flex-1">
+                                    <p class="font-semibold text-primary">Aisha Khan</p>
+                                    <p class="text-xs text-gray-500 truncate">Alhamdulillah, I'm fine too...</p>
+                                </div>
+                                <span class="text-xs text-gray-400">2h</span>
+                            </div>
+                            <div
+                                class="flex items-center gap-4 p-3 rounded-lg hover:bg-gray-100/50 cursor-pointer transition-colors">
+                                <div class="h-12 w-12 rounded-full bg-cover bg-center"
+                                    style='background-image: url("./assets/men\ 1.jpg");'>
+                                </div>
+                                <div class="flex-1">
+                                    <p class="font-semibold text-primary">Omar Hassan</p>
+                                    <p class="text-xs text-gray-500 truncate">Last message: 1d ago</p>
+                                </div>
+                                <span class="text-xs text-gray-400">1d</span>
+                            </div>
+                            <div
+                                class="flex items-center gap-4 p-3 rounded-lg hover:bg-gray-100/50 cursor-pointer transition-colors">
+                                <div class="h-12 w-12 rounded-full bg-cover bg-center"
+                                    style='background-image: url("./assets/women\ 1.jpg");'>
+                                </div>
+                                <div class="flex-1">
+                                    <p class="font-semibold text-primary">Fatima Ali</p>
+                                    <p class="text-xs text-gray-500 truncate">Last message: 3d ago</p>
+                                </div>
+                                <span class="text-xs text-gray-400">3d</span>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+                <section class="flex-1 flex flex-col glassmorphism rounded-xl shadow-glass overflow-hidden">
+                    <header class="flex items-center gap-4 p-4 border-b border-gray-200">
+                        <div class="h-12 w-12 rounded-full bg-cover bg-center"
+                            style='background-image: url("./assets/women\ 3.jpg");'>
+                        </div>
+                        <div>
+                            <h2 class="text-lg font-bold text-highlight">Aisha Khan</h2>
+                            <p class="text-sm text-accent flex items-center gap-2">
+                                <span class="h-2 w-2 rounded-full bg-accent inline-block"></span>
+                                Active now
+                            </p>
+                        </div>
+                    </header>
+                    <div class="flex-1 p-6 space-y-6 overflow-y-auto bg-white/50">
+                        <div class="flex items-end gap-3 max-w-lg">
+                            <div class="h-8 w-8 rounded-full bg-cover bg-center shrink-0"
+                                style='background-image: url("./assets/women\ 3.jpg");'>
+                            </div>
+                            <div class="space-y-1">
+                                <div class="bg-gray-100 text-primary rounded-lg rounded-bl-none p-3">
+                                    <p>Assalamu Alaikum, brother. How are you doing?</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex items-end gap-3 justify-end">
+                            <div class="space-y-1 max-w-lg">
+                                <div class="bg-highlight text-white rounded-lg rounded-br-none p-3">
+                                    <p>Wa Alaikum Assalam, sister. I'm doing well, thank you. How about you?</p>
+                                </div>
+                            </div>
+                            <div class="h-8 w-8 rounded-full bg-cover bg-center shrink-0"
+                                style='background-image: url("./assets/men\ 2.jpg");'>
+                            </div>
+                        </div>
+                        <div class="flex items-end gap-3 max-w-lg">
+                            <div class="h-8 w-8 rounded-full bg-cover bg-center shrink-0"
+                                style='background-image: url("./assets/women\ 3.jpg");'>
+                            </div>
+                            <div class="space-y-1">
+                                <div class="bg-gray-100 text-primary rounded-lg rounded-bl-none p-3">
+                                    <p>Alhamdulillah, I'm fine too. I wanted to discuss the upcoming community event.
+                                        Are you available to chat?</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <footer class="p-4 border-t border-gray-200">
+                        <div class="flex items-center gap-4">
+                            <input
+                                class="flex-1 bg-gray-100/60 border-none rounded-full py-3 px-5 text-primary placeholder-gray-400 focus:ring-2 focus:ring-highlight transition-shadow"
+                                placeholder="Type your message..." type="text" />
+                            <button class="p-3 rounded-full hover:bg-gray-100 transition-colors">
+                                <svg class="h-6 w-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13"
+                                        stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                                </svg>
+                            </button>
+                            <button
+                                class="bg-highlight text-white font-semibold rounded-full py-3 px-6 hover:bg-opacity-90 transition-opacity">
+                                Send
+                            </button>
+                        </div>
+                    </footer>
+                </section>
+            </main>
+        </div>
+    </div>
+
+</body>
+
+</html>

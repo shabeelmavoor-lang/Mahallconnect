@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>MahalluConnect - Sufi Thareeqa Coordination</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <style type="text/tailwindcss">
+        :root {
+            --brand-primary: #a7c957;
+            --brand-background: #ffffff;
+            --brand-secondary-text: #6b7280;
+            --brand-primary-text: #1f2937;
+            --brand-primary-light: #d4e3bb;
+            --brand-secondary-bg: #f9fafb;
+            --border-color: rgba(0, 0, 0, 0.08);
+        }
+        body {
+            font-family: 'Sora', sans-serif;
+            background-color: var(--brand-background);
+            color: var(--brand-primary-text);
+        }
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--border-color);
+        }
+    </style>
+</head>
+
+<body class="text-gray-800">
+    <div class="flex h-screen bg-white">
+        <div class="flex flex-col w-full">
+            <header
+                class="flex items-center justify-between px-6 py-4 shadow-sm bg-white/70 backdrop-blur-md border-b border-[var(--border-color)]">
+                <div class="flex items-center gap-3">
+                    <img alt="MahalluConnect Logo" class="w-10 h-10 rounded-full"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-HjdspxxM8QTilDJqWAtPPtqbuFTaiLranS7W5fgWDKFXAQgiX-MPaoS5RQrEqebrXqH8XDjeDc6wUTAKWqaYGaEY_eP77OuLfSlewShjB0xU1Q49oI62HbZAoCnGf4hBDnLOWRhM7N0E2GgDWNnqrKQ8vUxATtIbLDg6sBcJSL7hFsHHly6sg_NOx60NaL7OngWRBF1EUYxj-gmFHUrFUZohsz5XHFEG0s393cMozuAVPpIDnDQzDPfpODVTld9mPXroK6123TmT" />
+                    <h1 class="text-xl font-bold text-[var(--brand-primary-text)]">MahalluConnect</h1>
+                </div>
+                <nav class="hidden md:flex items-center gap-2 text-sm font-medium">
+                    <a class="text-[var(--brand-secondary-text)] hover:text-[var(--brand-primary)] px-3 py-2 rounded-md" href="./homepage.html">Home</a>
+                    <div class="relative group">
+                        <button class="text-[var(--brand-secondary-text)] hover:text-[var(--brand-primary)] px-3 py-2 rounded-md flex items-center">
+                            <span>About Us</span>
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Federation (SMF)</a>
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Vision & Mission</a>
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Leadership Team</a>
+                        </div>
+                    </div>
+                    <div class="relative group">
+                        <button class="text-[var(--brand-secondary-text)] hover:text-[var(--brand-primary)] px-3 py-2 rounded-md flex items-center">
+                            <span>Services</span>
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Community Support</a>
+                            <a href="./communityIssues.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Issues & Fatwas Hub</a>
+                            <a href="./MuslimAppeal.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Muslim Appeal</a>
+                            <a href="./aashwas.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Aashwas (Counselling)</a>
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Mahallu Help Desk</a>
+                        </div>
+                    </div>
+                    <div class="relative group">
+                        <button class="text-[var(--brand-secondary-text)] hover:text-[var(--brand-primary)] px-3 py-2 rounded-md flex items-center">
+                            <span>Education</span>
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-56 z-10">
+                            <a href="./educatinalHub.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Courses & Learning Hub</a>
+                            <a href="./CampaignAntiDrug.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Campaign Against Drug Addiction</a>
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Career Guidance</a>
+                        </div>
+                    </div>
+                    <a class="text-[var(--brand-secondary-text)] hover:text-[var(--brand-primary)] px-3 py-2 rounded-md" href="./sundookAndZakath.html">Financial</a>
+                    <a class="text-[var(--brand-secondary-text)] hover:text-[var(--brand-primary)] px-3 py-2 rounded-md" href="./mahallDetails.html">Mahall Finder</a>
+                    <a class="text-[var(--brand-primary)] font-semibold border-b-2 border-[var(--brand-primary)] pb-1 px-3 py-2 rounded-md" href="./SquadVisitor.html">Community</a>
+                </nav>
+                <div class="flex items-center gap-4">
+                    <button class="p-2 text-[var(--brand-secondary-text)] rounded-full hover:bg-gray-100">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6 6 0 10-12 0v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"
+                                stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    <img alt="User profile" class="w-10 h-10 rounded-full"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3wkfBBwMCrXW-pjcbckz_zLLgLAofMedxmgEfNKNH6DFwrf_uWwb8Zw9pU7CkGzTr0cqeRVaHfOT9h9O6EOhSiWVyz6eyEGdgpA5inXgiKlF9_iJYOrPPT1gOz_scWuw1Kbaw2JU8IsSu7E6aHNKxlRIzmf5Mey6q3j_3BF5lwEZgG-GlFWFd8rFxd3fKIRie0roA3LDEXvifkgYmBFijdsI3hbVRXuvtZfbFmoWbsQNy2t12t1RB4p8aMnpE2S466wrnlJjSsVBI" />
+                </div>
+            </header>
+            <main class="flex-1 overflow-y-auto bg-[var(--brand-secondary-bg)]">
+                <div class="p-8">
+                    <header class="pb-6">
+                        <h1 class="text-4xl font-bold text-[var(--brand-primary-text)]">Sufi Thareeqa Coordination</h1>
+                        <p class="mt-2 text-[var(--brand-secondary-text)]">A serene and organized hub for spiritual
+                            learning and coordination.</p>
+                    </header>
+                    <div class="border-b border-[var(--border-color)]">
+                        <nav aria-label="Tabs" class="flex -mb-px space-x-8">
+                            <a class="px-1 py-4 text-sm font-medium text-[var(--brand-primary)] border-b-2 border-[var(--brand-primary)] whitespace-nowrap"
+                                href="#">Communication</a>
+                            <a class="px-1 py-4 text-sm font-medium text-[var(--brand-secondary-text)] border-b-2 border-transparent whitespace-nowrap hover:text-gray-700 hover:border-gray-200"
+                                href="#">Events</a>
+                            <a class="px-1 py-4 text-sm font-medium text-[var(--brand-secondary-text)] border-b-2 border-transparent whitespace-nowrap hover:text-gray-700 hover:border-gray-200"
+                                href="#">Resources</a>
+                        </nav>
+                    </div>
+                    <div class="grid grid-cols-1 gap-8 mt-8 lg:grid-cols-3">
+                        <div class="lg:col-span-2">
+                            <h2 class="text-2xl font-bold text-[var(--brand-primary-text)]">Shared Calendar</h2>
+                            <div class="mt-4 p-6 rounded-2xl glassmorphism shadow-md">
+                                <div class="flex items-center justify-between">
+                                    <button
+                                        class="p-2 text-[var(--brand-secondary-text)] rounded-full hover:bg-black/5"><svg
+                                            class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path clip-rule="evenodd"
+                                                d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z"
+                                                fill-rule="evenodd"></path>
+                                        </svg></button>
+                                    <h3 class="text-lg font-semibold text-[var(--brand-primary-text)]">July 2024</h3>
+                                    <button
+                                        class="p-2 text-[var(--brand-secondary-text)] rounded-full hover:bg-black/5"><svg
+                                            class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path clip-rule="evenodd"
+                                                d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                                                fill-rule="evenodd"></path>
+                                        </svg></button>
+                                </div>
+                                <div class="grid grid-cols-7 gap-2 mt-6 text-center">
+                                    <div class="text-xs font-bold text-[var(--brand-secondary-text)]">S</div>
+                                    <div class="text-xs font-bold text-[var(--brand-secondary-text)]">M</div>
+                                    <div class="text-xs font-bold text-[var(--brand-secondary-text)]">T</div>
+                                    <div class="text-xs font-bold text-[var(--brand-secondary-text)]">W</div>
+                                    <div class="text-xs font-bold text-[var(--brand-secondary-text)]">T</div>
+                                    <div class="text-xs font-bold text-[var(--brand-secondary-text)]">F</div>
+                                    <div class="text-xs font-bold text-[var(--brand-secondary-text)]">S</div>
+                                </div>
+                                <div
+                                    class="grid grid-cols-7 gap-y-2 mt-2 text-sm text-center text-[var(--brand-primary-text)]">
+                                    <div class="py-2 text-gray-400 col-start-2"></div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">1</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">2</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">3</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">4</div>
+                                    <div class="relative py-2">
+                                        <span
+                                            class="flex items-center justify-center w-8 h-8 mx-auto text-white rounded-full bg-[var(--brand-primary)]">5</span>
+                                        <span
+                                            class="absolute bottom-1.5 left-1/2 -translate-x-1/2 w-1.5 h-1.5 bg-green-500 rounded-full"></span>
+                                    </div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">6</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">7</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">8</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">9</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">10</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">11</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">12</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">13</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">14</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">15</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">16</div>
+                                    <div class="relative py-2">
+                                        <span
+                                            class="flex items-center justify-center w-8 h-8 mx-auto rounded-full cursor-pointer hover:bg-black/5">17</span>
+                                        <span
+                                            class="absolute bottom-1.5 left-1/2 -translate-x-1/2 w-1.5 h-1.5 bg-yellow-500 rounded-full"></span>
+                                    </div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">18</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">19</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">20</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">21</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">22</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">23</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">24</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">25</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">26</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">27</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">28</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">29</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">30</div>
+                                    <div class="py-2 cursor-pointer hover:bg-black/5 rounded-full">31</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-span-1">
+                            <h2 class="text-2xl font-bold text-[var(--brand-primary-text)]">Channels</h2>
+                            <div class="mt-4 space-y-4">
+                                <div
+                                    class="flex items-center gap-4 p-4 transition-all duration-300 rounded-2xl glassmorphism hover:shadow-lg hover:scale-105 cursor-pointer">
+                                    <div
+                                        class="flex items-center justify-center w-12 h-12 rounded-lg bg-[var(--brand-primary-light)] text-[var(--brand-primary)]">
+                                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2.5 12.5c-.28 0-.5.22-.5.5s.22.5.5.5.5-.22.5-.5-.22-.5-.5-.5zM12 14.5c-.28 0-.5.22-.5.5s.22.5.5.5.5-.22.5-.5-.22-.5-.5-.5zM6.5 14.5c-.28 0-.5.22-.5.5s.22.5.5.5.5-.22.5-.5-.22-.5-.5-.5z">
+                                            </path>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-semibold text-[var(--brand-primary-text)]">Private Messaging
+                                        </h3>
+                                        <p class="text-sm text-[var(--brand-secondary-text)]">Secure chats for leaders.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div
+                                    class="flex items-center gap-4 p-4 transition-all duration-300 rounded-2xl glassmorphism hover:shadow-lg hover:scale-105 cursor-pointer">
+                                    <div
+                                        class="flex items-center justify-center w-12 h-12 rounded-lg bg-[var(--brand-primary-light)] text-[var(--brand-primary)]">
+                                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M20 6h-8l-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-2 6h-2v2h-2v-2h-2v-2h2V8h2v2h2v2z">
+                                            </path>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-semibold text-[var(--brand-primary-text)]">Resource Library</h3>
+                                        <p class="text-sm text-[var(--brand-secondary-text)]">Spiritual texts and
+                                            lectures.</p>
+                                    </div>
+                                </div>
+                                <button
+                                    class="w-full h-12 px-4 font-bold text-white rounded-xl bg-[var(--brand-primary)] hover:shadow-lg hover:opacity-90 transition-all duration-300">
+                                    Create New Channel
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+</body>
+
+</html>

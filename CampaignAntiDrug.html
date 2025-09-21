@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>MahalluConnect - Campaign Against Drug Addiction</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <style type="text/tailwindcss">
+        :root {
+        --brand-primary: #a7c957;
+        --brand-background: #FFFFFF;}
+      body {
+        font-family: 'Sora', sans-serif;
+        background-color: var(--brand-background);
+        color: #333;}
+      .glassmorphism {
+        background: rgba(255, 255, 255, 0.6);backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+      .gradient-bg {
+        background-image: linear-gradient(to right top, #f3f9e9, #f7fbeD, #fafcf1, #fdfef6, #ffffff);
+      }
+      .primary-text {
+        color: var(--brand-primary);
+      }
+      .primary-bg {
+        background-color: var(--brand-primary);
+      }
+      .primary-border {
+        border-color: var(--brand-primary);
+      }
+      .hover\:primary-text:hover {
+        color: var(--brand-primary);
+      }
+      .text-gray-600 {
+          color: #718096;
+      }
+      .text-gray-700 {
+          color: #4a5568;
+      }
+       .text-gray-500 {
+          color: #a0aec0;
+      }
+       .border-green-200\/50 {
+           border-color: rgba(167, 201, 87, 0.3);}
+       .hover\:border-green-300:hover {
+            border-color: rgba(167, 201, 87, 0.5);
+       }
+        .hover\:bg-green-100\/50:hover {
+            background-color: rgba(167, 201, 87, 0.1);
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+
+<body class="gradient-bg">
+    <div class="flex flex-col min-h-screen">
+        <header class="sticky top-0 z-50">
+            <nav class="container mx-auto px-4 sm:px-6 lg:px-8 py-4">
+                <div class="flex items-center justify-between glassmorphism rounded-full px-6 py-3 shadow-lg">
+                    <div class="flex items-center gap-4">
+                        <div class="primary-text">
+                            <svg class="h-8 w-8" fill="currentColor" viewBox="0 0 48 48"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path clip-rule="evenodd"
+                                    d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z"
+                                    fill-rule="evenodd"></path>
+                            </svg>
+                        </div>
+                        <h1 class="text-xl font-bold primary-text">MahalluConnect</h1>
+                    </div>
+                    <nav class="hidden md:flex items-center gap-2">
+                        <a class="text-sm font-medium text-gray-500 hover:primary-text transition-colors px-3 py-2 rounded-md" href="./homepage.html">Home</a>
+                        <div class="relative group">
+                            <button class="text-sm font-medium text-gray-500 hover:primary-text transition-colors px-3 py-2 rounded-md flex items-center">
+                                <span>About Us</span>
+                                <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Federation (SMF)</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Vision & Mission</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Leadership Team</a>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="text-sm font-medium text-gray-500 hover:primary-text transition-colors px-3 py-2 rounded-md flex items-center">
+                                <span>Services</span>
+                                <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Community Support</a>
+                                <a href="./communityIssues.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Issues & Fatwas Hub</a>
+                                <a href="./MuslimAppeal.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Muslim Appeal</a>
+                                <a href="./aashwas.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Aashwas (Counselling)</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Mahallu Help Desk</a>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="text-sm font-medium text-gray-500 hover:primary-text transition-colors px-3 py-2 rounded-md flex items-center">
+                                <span>Education</span>
+                                <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-56 z-10">
+                                <a href="./educatinalHub.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Courses & Learning Hub</a>
+                                <a href="./CampaignAntiDrug.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Campaign Against Drug Addiction</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Career Guidance</a>
+                            </div>
+                        </div>
+                        <a class="text-sm font-medium text-gray-500 hover:primary-text transition-colors px-3 py-2 rounded-md" href="./sundookAndZakath.html">Financial</a>
+                        <a class="text-sm font-medium text-gray-500 hover:primary-text transition-colors px-3 py-2 rounded-md" href="./mahallDetails.html">Mahall Finder</a>
+                        <a class="text-sm font-medium text-gray-500 hover:primary-text transition-colors px-3 py-2 rounded-md" href="./SquadVisitor.html">Community</a>
+                    </nav>
+                    <div class="flex items-center gap-4">
+                        <button
+                            class="p-2 rounded-full text-gray-500 hover:bg-green-100/50 hover:primary-text transition-colors">
+                            <span class="material-symbols-outlined">notifications</span>
+                        </button>
+                        <img alt="User avatar" class="w-10 h-10 rounded-full border-2 border-white shadow-md"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKeWO3PJ-1mn1DrQKNehy2UAN2yNcjIrUMW0hnJFyTq5lQpW21Vc3iGkqQ1OCy1TP9HgPfUGJzWSwUbsIz4x-4xohErzk4I1GBZUCHG066oh_R7gRMEd5sA_bHbpOKYNFyQR5GwPjTQRMhHr0byjsjwfE8hLCD0swgaiyr5vD6O6zYV_lP7MRpKeLMz2YQ84LtOi5R2GB8Z5PQABbe0vLUKSHglXbZTkBiR3APBK9MsW5uVXoE9zluJNiI4HfpxBdMZjvu9LoOcIRw" />
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold primary-text tracking-tight">Campaign Against Drug
+                        Addiction</h2>
+                    <p class="mt-4 text-lg text-gray-600">Empowering our community through education and proactive
+                        reporting.</p>
+                </div>
+                <div class="mb-16">
+                    <h3 class="text-3xl font-bold primary-text mb-8">High-Risk Zones Heat Map</h3>
+                    <div class="glassmorphism rounded-2xl shadow-lg p-6">
+                        <div class="flex flex-col md:flex-row gap-8">
+                            <div class="md:w-2/3">
+                                <div class="relative w-full h-96 bg-gray-100 rounded-xl overflow-hidden shadow-inner">
+                                    <img alt="Map of the area" class="w-full h-full object-cover opacity-80"
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGcIDDv3vOHSjSKVpuj7jRjCnl_lb37Jpo-0sJVxL0b7p4cW3EBFzqhnWdrJbMyM7loKJNgUWi4tZDTJPfJgkv7jrxyP5TGawz2IgG57oHe2rwd9eAq62_yU9KyXR_nQiwpHcCulTBH3J2RQTXolpmL-IibqH9Jd3jx4x4f_gSjh9dGNoEK60Im4ojtE63rIVUseVEwgPBIaOoV0nJUa-jelS2UOKelRSEim4n8m2j9qA9HFYv8BrwZAHBR4kbUy3aPi-2WUSF4WPm" />
+                                    <div class="absolute top-1/4 left-1/3 transform -translate-x-1/2 -translate-y-1/2">
+                                        <div
+                                            class="w-10 h-10 bg-red-500/80 rounded-full flex items-center justify-center animate-pulse border-2 border-white shadow-xl">
+                                            <span class="font-bold text-white text-xs">High</span>
+                                        </div>
+                                    </div>
+                                    <div class="absolute top-1/2 left-2/3 transform -translate-x-1/2 -translate-y-1/2">
+                                        <div
+                                            class="w-8 h-8 bg-red-500/80 rounded-full flex items-center justify-center animate-pulse border-2 border-white shadow-xl">
+                                            <span class="font-bold text-white text-xs">High</span>
+                                        </div>
+                                    </div>
+                                    <div class="absolute top-2/3 left-1/4 transform -translate-x-1/2 -translate-y-1/2">
+                                        <div
+                                            class="w-7 h-7 bg-yellow-400/80 rounded-full flex items-center justify-center animate-pulse border-2 border-white shadow-xl">
+                                            <span class="font-bold text-gray-800 text-xs">Med</span>
+                                        </div>
+                                    </div>
+                                    <div class="absolute top-1/3 right-1/4 transform -translate-x-1/2 -translate-y-1/2">
+                                        <div
+                                            class="w-6 h-6 bg-yellow-400/80 rounded-full flex items-center justify-center animate-pulse border-2 border-white shadow-xl">
+                                            <span class="font-bold text-gray-800 text-xs">Med</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="md:w-1/3 flex flex-col justify-between">
+                                <div>
+                                    <h4 class="text-2xl font-bold primary-text mb-4">Risk Levels</h4>
+                                    <div class="space-y-3">
+                                        <div class="flex items-center gap-3">
+                                            <div
+                                                class="w-5 h-5 rounded-full bg-red-500 border-2 border-white shadow-md">
+                                            </div>
+                                            <span class="font-semibold text-gray-700">High Risk Zone</span>
+                                        </div>
+                                        <div class="flex items-center gap-3">
+                                            <div
+                                                class="w-5 h-5 rounded-full bg-yellow-400 border-2 border-white shadow-md">
+                                            </div>
+                                            <span class="font-semibold text-gray-700">Medium Risk Zone</span>
+                                        </div>
+                                    </div>
+                                    <p class="text-gray-600 mt-6">Coordinators can report high-risk zones for drug
+                                        activity. Reported areas are visualized on the map to help focus prevention
+                                        efforts.</p>
+                                </div>
+                                <button
+                                    class="w-full inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-lg shadow-lg text-white primary-bg hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[var(--brand-primary)] transition-transform transform hover:scale-105">
+                                    <span class="material-symbols-outlined mr-2">add_location_alt</span>
+                                    Report a Zone
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-3xl font-bold primary-text mb-8">Educational Resources</h3>
+                    <div class="mb-8">
+                        <div class="border-b-2 border-green-200/50">
+                            <nav aria-label="Tabs" class="-mb-px flex space-x-8">
+                                <a class="primary-border primary-text whitespace-nowrap py-4 px-1 border-b-2 font-semibold text-base"
+                                    href="#">All</a>
+                                <a class="border-transparent text-gray-500 hover:text-[var(--brand-primary)] hover:border-green-300 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-base"
+                                    href="#">Youth</a>
+                                <a class="border-transparent text-gray-500 hover:text-[var(--brand-primary)] hover:border-green-300 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-base"
+                                    href="#">Parents</a>
+                                <a class="border-transparent text-gray-500 hover:text-[var(--brand-primary)] hover:border-green-300 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-base"
+                                    href="#">Community Leaders</a>
+                            </nav>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <div
+                            class="glassmorphism rounded-2xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-transform duration-300">
+                            <div class="h-48 bg-cover bg-center"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBAXMkhBLNSIcRZ3DqCSprxrdHx6DpwExN1biMH2EX750FuNBcrTx_XTzbOG2gTlW8a8tL5alLTpt2oHKR7B_NSYU3cLOJorjspZGCPEg9yojlZQRllkcCqbhA15mY3aAUvkMgpCXlFL_NVMKs0sImu8Ok2ezTQghrrhNYrKw7aqa4_Guq_k5KD1RyINx8Og5OnDo3if2z1_nQvJrlXY-EL6iTaXO_CidDWDgUmQdHBjf4u2gdCJjE6fSrVaHKDPTaNzQZHurTWzztl");'>
+                            </div>
+                            <div class="p-6">
+                                <h4 class="text-xl font-bold primary-text">Understanding Addiction</h4>
+                                <p class="mt-2 text-sm text-gray-600">A guide for parents on signs of drug use,
+                                    communication, and seeking help.</p>
+                            </div>
+                        </div>
+                        <div
+                            class="glassmorphism rounded-2xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-transform duration-300">
+                            <div class="h-48 bg-cover bg-center"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCom5yg7IJvzK-DKgBx8fy6zp2lk4M0ak0Z4CHvE-Ar__J0-j1nClBs87inxNccRGMIdvfCvLFsqutDy6ofuEHa1fIRC-koaehpP-HZYk-477oGmuvmn9yaVuYKwZTVJNH-3qxsweyN0oRSz1iioZh4GjBOrMuY0Pb_ycEqpO58sLhKSzjhUm-ERZhrR2Bf9G631KJ25-zmWEgWM9Pi8pf_tsQMiPvZ0S051s1lvC79Tm2HgrIcLZ9OHkkApPv-9K7LItS31mi4YVQL");'>
+                            </div>
+                            <div class="p-6">
+                                <h4 class="text-xl font-bold primary-text">Youth Empowerment</h4>
+                                <p class="mt-2 text-sm text-gray-600">Resources for youth on making healthy choices and
+                                    resisting peer pressure.</p>
+                            </div>
+                        </div>
+                        <div
+                            class="glassmorphism rounded-2xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-transform duration-300">
+                            <div class="h-48 bg-cover bg-center"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCeX6a82aK95XiZfaOcFGnXRAhoe3mFb2P1j4E_4b_Blw0dv3x88iXNDMxqdFpZpdLxazDByah6SvblFrMsh-25QOsMimWqSR0UHNPmoKa8NBe0wRBh7GiHgUK9OeZVzhYyJN4Tn7VY7cmFVT-uyTJAPgLW7sTXOgVpU4yb5tAhRRkuqYhmL5wBQddv7Sva0n66YE0us_gk5Mbywaf8ohtsbw986_hVc5S7rMkyjWLqNhP67J1-rQo-osXAlUF10YjFWj9dWlNpwDdX");'>
+                            </div>
+                            <div class="p-6">
+                                <h4 class="text-xl font-bold primary-text">Community Leadership</h4>
+                                <p class="mt-2 text-sm text-gray-600">Tools for leaders to implement effective
+                                    prevention and support programs.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>

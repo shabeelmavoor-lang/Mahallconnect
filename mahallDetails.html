@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>MahalluConnect - Mahallu Directory &amp; 3D Map</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <style type="text/tailwindcss">
+        :root {
+      --primary-color: #a7c957;
+      --secondary-color: #ffffff; 
+      --accent-color: #c5e1a5;
+    }
+    body {
+      font-family: 'Sora', sans-serif;
+    }
+    .neumorphism-inset {
+      box-shadow: inset 6px 6px 12px #e6e6e6, inset -6px -6px 12px #ffffff;
+    }
+    .neumorphism-outset {
+        box-shadow: 6px 6px 12px #e6e6e6, -6px -6px 12px #ffffff;
+    }
+    .glassmorphism {
+      background: rgba(255, 255, 255, 0.5);backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+  </style>
+</head>
+
+<body class="bg-[var(--secondary-color)] text-[#333]">
+    <div class="flex h-screen flex-col">
+        <header class="flex items-center justify-between border-b border-gray-200 px-6 py-3">
+            <div class="flex items-center gap-3">
+                <div
+                    class="h-10 w-10 flex items-center justify-center rounded-full bg-gradient-to-br from-[var(--primary-color)] to-[var(--accent-color)] text-white">
+                    <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M5.333 21.333C4.043 21.333 3 20.29 3 18.999V5.001C3 3.711 4.043 2.667 5.333 2.667H18.667C19.957 2.667 21 3.711 21 5.001V18.999C21 20.29 19.957 21.333 18.667 21.333H5.333ZM9.333 11.333L12 8.667L14.667 11.333V18H9.333V11.333Z"
+                            fill="currentColor"></path>
+                    </svg>
+                </div>
+                <h1 class="text-xl font-bold text-[var(--primary-color)]">MahalluConnect</h1>
+            </div>
+            <nav class="hidden items-center gap-2 text-sm font-medium lg:flex text-gray-600">
+                <a class="hover:text-[var(--primary-color)] px-3 py-2 rounded-md" href="./homepage.html">Home</a>
+                <div class="relative group">
+                    <button class="hover:text-[var(--primary-color)] px-3 py-2 rounded-md flex items-center">
+                        <span>About Us</span>
+                        <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                    </button>
+                    <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Federation (SMF)</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Vision & Mission</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Leadership Team</a>
+                    </div>
+                </div>
+                <div class="relative group">
+                    <button class="hover:text-[var(--primary-color)] px-3 py-2 rounded-md flex items-center">
+                        <span>Services</span>
+                        <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                    </button>
+                    <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Community Support</a>
+                        <a href="./communityIssues.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Issues & Fatwas Hub</a>
+                        <a href="./MuslimAppeal.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Muslim Appeal</a>
+                        <a href="./aashwas.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Aashwas (Counselling)</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Mahallu Help Desk</a>
+                    </div>
+                </div>
+                <div class="relative group">
+                    <button class="hover:text-[var(--primary-color)] px-3 py-2 rounded-md flex items-center">
+                        <span>Education</span>
+                        <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                    </button>
+                    <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-56 z-10">
+                        <a href="./educatinalHub.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Courses & Learning Hub</a>
+                        <a href="./CampaignAntiDrug.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Campaign Against Drug Addiction</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Career Guidance</a>
+                    </div>
+                </div>
+                <a class="hover:text-[var(--primary-color)] px-3 py-2 rounded-md" href="./sundookAndZakath.html">Financial</a>
+                <a class="text-[var(--primary-color)] font-semibold px-3 py-2 rounded-md" href="./mahallDetails.html">Mahall Finder</a>
+                <a class="hover:text-[var(--primary-color)] px-3 py-2 rounded-md" href="./SquadVisitor.html">Community</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <button class="flex h-10 w-10 items-center justify-center rounded-full neumorphism-outset bg-white">
+                    <span class="material-symbols-outlined text-gray-600"> language </span>
+                </button>
+                <div class="h-10 w-10 rounded-full bg-cover bg-center neumorphism-outset p-1"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCHFOMuzwAAbvVvLHdsnu1UbPDM-2zNeSwmMcu9ERDgDaiwz5Adpu0CuYdjEwHwQxZ-eO59uhjKBJUYOgII8-ZsBnVtSucSEQKA4e2IL9-FSyOpviKaq5TD_7vdQ_GTeWpehnhwKb9JSDhTmLae0i_q8BBRHGH_a7CpsWoYkEIcHeMVdM6t2HrCKuD3FT3yBIliX_13k9_IlnzXnzocUaYazJXpLzvs3mfGlJBQxYb9ICpzxdoNT4Kraiq2IMzkV7jW9ry1sc6Aas_o");'>
+                </div>
+            </div>
+        </header>
+        <div class="flex flex-1 overflow-hidden">
+            <aside class="flex w-96 flex-col border-r border-gray-200 bg-[var(--secondary-color)]">
+                <div class="space-y-4 p-6">
+                    <div class="relative">
+                        <span
+                            class="material-symbols-outlined pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-gray-400">
+                            search </span>
+                        <input
+                            class="w-full rounded-full border-transparent bg-white py-3 pl-12 pr-4 text-sm neumorphism-inset focus:outline-none"
+                            placeholder="Search Mahallu" type="text" />
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <select
+                            class="w-full rounded-full border-transparent bg-white px-4 py-3 text-sm neumorphism-inset focus:outline-none">
+                            <option>District</option>
+                            <option>Kozhikode</option>
+                            <option>Malappuram</option>
+                            <option>Kannur</option>
+                        </select>
+                        <select
+                            class="w-full rounded-full border-transparent bg-white px-4 py-3 text-sm neumorphism-inset focus:outline-none">
+                            <option>Status</option>
+                            <option>Active</option>
+                            <option>Inactive</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="border-t border-gray-200 p-6">
+                    <h2 class="text-lg font-semibold text-[var(--primary-color)]">Mahallu Directory</h2>
+                </div>
+                <div class="flex-1 overflow-y-auto">
+                    <ul class="divide-y divide-gray-100">
+                        <li
+                            class="flex cursor-pointer items-center gap-4 p-4 transition-all duration-300 hover:bg-gray-50 hover:shadow-lg hover:rounded-xl m-2">
+                            <div
+                                class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[var(--primary-color)] to-[var(--accent-color)] text-white shadow-md">
+                                <span class="material-symbols-outlined"> location_on </span>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-gray-800">Al-Noor Mahallu</p>
+                                <p class="text-sm text-gray-500">Kozhikode</p>
+                            </div>
+                        </li>
+                        <li
+                            class="flex cursor-pointer items-center gap-4 p-4 transition-all duration-300 bg-white shadow-lg rounded-xl m-2 neumorphism-outset">
+                            <div
+                                class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[var(--primary-color)] to-[var(--accent-color)] text-white shadow-md">
+                                <span class="material-symbols-outlined"> location_on </span>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-gray-800">Darul Huda Mahallu</p>
+                                <p class="text-sm text-gray-500">Malappuram</p>
+                            </div>
+                        </li>
+                        <li
+                            class="flex cursor-pointer items-center gap-4 p-4 transition-all duration-300 hover:bg-gray-50 hover:shadow-lg hover:rounded-xl m-2">
+                            <div
+                                class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[var(--primary-color)] to-[var(--accent-color)] text-white shadow-md">
+                                <span class="material-symbols-outlined"> location_on </span>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-gray-800">Ihsan Mahallu</p>
+                                <p class="text-sm text-gray-500">Kannur</p>
+                            </div>
+                        </li>
+                        <li
+                            class="flex cursor-pointer items-center gap-4 p-4 transition-all duration-300 hover:bg-gray-50 hover:shadow-lg hover:rounded-xl m-2">
+                            <div
+                                class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[var(--primary-color)] to-[var(--accent-color)] text-white shadow-md">
+                                <span class="material-symbols-outlined"> location_on </span>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-gray-800">Rahmaniya Mahallu</p>
+                                <p class="text-sm text-gray-500">Thrissur</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </aside>
+            <main class="flex-1 bg-gradient-to-br from-[#f8fbf4] to-[#ffffff]">
+                <div class="relative h-full w-full">
+                    <div class="h-full w-full bg-cover bg-center opacity-30"
+                        style='background-image: url("assets/City\ map\ to\ navigate\ on\ route\ _\ Premium\ Vector.jpg");'>
+                    </div>
+                    <div class="absolute inset-0 flex flex-col justify-between p-6">
+                        <div class="relative self-start w-full max-w-md">
+                            <span
+                                class="material-symbols-outlined pointer-events-none absolute left-5 top-1/2 -translate-y-1/2 text-gray-500">
+                                search </span>
+                            <input
+                                class="w-full rounded-full border-none glassmorphism py-3 pl-14 pr-4 text-sm text-gray-700 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-[var(--primary-color)]"
+                                placeholder="Search for a Mahallu on the map" type="text" />
+                        </div>
+                        <div
+                            class="absolute top-1/2 left-1/3 transform -translate-x-1/2 -translate-y-1/2 cursor-pointer group">
+                            <div
+                                class="w-16 h-16 rounded-full bg-gradient-to-br from-[var(--accent-color)] to-[#d4eab6] flex items-center justify-center shadow-lg transform transition-transform duration-300 group-hover:scale-110">
+                                <span class="material-symbols-outlined text-white text-3xl"> location_on </span>
+                            </div>
+                            <div
+                                class="absolute bottom-full mb-2 left-1/2 -translate-x-1/2 w-48 p-3 rounded-lg glassmorphism text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                <p class="font-bold text-gray-800">Al-Noor Mahallu</p>
+                                <p class="text-sm text-gray-600">Population: 12,500</p>
+                            </div>
+                        </div>
+                        <div
+                            class="absolute top-1/3 left-2/3 transform -translate-x-1/2 -translate-y-1/2 cursor-pointer group">
+                            <div
+                                class="w-20 h-20 rounded-full bg-gradient-to-br from-[var(--primary-color)] to-[var(--accent-color)] flex items-center justify-center shadow-2xl transform transition-transform duration-300 group-hover:scale-110 border-4 border-white">
+                                <span class="material-symbols-outlined text-white text-4xl"> location_on </span>
+                            </div>
+                            <div
+                                class="absolute bottom-full mb-2 left-1/2 -translate-x-1/2 w-56 p-4 rounded-lg glassmorphism text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                <p class="font-bold text-[var(--primary-color)] text-lg">Darul Huda Mahallu</p>
+                                <p class="text-sm text-gray-600">Population: 25,000</p>
+                                <div class="w-full bg-gray-200 rounded-full h-1.5 mt-2">
+                                    <div class="bg-[var(--primary-color)] h-1.5 rounded-full" style="width: 75%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="absolute top-2/3 left-1/2 transform -translate-x-1/2 -translate-y-1/2 cursor-pointer group">
+                            <div
+                                class="w-12 h-12 rounded-full bg-gradient-to-br from-[var(--accent-color)] to-[#e1f0cf] flex items-center justify-center shadow-md transform transition-transform duration-300 group-hover:scale-110">
+                                <span class="material-symbols-outlined text-white text-2xl"> location_on </span>
+                            </div>
+                            <div
+                                class="absolute bottom-full mb-2 left-1/2 -translate-x-1/2 w-40 p-2 rounded-lg glassmorphism text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                <p class="font-bold text-gray-800">Ihsan Mahallu</p>
+                                <p class="text-sm text-gray-600">Population: 8,200</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-col items-end gap-3 self-end">
+                            <div class="flex flex-col rounded-full glassmorphism overflow-hidden">
+                                <button
+                                    class="flex h-12 w-12 items-center justify-center hover:bg-white/70 transition-colors duration-300">
+                                    <span class="material-symbols-outlined text-gray-700"> add </span>
+                                </button>
+                                <div class="h-px w-full bg-gray-200"></div>
+                                <button
+                                    class="flex h-12 w-12 items-center justify-center hover:bg-white/70 transition-colors duration-300">
+                                    <span class="material-symbols-outlined text-gray-700"> remove </span>
+                                </button>
+                            </div>
+                            <button
+                                class="flex h-12 w-12 items-center justify-center rounded-full glassmorphism hover:bg-white/70 transition-colors duration-300">
+                                <span class="material-symbols-outlined text-gray-700"> my_location </span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+</body>
+
+</html>

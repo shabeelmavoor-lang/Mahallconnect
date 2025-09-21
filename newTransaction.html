@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>MahalluConnect - New Transaction</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <style type="text/tailwindcss">
+        :root {
+            --brand-primary: #a7c957;
+            --brand-primary-light: #c3d996;
+            --brand-primary-dark: #8aa642;
+            --brand-secondary: #f0f8e3;
+            --brand-secondary-light: #ffffff;
+            --brand-secondary-dark: #e6f1d1;
+            --text-primary: #333333;
+            --text-secondary: #555555;
+            --text-light: #777777;
+        }
+        body {
+            font-family: 'Sora', sans-serif;
+            background-color: var(--brand-secondary);
+        }
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+        }
+        .main-content-bg {
+             background-color: var(--brand-secondary);
+        }
+        .active-nav-link {
+            background-color: var(--brand-primary);
+            color: white;
+        }
+        .active-nav-link span {
+            color: white !important;
+        }
+        .nav-link-color {
+            color: var(--brand-primary-dark);
+        }
+         .nav-link:hover {
+            background-color: var(--brand-primary);
+            color: white;
+         }
+    </style>
+</head>
+
+<body class="bg-[var(--brand-secondary)] text-slate-800">
+    <div class="relative flex flex-col lg:flex-row min-h-screen">
+        <nav class="bg-white/30 backdrop-blur-md border-b lg:border-r border-white/50 lg:w-64 z-20">
+            <div class="px-4 py-3 lg:py-6 flex items-center justify-between lg:justify-center">
+                <a class="text-2xl font-bold text-[var(--brand-primary-dark)]" href="#">MahalluConnect</a>
+                <button class="lg:hidden text-[var(--brand-primary-dark)]">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+            <div class="hidden lg:block p-4">
+                <a class="flex items-center gap-3 rounded-lg px-3 py-2 nav-link nav-link-color transition-colors duration-200" href="./homepage.html">
+                    <span class="material-symbols-outlined">dashboard</span>
+                    <span>Home</span>
+                </a>
+                <a class="flex items-center gap-3 rounded-lg mt-2 px-3 py-2 nav-link nav-link-color transition-colors duration-200" href="#">
+                    <span class="material-symbols-outlined">info</span>
+                    <span>About Us</span>
+                </a>
+                <a class="flex items-center gap-3 rounded-lg mt-2 px-3 py-2 nav-link nav-link-color transition-colors duration-200" href="#">
+                    <span class="material-symbols-outlined">support_agent</span>
+                    <span>Services</span>
+                </a>
+                <a class="flex items-center gap-3 rounded-lg mt-2 px-3 py-2 nav-link nav-link-color transition-colors duration-200" href="./educatinalHub.html">
+                    <span class="material-symbols-outlined">school</span>
+                    <span>Education</span>
+                </a>
+                <a class="flex items-center gap-3 rounded-lg mt-2 px-3 py-2 nav-link nav-link-color transition-colors duration-200 active-nav-link" href="./sundookAndZakath.html">
+                    <span class="material-symbols-outlined">account_balance_wallet</span>
+                    <span>Financial</span>
+                </a>
+                <a class="flex items-center gap-3 rounded-lg mt-2 px-3 py-2 nav-link nav-link-color transition-colors duration-200"
+                    href="#">
+                    <span class="material-symbols-outlined">settings</span>
+                    <span>Settings</span>
+                </a>
+            </div>
+        </nav>
+        <main class="flex-1 main-content-bg p-6 sm:p-8">
+            <div class="max-w-7xl mx-auto blur-sm">
+                <h1 class="text-3xl font-bold text-[var(--text-primary)] mb-4">Financial Dashboard</h1>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="glassmorphism p-4 rounded-xl">
+                        <h2 class="text-lg font-semibold text-[var(--text-secondary)]">Total Balance</h2>
+                        <p class="text-2xl font-bold text-[var(--brand-primary)] mt-2">$1,250,345.67</p>
+                    </div>
+                    <div class="glassmorphism p-4 rounded-xl">
+                        <h2 class="text-lg font-semibold text-[var(--text-secondary)]">Recent Transactions</h2>
+                        <p class="text-2xl font-bold text-[var(--brand-primary)] mt-2">12</p>
+                    </div>
+                    <div class="glassmorphism p-4 rounded-xl">
+                        <h2 class="text-lg font-semibold text-[var(--text-secondary)]">Pending Approvals</h2>
+                        <p class="text-2xl font-bold text-[var(--brand-primary)] mt-2">3</p>
+                    </div>
+                    <div class="glassmorphism p-4 rounded-xl">
+                        <h2 class="text-lg font-semibold text-[var(--text-secondary)]">Zakat Collected</h2>
+                        <p class="text-2xl font-bold text-[var(--brand-primary)] mt-2">$250,000.00</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <div class="absolute inset-0 bg-black/20 z-30 flex items-center justify-center p-4">
+            <div
+                class="w-full max-w-2xl bg-white/70 backdrop-blur-xl rounded-2xl p-6 md:p-8 shadow-2xl border border-gray-200/50 text-[var(--text-primary)]">
+                <div class="flex items-center justify-between mb-6">
+                    <div>
+                        <h1 class="text-3xl font-bold text-[var(--text-primary)]">New Transaction</h1>
+                        <p class="text-[var(--text-light)] mt-1">Accountant-level financial processing.</p>
+                    </div>
+                    <button class="text-[var(--text-light)] hover:text-[var(--text-primary)] transition-colors">
+                        <span class="material-symbols-outlined">close</span>
+                    </button>
+                </div>
+                <form class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
+                    <div class="md:col-span-2">
+                        <h2 class="text-xl font-bold text-[var(--text-primary)] border-b border-gray-200 pb-2 mb-4">
+                            Transaction Details</h2>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-[var(--text-light)] mb-1" for="whom_to">From
+                            (Payer)</label>
+                        <input
+                            class="w-full rounded-md border-gray-300/60 bg-white/50 shadow-sm focus:border-[var(--brand-primary)] focus:ring-[var(--brand-primary)] text-[var(--text-secondary)] placeholder:text-gray-400"
+                            id="whom_to" name="whom_to" placeholder="e.g., Member ID, External" type="text" />
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-[var(--text-light)] mb-1" for="where_to">To
+                            (Recipient)</label>
+                        <input
+                            class="w-full rounded-md border-gray-300/60 bg-white/50 shadow-sm focus:border-[var(--brand-primary)] focus:ring-[var(--brand-primary)] text-[var(--text-secondary)] placeholder:text-gray-400"
+                            id="where_to" name="where_to" placeholder="e.g., Vendor, Beneficiary ID" type="text" />
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-[var(--text-light)] mb-1"
+                            for="amount">Amount</label>
+                        <div class="relative rounded-md shadow-sm">
+                            <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
+                                <span class="text-[var(--text-light)] sm:text-sm">$</span>
+                            </div>
+                            <input
+                                class="block w-full rounded-md border-gray-300/60 bg-white/50 pl-7 pr-4 focus:border-[var(--brand-primary)] focus:ring-[var(--brand-primary)] text-[var(--text-secondary)] placeholder:text-gray-400"
+                                id="amount" name="amount" placeholder="0.00" type="text" />
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-[var(--text-light)] mb-1"
+                            for="transaction_type">Category</label>
+                        <select
+                            class="w-full rounded-md border-gray-300/60 bg-white/50 shadow-sm focus:border-[var(--brand-primary)] focus:ring-[var(--brand-primary)] text-[var(--text-secondary)]"
+                            id="transaction_type" name="transaction_type">
+                            <option>Disbursement</option>
+                            <option>Expense</option>
+                            <option>Sundook Contribution</option>
+                            <option>Zakat Payment</option>
+                        </select>
+                    </div>
+                    <div class="md:col-span-2">
+                        <h2
+                            class="text-xl font-bold text-[var(--text-primary)] border-b border-gray-200 pb-2 mb-4 mt-4">
+                            Schedule Transaction</h2>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-[var(--text-light)] mb-1"
+                            for="transaction_date">Date &amp; Time</label>
+                        <input
+                            class="w-full rounded-md border-gray-300/60 bg-white/50 shadow-sm focus:border-[var(--brand-primary)] focus:ring-[var(--brand-primary)] text-[var(--text-secondary)] placeholder:text-gray-400"
+                            id="transaction_date" name="transaction_date" type="datetime-local" />
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-[var(--text-light)] mb-1"
+                            for="recurring">Recurring</label>
+                        <select
+                            class="w-full rounded-md border-gray-300/60 bg-white/50 shadow-sm focus:border-[var(--brand-primary)] focus:ring-[var(--brand-primary)] text-[var(--text-secondary)]"
+                            id="recurring" name="recurring">
+                            <option>No</option>
+                            <option>Weekly</option>
+                            <option>Monthly</option>
+                            <option>Annually</option>
+                        </select>
+                    </div>
+                    <div
+                        class="md:col-span-2 mt-6 pt-6 border-t border-gray-200 flex flex-col sm:flex-row items-center justify-end gap-4">
+                        <button
+                            class="w-full sm:w-auto flex items-center justify-center gap-2 rounded-lg bg-white/50 backdrop-blur-md border border-gray-300/50 px-6 py-2.5 text-sm font-bold text-[var(--text-secondary)] hover:bg-white/80 transition-colors shadow-md"
+                            type="button">
+                            Save as Draft
+                        </button>
+                        <button
+                            class="w-full sm:w-auto flex items-center justify-center gap-2 rounded-lg bg-[var(--brand-primary)] px-6 py-2.5 text-sm font-bold text-white hover:bg-[var(--brand-primary-dark)] transition-colors shadow-lg"
+                            type="submit">
+                            <span class="material-symbols-outlined text-base">send</span>
+                            Process Transaction
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

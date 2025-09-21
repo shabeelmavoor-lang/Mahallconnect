@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect" />
+    <link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Sora:wght@400;500;600;700"
+        onload="this.rel='stylesheet'" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <title>MahalluConnect - Learning Hub</title>
+    <link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <style type="text/tailwindcss">
+        :root {
+            --brand-primary: #a7c957;
+            --brand-background: #ffffff;
+            --brand-primary-light: #c5e1a5;
+            --brand-primary-dark: #85a04a;
+            --brand-background-light: #f8f8f8;
+            --brand-background-dark: #f0f0f0;
+            --text-primary: #1f2937;
+            --text-secondary: #6b7280;
+        }
+        body {
+            font-family: 'Sora', sans-serif;
+            background-color: var(--brand-background);
+            color: var(--text-primary);
+        }
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .gradient-bg {
+            background-image: linear-gradient(to bottom right, var(--brand-primary), var(--brand-primary-light));
+        }
+        .active-nav {
+            background-color: var(--brand-primary);
+            color: white;
+        }
+        .nav-link:hover {
+            background-color: rgba(167, 201, 87, 0.1);
+            color: var(--brand-primary);
+        }
+    </style>
+</head>
+
+<body class="bg-[var(--brand-background)] text-[var(--text-primary)]">
+    <div class="flex min-h-screen">
+        <nav
+            class="w-72 bg-white/70 backdrop-blur-lg border-r border-gray-200/60 p-6 hidden lg:flex flex-col flex-shrink-0">
+            <div class="flex items-center gap-3 mb-12">
+                <div
+                    class="w-12 h-12 bg-gradient-to-br from-[var(--brand-primary)] to-[var(--brand-primary-light)] rounded-full flex items-center justify-center">
+                    <span class="material-symbols-outlined text-white text-2xl">mosque</span>
+                </div>
+                <h1 class="text-2xl font-bold text-[var(--brand-primary-dark)]">MahalluConnect</h1>
+            </div>
+            <div class="space-y-3">
+                <a class="flex items-center gap-4 px-4 py-3 rounded-lg text-[var(--text-secondary)] transition-all duration-300 nav-link font-medium" href="./homepage.html">
+                    <span class="material-symbols-outlined">home</span>
+                    <span>Home</span>
+                </a>
+                <a class="flex items-center gap-4 px-4 py-3 rounded-lg text-[var(--text-secondary)] transition-all duration-300 nav-link font-medium" href="#">
+                    <span class="material-symbols-outlined">info</span>
+                    <span>About Us</span>
+                </a>
+                <a class="flex items-center gap-4 px-4 py-3 rounded-lg text-[var(--text-secondary)] transition-all duration-300 nav-link font-medium" href="#">
+                    <span class="material-symbols-outlined">support_agent</span>
+                    <span>Services</span>
+                </a>
+                <a class="flex items-center gap-4 px-4 py-3 rounded-lg transition-all duration-300 font-medium active-nav" href="./educatinalHub.html">
+                    <span class="material-symbols-outlined">school</span>
+                    <span>Education</span>
+                </a>
+                <a class="flex items-center gap-4 px-4 py-3 rounded-lg text-[var(--text-secondary)] transition-all duration-300 nav-link font-medium" href="./sundookAndZakath.html">
+                    <span class="material-symbols-outlined">account_balance_wallet</span>
+                    <span>Financial</span>
+                </a>
+                <a class="flex items-center gap-4 px-4 py-3 rounded-lg text-[var(--text-secondary)] transition-all duration-300 nav-link font-medium"
+                    href="#">
+                    <span class="material-symbols-outlined">volunteer_activism</span>
+                    <span>Welfare</span>
+                </a>
+            </div>
+            <div class="mt-auto">
+                <div
+                    class="bg-gradient-to-tr from-[var(--brand-primary)] to-[var(--brand-primary-light)] p-6 rounded-2xl text-center text-white">
+                    <div class="w-full h-32 bg-center bg-no-repeat bg-contain mb-4"
+                        style='background-image: url("./assets/qr.jpg")'>
+                    </div>
+                    <h4 class="font-bold text-lg">New Courses!</h4>
+                    <p class="text-sm opacity-80 mt-2 mb-4">Check out the latest courses from our best instructors.</p>
+                    <button
+                        class="w-full bg-white/20 hover:bg-white/30 backdrop-blur-sm text-white font-semibold py-2.5 px-4 rounded-lg transition-colors">
+                        View Courses
+                    </button>
+                </div>
+            </div>
+        </nav>
+        <main class="flex-grow p-6 sm:p-8 lg:p-10 bg-[var(--brand-background-light)]">
+            <div class="flex flex-col h-full">
+                <header class="flex items-center justify-between mb-10">
+                    <div>
+                        <h1 class="text-4xl font-bold text-[var(--brand-primary-dark)]">Educational Hub</h1>
+                        <p class="text-[var(--text-secondary)] mt-2">Explore our community's learning opportunities.</p>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="relative hidden md:block">
+                            <input
+                                class="glassmorphism border-0 rounded-full py-3 pl-12 pr-4 w-72 focus:ring-2 focus:ring-[var(--brand-primary)] focus:outline-none transition-all text-[var(--text-primary)] placeholder-[var(--text-secondary)] bg-white/80"
+                                placeholder="Search courses..." type="text" />
+                            <span
+                                class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-[var(--text-secondary)]">search</span>
+                        </div>
+                        <button
+                            class="p-3 rounded-full glassmorphism text-[var(--brand-primary-dark)] hover:bg-white/90 transition-colors bg-white/80">
+                            <span class="material-symbols-outlined">notifications</span>
+                        </button>
+                        <button
+                            class="p-3 rounded-full glassmorphism text-[var(--brand-primary-dark)] hover:bg-white/90 transition-colors lg:hidden bg-white/80">
+                            <span class="material-symbols-outlined">menu</span>
+                        </button>
+                    </div>
+                </header>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
+                    <div
+                        class="glassmorphism p-6 rounded-2xl flex items-center gap-6 border-2 border-white/80 bg-white/60">
+                        <div class="bg-[var(--brand-primary)]/10 p-4 rounded-full">
+                            <span class="material-symbols-outlined text-4xl text-[var(--brand-primary)]">groups</span>
+                        </div>
+                        <div>
+                            <p class="text-[var(--text-secondary)] text-sm">Total Enrolled</p>
+                            <p class="text-3xl font-bold text-[var(--brand-primary-dark)]">12,500+</p>
+                        </div>
+                    </div>
+                    <div
+                        class="glassmorphism p-6 rounded-2xl flex items-center gap-6 border-2 border-white/80 bg-white/60">
+                        <div class="bg-[var(--brand-primary)]/10 p-4 rounded-full">
+                            <span
+                                class="material-symbols-outlined text-4xl text-[var(--brand-primary)]">verified_user</span>
+                        </div>
+                        <div>
+                            <p class="text-[var(--text-secondary)] text-sm">Certified Members</p>
+                            <p class="text-3xl font-bold text-[var(--brand-primary-dark)]">3,210</p>
+                        </div>
+                    </div>
+                    <div
+                        class="glassmorphism p-6 rounded-2xl flex items-center gap-6 border-2 border-white/80 bg-white/60">
+                        <div class="bg-[var(--brand-primary)]/10 p-4 rounded-full">
+                            <span
+                                class="material-symbols-outlined text-4xl text-[var(--brand-primary)]">auto_stories</span>
+                        </div>
+                        <div>
+                            <p class="text-[var(--text-secondary)] text-sm">Active Courses</p>
+                            <p class="text-3xl font-bold text-[var(--brand-primary-dark)]">45</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="mb-8">
+                    <h2 class="text-2xl font-bold text-[var(--brand-primary-dark)] mb-5">Course Categories</h2>
+                    <div class="flex items-center gap-4 overflow-x-auto pb-4">
+                        <button
+                            class="gradient-bg text-white font-semibold py-2.5 px-6 rounded-full whitespace-nowrap shadow-md hover:shadow-lg transition-shadow">All
+                            Categories</button>
+                        <button
+                            class="bg-white text-[var(--text-secondary)] font-semibold py-2.5 px-6 rounded-full whitespace-nowrap hover:bg-gray-100 transition-colors border border-gray-200">Religious
+                            Studies</button>
+                        <button
+                            class="bg-white text-[var(--text-secondary)] font-semibold py-2.5 px-6 rounded-full whitespace-nowrap hover:bg-gray-100 transition-colors border border-gray-200">Family
+                            &amp; Life</button>
+                        <button
+                            class="bg-white text-[var(--text-secondary)] font-semibold py-2.5 px-6 rounded-full whitespace-nowrap hover:bg-gray-100 transition-colors border border-gray-200">Career
+                            &amp; Skills</button>
+                        <button
+                            class="bg-white text-[var(--text-secondary)] font-semibold py-2.5 px-6 rounded-full whitespace-nowrap hover:bg-gray-100 transition-colors border border-gray-200">Finance</button>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+                    <div
+                        class="glassmorphism rounded-2xl overflow-hidden flex flex-col group border border-white/30 shadow-lg hover:shadow-xl transition-shadow duration-300 bg-white/60">
+                        <div class="relative">
+                            <div class="w-full h-48 bg-center bg-no-repeat bg-cover"
+                                style='background-image: url("./assets/download\ \(2\).jpg");'>
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                            <span
+                                class="absolute top-4 left-4 bg-[var(--brand-primary)] text-white text-xs font-bold px-3 py-1 rounded-full">Family
+                                &amp; Life</span>
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col">
+                            <h3 class="text-xl font-bold text-[var(--brand-primary-dark)] mb-2">Pre-Marital Course</h3>
+                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">Foundational guidance for a
+                                blessed marriage based on Islamic principles.</p>
+                            <div class="flex items-center justify-between text-sm text-gray-500">
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-lg">schedule</span>
+                                    <span>6 Weeks</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-lg">signal_cellular_alt</span>
+                                    <span>Beginner</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0">
+                            <button
+                                class="w-full bg-[var(--brand-primary)]/10 text-[var(--brand-primary)] font-semibold py-3 px-4 rounded-lg hover:bg-[var(--brand-primary)] hover:text-white transition-all duration-300 flex items-center justify-center gap-2 group-hover:gap-3">
+                                <span>View Details</span>
+                                <span
+                                    class="material-symbols-outlined transform group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div
+                        class="glassmorphism rounded-2xl overflow-hidden flex flex-col group border border-white/30 shadow-lg hover:shadow-xl transition-shadow duration-300 bg-white/60">
+                        <div class="relative">
+                            <div class="w-full h-48 bg-center bg-no-repeat bg-cover"
+                                style='background-image: url("./assets/islamic\ Students.jpg");'>
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                            <span
+                                class="absolute top-4 left-4 bg-[var(--brand-primary)] text-white text-xs font-bold px-3 py-1 rounded-full">Religious
+                                Studies</span>
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col">
+                            <h3 class="text-xl font-bold text-[var(--brand-primary-dark)] mb-2">Swadeshi Dars Program
+                            </h3>
+                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">Deepen your understanding of
+                                Islamic sciences with traditional scholars.</p>
+                            <div class="flex items-center justify-between text-sm text-gray-500">
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-lg">schedule</span>
+                                    <span>1 Year</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-lg">signal_cellular_alt</span>
+                                    <span>Advanced</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0">
+                            <button
+                                class="w-full bg-[var(--brand-primary)]/10 text-[var(--brand-primary)] font-semibold py-3 px-4 rounded-lg hover:bg-[var(--brand-primary)] hover:text-white transition-all duration-300 flex items-center justify-center gap-2 group-hover:gap-3">
+                                <span>View Details</span>
+                                <span
+                                    class="material-symbols-outlined transform group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div
+                        class="glassmorphism rounded-2xl overflow-hidden flex flex-col group border border-white/30 shadow-lg hover:shadow-xl transition-shadow duration-300 bg-white/60">
+                        <div class="relative">
+                            <div class="w-full h-48 bg-center bg-no-repeat bg-cover"
+                                style='background-image: url("./assets/image\ gdance.jpg");'>
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                            <span
+                                class="absolute top-4 left-4 bg-[var(--brand-primary)] text-white text-xs font-bold px-3 py-1 rounded-full">Career
+                                &amp; Skills</span>
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col">
+                            <h3 class="text-xl font-bold text-[var(--brand-primary-dark)] mb-2">Career Guidance Workshop
+                            </h3>
+                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">Navigate your career path
+                                with expert guidance and practical workshops.</p>
+                            <div class="flex items-center justify-between text-sm text-gray-500">
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-lg">schedule</span>
+                                    <span>2 Days</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-lg">signal_cellular_alt</span>
+                                    <span>All Levels</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0">
+                            <button
+                                class="w-full bg-[var(--brand-primary)]/10 text-[var(--brand-primary)] font-semibold py-3 px-4 rounded-lg hover:bg-[var(--brand-primary)] hover:text-white transition-all duration-300 flex items-center justify-center gap-2 group-hover:gap-3">
+                                <span>View Details</span>
+                                <span
+                                    class="material-symbols-outlined transform group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>

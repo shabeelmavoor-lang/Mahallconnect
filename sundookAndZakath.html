@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>MahalluConnect - Sundook &amp; Zakat Management</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <style type="text/tailwindcss">
+        :root {
+        --brand-primary: #a7c957;
+        --brand-background: #ffffff;
+        --brand-primary-light: #c2d991;
+        --brand-primary-dark: #8aa945;
+        --brand-secondary: #f3f7e9;
+        --brand-secondary-dark: #e8efd8;
+        --brand-text-primary: #333333;
+        --brand-text-secondary: #555555;
+      }
+      body {
+        font-family: 'Sora', sans-serif;
+        background-color: var(--brand-background);
+        color: var(--brand-text-primary);
+      }
+      .glassmorphism {
+        background: rgba(255, 255, 255, 0.6);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+      }
+      .gradient-bg {
+        background-image: linear-gradient(to right top, #ffffff, #fdfdfd, #fbfbfb, #fafafa, #f9f9f9);
+      }
+      .main-content {
+        background-color: #f9fafb;
+      }
+      .active-nav-link {
+        background-color: var(--brand-primary);
+        color: white;
+      }
+      .active-nav-link span {
+         color: white !important;
+      }
+      .nav-link {
+        color: var(--brand-primary-dark);
+      }
+    </style>
+</head>
+
+<body class="bg-white text-slate-800">
+    <div class="flex min-h-screen flex-col lg:flex-row">
+        <nav class="bg-white/30 backdrop-blur-md border-b lg:border-r border-gray-200/50 lg:w-64 lg:min-h-screen">
+            <div class="px-4 py-3 lg:py-6 flex items-center justify-between lg:justify-center">
+                <a class="text-2xl font-bold text-[var(--brand-primary)]" href="#">MahalluConnect</a>
+                <button class="lg:hidden text-[var(--brand-primary)]">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+            <div class="hidden lg:block p-4">
+                <a class="flex items-center gap-3 rounded-lg px-3 py-2 text-[var(--brand-primary-dark)] hover:bg-[var(--brand-primary)] hover:text-white transition-colors duration-200" href="./homepage.html">
+                    <span class="material-symbols-outlined">dashboard</span>
+                    <span>Home</span>
+                </a>
+                <a class="flex items-center gap-3 rounded-lg mt-2 px-3 py-2 text-[var(--brand-primary-dark)] hover:bg-[var(--brand-primary)] hover:text-white transition-colors duration-200" href="#">
+                    <span class="material-symbols-outlined">info</span>
+                    <span>About Us</span>
+                </a>
+                <a class="flex items-center gap-3 rounded-lg mt-2 px-3 py-2 text-[var(--brand-primary-dark)] hover:bg-[var(--brand-primary)] hover:text-white transition-colors duration-200" href="#">
+                    <span class="material-symbols-outlined">support_agent</span>
+                    <span>Services</span>
+                </a>
+                <a class="flex items-center gap-3 rounded-lg mt-2 px-3 py-2 text-[var(--brand-primary-dark)] hover:bg-[var(--brand-primary)] hover:text-white transition-colors duration-200" href="./educatinalHub.html">
+                    <span class="material-symbols-outlined">school</span>
+                    <span>Education</span>
+                </a>
+                <a class="flex items-center gap-3 rounded-lg mt-2 px-3 py-2 text-[var(--brand-primary-dark)] hover:bg-[var(--brand-primary)] hover:text-white transition-colors duration-200 active-nav-link" href="./sundookAndZakath.html">
+                    <span class="material-symbols-outlined">account_balance_wallet</span>
+                    <span>Financial</span>
+                </a>
+                <a class="flex items-center gap-3 rounded-lg mt-2 px-3 py-2 text-[var(--brand-primary-dark)] hover:bg-[var(--brand-primary)] hover:text-white transition-colors duration-200"
+                    href="#">
+                    <span class="material-symbols-outlined">settings</span>
+                    <span>Settings</span>
+                </a>
+            </div>
+        </nav>
+        <main class="flex-1 main-content p-6 sm:p-8">
+            <div class="max-w-7xl mx-auto">
+                <div class="mb-8">
+                    <h1 class="text-3xl md:text-4xl font-bold text-[var(--brand-text-primary)]">Sundook &amp; Zakat
+                        Management</h1>
+                    <p class="text-[var(--brand-text-secondary)] mt-2">Oversee community funds and Zakat with
+                        transparency and trust.</p>
+                </div>
+                <div class="mb-6 border-b border-gray-200">
+                    <div class="flex space-x-4 sm:space-x-8">
+                        <a class="border-b-2 border-[var(--brand-primary)] pb-3 text-sm font-bold text-[var(--brand-primary-dark)]"
+                            href="#">Individual Ledger</a>
+                        <a class="border-b-2 border-transparent pb-3 text-sm font-medium text-[var(--brand-text-secondary)] hover:text-[var(--brand-primary-dark)] hover:border-[var(--brand-primary)]/50 transition-colors"
+                            href="#">Local Unit Ledger</a>
+                        <a class="border-b-2 border-transparent pb-3 text-sm font-medium text-[var(--brand-text-secondary)] hover:text-[var(--brand-primary-dark)] hover:border-[var(--brand-primary)]/50 transition-colors"
+                            href="#">Global Admin View</a>
+                    </div>
+                </div>
+                <section class="mb-8">
+                    <h2 class="text-2xl font-bold text-[var(--brand-text-primary)] mb-4">Financial Overview</h2>
+                    <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                        <div
+                            class="glassmorphism rounded-xl p-6 shadow-lg border border-white/30 bg-[var(--brand-secondary)]">
+                            <div class="flex items-center justify-between">
+                                <p class="text-base font-medium text-[var(--brand-text-primary)]">Total Sundook Funds
+                                </p>
+                                <span
+                                    class="material-symbols-outlined text-[var(--brand-primary)]">account_balance</span>
+                            </div>
+                            <p class="text-4xl font-bold text-[var(--brand-primary)] mt-2">$125,000</p>
+                        </div>
+                        <div
+                            class="glassmorphism rounded-xl p-6 shadow-lg border border-white/30 bg-[var(--brand-secondary)]">
+                            <div class="flex items-center justify-between">
+                                <p class="text-base font-medium text-[var(--brand-text-primary)]">Zakat Collected</p>
+                                <span
+                                    class="material-symbols-outlined text-[var(--brand-primary)]">volunteer_activism</span>
+                            </div>
+                            <p class="text-4xl font-bold text-[var(--brand-primary)] mt-2">$50,000</p>
+                        </div>
+                        <div
+                            class="glassmorphism rounded-xl p-6 shadow-lg border border-white/30 bg-[var(--brand-secondary)]">
+                            <div class="flex items-center justify-between">
+                                <p class="text-base font-medium text-[var(--brand-text-primary)]">Total Disbursed</p>
+                                <span class="material-symbols-outlined text-[var(--brand-primary)]">payments</span>
+                            </div>
+                            <p class="text-4xl font-bold text-[var(--brand-primary)] mt-2">$30,000</p>
+                        </div>
+                    </div>
+                </section>
+                <section class="mb-8">
+                    <div class="flex justify-between items-center mb-4">
+                        <h2 class="text-2xl font-bold text-[var(--brand-text-primary)]">Recent Transactions</h2>
+                        <button
+                            class="flex items-center gap-2 rounded-lg bg-[var(--brand-primary)] px-4 py-2 text-sm font-bold text-white hover:bg-[var(--brand-primary-light)] transition-colors shadow-md">
+                            <span class="material-symbols-outlined text-base">add</span>
+                            <span>New Transaction</span>
+                        </button>
+                    </div>
+                    <div
+                        class="overflow-x-auto glassmorphism rounded-xl shadow-lg border border-white/30 bg-[var(--brand-secondary)]">
+                        <table class="w-full text-left">
+                            <thead>
+                                <tr>
+                                    <th
+                                        class="p-4 text-sm font-semibold text-[var(--brand-text-primary)] uppercase tracking-wider">
+                                        Date</th>
+                                    <th
+                                        class="p-4 text-sm font-semibold text-[var(--brand-text-primary)] uppercase tracking-wider">
+                                        Type</th>
+                                    <th
+                                        class="p-4 text-sm font-semibold text-[var(--brand-text-primary)] uppercase tracking-wider">
+                                        Amount</th>
+                                    <th
+                                        class="p-4 text-sm font-semibold text-[var(--brand-text-primary)] uppercase tracking-wider">
+                                        Description</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-200/50">
+                                <tr>
+                                    <td class="p-4 text-sm text-[var(--brand-text-secondary)]">2024-07-26</td>
+                                    <td class="p-4 text-sm text-[var(--brand-text-secondary)]"><span
+                                            class="bg-[#d7f5b3]/50 text-[#5f7a36] text-xs font-medium mr-2 px-2.5 py-0.5 rounded-full">Donation</span>
+                                    </td>
+                                    <td class="p-4 text-sm font-semibold text-[#5a8d29]">+S500</td>
+                                    <td class="p-4 text-sm text-[var(--brand-text-secondary)]">Received from Aisha Khan
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 text-sm text-[var(--brand-text-secondary)]">2024-07-25</td>
+                                    <td class="p-4 text-sm text-[var(--brand-text-secondary)]"><span
+                                            class="bg-[#e0eaff]/60 text-[#3d5a80] text-xs font-medium mr-2 px-2.5 py-0.5 rounded-full">Zakat</span>
+                                    </td>
+                                    <td class="p-4 text-sm font-semibold text-[#5a8d29]">+S1000</td>
+                                    <td class="p-4 text-sm text-[var(--brand-text-secondary)]">Collected from Omar
+                                        Hassan</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 text-sm text-[var(--brand-text-secondary)]">2024-07-24</td>
+                                    <td class="p-4 text-sm text-[var(--brand-text-secondary)]"><span
+                                            class="bg-[#ffebee]/60 text-[#c62828] text-xs font-medium mr-2 px-2.5 py-0.5 rounded-full">Disbursement</span>
+                                    </td>
+                                    <td class="p-4 text-sm font-semibold text-[#c62828]">-S200</td>
+                                    <td class="p-4 text-sm text-[var(--brand-text-secondary)]">Distributed to Fatima Ali
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 text-sm text-[var(--brand-text-secondary)]">2024-07-23</td>
+                                    <td class="p-4 text-sm text-[var(--brand-text-secondary)]"><span
+                                            class="bg-[#d7f5b3]/50 text-[#5f7a36] text-xs font-medium mr-2 px-2.5 py-0.5 rounded-full">Donation</span>
+                                    </td>
+                                    <td class="p-4 text-sm font-semibold text-[#5a8d29]">+S300</td>
+                                    <td class="p-4 text-sm text-[var(--brand-text-secondary)]">Received from Yusuf
+                                        Ibrahim</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 text-sm text-[var(--brand-text-secondary)]">2024-07-22</td>
+                                    <td class="p-4 text-sm text-[var(--brand-text-secondary)]"><span
+                                            class="bg-[#e0eaff]/60 text-[#3d5a80] text-xs font-medium mr-2 px-2.5 py-0.5 rounded-full">Zakat</span>
+                                    </td>
+                                    <td class="p-4 text-sm font-semibold text-[#5a8d29]">+S750</td>
+                                    <td class="p-4 text-sm text-[var(--brand-text-secondary)]">Collected from Amina
+                                        Rahman</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="mt-6 flex items-center justify-center">
+                        <nav class="flex items-center space-x-2">
+                            <a class="flex h-9 w-9 items-center justify-center rounded-lg text-[var(--brand-primary-dark)] hover:bg-[var(--brand-secondary-dark)] transition-colors"
+                                href="#">
+                                <span class="material-symbols-outlined text-lg">chevron_left</span>
+                            </a>
+                            <a class="flex h-9 w-9 items-center justify-center rounded-lg bg-[var(--brand-primary)] text-sm font-bold text-white shadow"
+                                href="#">1</a>
+                            <a class="flex h-9 w-9 items-center justify-center rounded-lg text-sm text-[var(--brand-primary-dark)] hover:bg-[var(--brand-secondary-dark)] transition-colors"
+                                href="#">2</a>
+                            <a class="flex h-9 w-9 items-center justify-center rounded-lg text-sm text-[var(--brand-primary-dark)] hover:bg-[var(--brand-secondary-dark)] transition-colors"
+                                href="#">3</a>
+                            <span
+                                class="flex h-9 w-9 items-center justify-center text-sm text-[var(--brand-primary-light)]">...</span>
+                            <a class="flex h-9 w-9 items-center justify-center rounded-lg text-sm text-[var(--brand-primary-dark)] hover:bg-[var(--brand-secondary-dark)] transition-colors"
+                                href="#">10</a>
+                            <a class="flex h-9 w-9 items-center justify-center rounded-lg text-[var(--brand-primary-dark)] hover:bg-[var(--brand-secondary-dark)] transition-colors"
+                                href="#">
+                                <span class="material-symbols-outlined text-lg">chevron_right</span>
+                            </a>
+                        </nav>
+                    </div>
+                </section>
+                <section>
+                    <h2 class="text-2xl font-bold text-[var(--brand-text-primary)] mb-4">Reporting</h2>
+                    <button
+                        class="flex items-center gap-2 justify-center rounded-lg bg-white/50 backdrop-blur-md border border-gray-200/50 h-10 px-4 text-sm font-bold text-[var(--brand-primary-dark)] hover:bg-white/80 transition-colors shadow-md">
+                        <span class="material-symbols-outlined text-base">download</span>
+                        <span>Generate Report</span>
+                    </button>
+                </section>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>

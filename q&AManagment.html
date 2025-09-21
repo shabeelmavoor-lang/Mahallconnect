@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Stitch Design</title>
+    <link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <style>
+        body {
+            font-family: "Sora", sans-serif;
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#a7c957",
+                        "background-light": "#f8f9fa",
+                        "glass-light": "rgba(255, 255, 255, 0.5)",
+                        "border-light": "rgba(0, 0, 0, 0.1)",
+                        "text-light": "#1e1e1e",
+                        "text-muted-light": "#6c757d",
+                    },
+                    fontFamily: {
+                        display: ["Sora", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                        lg: "0.75rem",
+                        xl: "1rem",
+                        full: "9999px",
+                    },
+                    boxShadow: {
+                        "glass-light": "0 4px 30px rgba(0, 0, 0, 0.1)",
+                    },
+                    backdropFilter: {
+                        blur: "blur(10px)",
+                    },
+                },
+            },
+        };
+    </script>
+</head>
+
+<body>
+    <div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light font-display text-text-light">
+        <div class="flex h-full w-full">
+            <aside class="w-80 p-4">
+                <div
+                    class="flex h-full flex-col rounded-lg bg-glass-light p-6 shadow-glass-light backdrop-blur-lg border border-border-light">
+                    <div class="mb-8">
+                        <h1 class="text-xl font-bold text-primary">MahalluConnect</h1>
+                        <p class="text-sm text-text-muted-light">Admin View</p>
+                    </div>
+                    <nav class="flex flex-col gap-2">
+                        <a class="flex items-center gap-3 px-3 py-2 rounded transition-colors hover:bg-primary/10 text-text-muted-light hover:text-text-light" href="./homepage.html">
+                            <svg class="fill-current" height="24" viewBox="0 0 256 256" width="24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M218.83,103.77l-80-75.48a1.14,1.14,0,0,1-.11-.11,16,16,0,0,0-21.53,0l-.11.11L37.17,103.77A16,16,0,0,0,32,115.55V208a16,16,0,0,0,16,16H96a16,16,0,0,0,16-16V160h32v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V115.55A16,16,0,0,0,218.83,103.77ZM208,208H160V160a16,16,0,0,0-16-16H112a16,16,0,0,0-16,16v48H48V115.55l.11-.1L128,40l79.9,75.43.11.1Z">
+                                </path>
+                            </svg>
+                            <span class="text-sm font-medium">Home</span>
+                        </a>
+                        <a class="flex items-center gap-3 px-3 py-2 rounded transition-colors hover:bg-primary/10 text-text-muted-light hover:text-text-light" href="#">
+                            <svg class="fill-current" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v2h-2zm0 4h2v6h-2z"></path></svg>
+                            <span class="text-sm font-medium">About Us</span>
+                        </a>
+                        <a class="flex items-center gap-3 px-3 py-2 rounded transition-colors bg-primary text-white" href="#">
+                            <svg class="fill-current" height="24" viewBox="0 0 256 256" width="24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,168a12,12,0,1,1,12-12A12,12,0,0,1,128,192Zm8-48.72V144a8,8,0,0,1-16,0v-8a8,8,0,0,1,8-8c13.23,0,24-9,24-20s-10.77-20-24-20-24,9-24,20v4a8,8,0,0,1-16,0v-4c0-19.85,17.94-36,40-36s40,16.15,40,36C168,125.38,154.24,139.93,136,143.28Z">
+                                </path>
+                            </svg>
+                            <span class="text-sm font-medium">Services</span>
+                        </a>
+                        <a class="flex items-center gap-3 px-3 py-2 rounded transition-colors hover:bg-primary/10 text-text-muted-light hover:text-text-light" href="./educatinalHub.html">
+                            <svg class="fill-current" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z"></path></svg>
+                            <span class="text-sm font-medium">Education</span>
+                        </a>
+                        <a class="flex items-center gap-3 px-3 py-2 rounded transition-colors hover:bg-primary/10 text-text-muted-light hover:text-text-light" href="./sundookAndZakath.html">
+                            <svg class="fill-current" height="24" viewBox="0 0 256 256" width="24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M152,120H136V56h8a32,32,0,0,1,32,32,8,8,0,0,0,16,0,48.05,48.05,0,0,0-48-48h-8V24a8,8,0,0,0-16,0V40h-8a48,48,0,0,0,0,96h8v64H104a32,32,0,0,1-32-32,8,8,0,0,0-16,0,48.05,48.05,0,0,0,48,48h16v16a8,8,0,0,0,16,0V216h16a48,48,0,0,0,0-96Zm-40,0a32,32,0,0,1,0-64h8v64Zm40,80H136V136h16a32,32,0,0,1,0,64Z">
+                                </path>
+                            </svg>
+                            <span class="text-sm font-medium">Financial</span>
+                        </a>
+                        <a class="flex items-center gap-3 px-3 py-2 rounded transition-colors hover:bg-primary/10 text-text-muted-light hover:text-text-light" href="./mahallDetails.html">
+                            <svg class="fill-current" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"></path></svg>
+                            <span class="text-sm font-medium">Mahall Finder</span>
+                        </a>
+                        <a class="flex items-center gap-3 px-3 py-2 rounded transition-colors hover:bg-primary/10 text-text-muted-light hover:text-text-light" href="./SquadVisitor.html">
+                            <svg class="fill-current" height="24" viewBox="0 0 256 256" width="24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M239.43,133l-32-80h0a8,8,0,0,0-9.16-4.84L136,62V40a8,8,0,0,0-16,0V65.58L54.26,80.19A8,8,0,0,0,48.57,85h0v.06L16.57,165a7.92,7.92,0,0,0-.57,3c0,23.31,24.54,32,40,32s40-8.69,40-32a7.92,7.92,0,0,0-.57-3L66.92,93.77,120,82V208H104a8,8,0,0,0,0,16h48a8,8,0,0,0,0-16H136V78.42L187,67.1,160.57,133a7.92,7.92,0,0,0-.57,3c0,23.31,24.54,32,40,32s40-8.69,40-32A7.92,7.92,0,0,0,239.43,133ZM56,184c-7.53,0-22.76-3.61-23.93-14.64L56,109.54l23.93,59.82C78.76,180.39,63.53,184,56,184Zm144-32c-7.53,0-22.76-3.61-23.93-14.64L200,77.54l23.93,59.82C222.76,148.39,207.53,152,200,152Z">
+                                </path>
+                            </svg>
+                            <span class="text-sm font-medium">Community</span>
+                        </a>
+                    </nav>
+                </div>
+            </aside>
+            <main class="flex-1 p-4">
+                <div class="flex flex-col gap-8">
+                    <div class="px-4 flex justify-between items-center">
+                        <h2 class="text-3xl font-bold tracking-tight text-text-light">
+                            Question Details
+                        </h2>
+                        <a class="text-sm font-medium text-primary hover:underline flex items-center gap-1" href="#">
+                            <svg class="fill-current" height="16" viewBox="0 0 256 256" width="16"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z">
+                                </path>
+                            </svg>
+                            Back to Questions
+                        </a>
+                    </div>
+                    <div class="grid grid-cols-3 gap-8 px-4">
+                        <div class="col-span-2 flex flex-col gap-8">
+                            <div
+                                class="p-6 rounded-xl border border-border-light bg-glass-light shadow-glass-light backdrop-blur-lg">
+                                <h3 class="font-semibold text-lg mb-2">Question</h3>
+                                <p class="text-text-muted-light">How can I ensure my Zakat contributions are used
+                                    effectively within the community?</p>
+                                <div class="mt-4 flex items-center text-sm text-text-muted-light gap-4">
+                                    <span>Asked by: <span class="font-medium text-text-light">Community
+                                            Member</span></span>
+                                    <span>Date: <span class="font-medium text-text-light">Oct 26, 2023</span></span>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-4">
+                                <label class="font-semibold text-lg" for="answer">Answer</label>
+                                <div
+                                    class="rounded-xl border border-border-light bg-glass-light shadow-glass-light backdrop-blur-lg">
+                                    <div class="p-2 border-b border-border-light flex items-center gap-2">
+                                        <button class="p-2 rounded hover:bg-gray-100"><svg
+                                                class="fill-current text-text-muted-light" height="16"
+                                                viewBox="0 0 256 256" width="16" xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                    d="M96,48v32a8,8,0,0,1-16,0V48H48a8,8,0,0,1,0-16H80V0a8,8,0,0,1,16,0V32h32a8,8,0,0,1,0,16ZM75.31,104a8,8,0,0,0,0,16,40,40,0,0,1,40,40,8,8,0,0,0,16,0,56.06,56.06,0,0,0-56-56ZM224,48H160a8,8,0,0,0,0,16h40v40a8,8,0,0,0,16,0V56A8,8,0,0,0,224,48Zm-29.66,90.34a8,8,0,0,0-11.31,0L160,161.31,136.91,148.7a8,8,0,0,0-10.42,4,47.88,47.88,0,0,0-16.7,29.93,8,8,0,0,0,8,8.23,48.76,48.76,0,0,0,6.58-.69l42.35-10.59a8,8,0,0,0,5.46-5.46L194.34,138.34A8,8,0,0,0,194.34,138.34ZM171,170.83l-25.59,6.4,4.28-17.15,14.59,14.59A8,8,0,0,0,171,170.83Z">
+                                                </path>
+                                            </svg></button>
+                                        <button class="p-2 rounded hover:bg-gray-100"><svg
+                                                class="fill-current text-text-muted-light" height="16"
+                                                viewBox="0 0 256 256" width="16" xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                    d="M93.33,162.67a8,8,0,0,1-5.66-2.34l-56-56a8,8,0,0,1,11.32-11.32L96,141.33l114.34-114.35a8,8,0,0,1,11.32,11.32l-120,120A8,8,0,0,1,93.33,162.67Z">
+                                                </path>
+                                            </svg></button>
+                                        <button class="p-2 rounded hover:bg-gray-100"><svg
+                                                class="fill-current text-text-muted-light" height="16"
+                                                viewBox="0 0 256 256" width="16" xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                    d="M221.66,98.34l-64-64a8,8,0,0,0-11.32,11.32L179.31,80H40a8,8,0,0,0,0,16H179.31l-32.97,32.97a8,8,0,0,0,11.32,11.32l64-64A8,8,0,0,0,221.66,98.34Z">
+                                                </path>
+                                            </svg></button>
+                                    </div>
+                                    <textarea
+                                        class="w-full p-4 bg-transparent focus:outline-none placeholder-text-muted-light resize-none"
+                                        id="answer" placeholder="Type your detailed answer here..."
+                                        rows="10"></textarea>
+                                </div>
+                                <div class="flex justify-end">
+                                    <button
+                                        class="px-6 py-2 bg-primary text-white rounded-lg hover:bg-opacity-90 transition-opacity">Submit
+                                        Answer</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-span-1 flex flex-col gap-8">
+                            <div
+                                class="p-6 rounded-xl border border-border-light bg-glass-light shadow-glass-light backdrop-blur-lg">
+                                <h3 class="font-semibold text-lg mb-4">Status</h3>
+                                <div class="flex flex-col gap-2">
+                                    <label class="flex items-center gap-2 cursor-pointer">
+                                        <input checked="" class="form-radio text-primary focus:ring-primary/50"
+                                            name="status" type="radio" />
+                                        <span
+                                            class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-blue-100 text-blue-800">New</span>
+                                    </label>
+                                    <label class="flex items-center gap-2 cursor-pointer">
+                                        <input class="form-radio text-primary focus:ring-primary/50" name="status"
+                                            type="radio" />
+                                        <span
+                                            class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800">In
+                                            Review</span>
+                                    </label>
+                                    <label class="flex items-center gap-2 cursor-pointer">
+                                        <input class="form-radio text-primary focus:ring-primary/50" name="status"
+                                            type="radio" />
+                                        <span
+                                            class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800">Answered</span>
+                                    </label>
+                                    <label class="flex items-center gap-2 cursor-pointer">
+                                        <input class="form-radio text-primary focus:ring-primary/50" name="status"
+                                            type="radio" />
+                                        <span
+                                            class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-red-100 text-red-800">Rejected</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div
+                                class="p-6 rounded-xl border border-border-light bg-glass-light shadow-glass-light backdrop-blur-lg">
+                                <h3 class="font-semibold text-lg mb-4">Priority</h3>
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input class="form-checkbox rounded text-primary focus:ring-primary/50"
+                                        type="checkbox" />
+                                    <span class="font-medium">Mark as Urgent</span>
+                                    <svg class="fill-red-500" height="20" viewBox="0 0 256 256" width="20"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M236.78,188.62,148.62,36.78A24,24,0,0,0,128,24h0a24,24,0,0,0-20.62,12.78L20.1,188.62a23.82,23.82,0,0,0,0,24.76A23.66,23.66,0,0,0,40.16,224H216.72a23.66,23.66,0,0,0,20.06-10.62A23.82,23.82,0,0,0,236.78,188.62ZM221.28,205.1a8,8,0,0,1-6.72,3.52H42.32a8,8,0,0,1-6.72-3.52,7.9,7.9,0,0,1,0-8.24L124,45.1a8,8,0,0,1,6.88-4.22,8.06,8.06,0,0,1,6.88,4.22l88.16,151.76A7.9,7.9,0,0,1,221.28,205.1ZM128,144a8,8,0,0,1-8-8V104a8,8,0,0,1,16,0v32A8,8,0,0,1,128,144Zm0,32a12,12,0,1,1,12-12A12,12,0,0,1,128,176Z">
+                                        </path>
+                                    </svg>
+                                </label>
+                                <p class="text-xs text-text-muted-light mt-2">This will send an immediate notification
+                                    to all available scholars for a quicker response.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+</body>
+
+</html>

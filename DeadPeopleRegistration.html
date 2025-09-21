@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>MahalluConnect - Dead People Registration</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&amp;display=swap" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#a7c957",
+                        "background-light": "#ffffff",
+                        "surface-light": "rgba(255, 255, 255, 0.8)",
+                        "text-light": "#333333",
+                        "subtle-light": "#6b7280",
+                    },
+                    fontFamily: {
+                        sora: ["Sora", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                        lg: "0.75rem",
+                        xl: "1rem",
+                        full: "9999px",
+                    },
+                    backdropBlur: {
+                        xl: "20px",
+                    },
+                    boxShadow: {
+                        card: "0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05)",
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        body {
+            font-family: "Sora", sans-serif;
+        }
+
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light text-text-light transition-colors duration-300">
+    <div class="relative min-h-screen w-full">
+        <div class="absolute top-0 left-0 w-full h-full bg-background-light -z-10"></div>
+        <header class="sticky top-0 z-50 glassmorphism">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex h-20 items-center justify-between">
+                    <div class="flex items-center gap-3">
+                        <div class="text-primary size-8">
+                            <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z"
+                                    fill="currentColor"></path>
+                            </svg>
+                        </div>
+                        <h1 class="text-xl font-bold text-text-light">MahalluConnect</h1>
+                    </div>
+                    <nav class="hidden lg:flex items-center gap-2">
+                        <a class="text-sm font-medium text-subtle-light hover:text-primary transition-colors px-3 py-2 rounded-md" href="./homepage.html">Home</a>
+                        <div class="relative group">
+                            <button class="text-sm font-medium text-subtle-light hover:text-primary transition-colors px-3 py-2 rounded-md flex items-center">
+                                <span>About Us</span>
+                                <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Federation (SMF)</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Vision & Mission</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Leadership Team</a>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="text-sm font-medium text-subtle-light hover:text-primary transition-colors px-3 py-2 rounded-md flex items-center">
+                                <span>Services</span>
+                                <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Community Support</a>
+                                <a href="./communityIssues.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Issues & Fatwas Hub</a>
+                                <a href="./MuslimAppeal.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Muslim Appeal</a>
+                                <a href="./aashwas.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Aashwas (Counselling)</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Mahallu Help Desk</a>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="text-sm font-medium text-subtle-light hover:text-primary transition-colors px-3 py-2 rounded-md flex items-center">
+                                <span>Education</span>
+                                <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-56 z-10">
+                                <a href="./educatinalHub.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Courses & Learning Hub</a>
+                                <a href="./CampaignAntiDrug.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Campaign Against Drug Addiction</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Career Guidance</a>
+                            </div>
+                        </div>
+                        <a class="text-sm font-medium text-subtle-light hover:text-primary transition-colors px-3 py-2 rounded-md" href="./sundookAndZakath.html">Financial</a>
+                        <a class="text-sm font-medium text-subtle-light hover:text-primary transition-colors px-3 py-2 rounded-md" href="./mahallDetails.html">Mahall Finder</a>
+                        <a class="text-sm font-medium text-subtle-light hover:text-primary transition-colors px-3 py-2 rounded-md" href="./SquadVisitor.html">Community</a>
+                        <div class="relative group">
+                            <button class="text-sm font-medium text-subtle-light hover:text-primary transition-colors px-3 py-2 rounded-md flex items-center">
+                                <span>Admin Tools</span>
+                                <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-56 z-10">
+                                <a href="./registrationManagment.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Admin Dashboard</a>
+                                <a href="./reportGeneration.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Financial Reports</a>
+                                <a href="./q&AManagment.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Legal Appeal Management</a>
+                                <a href="./UnitHub.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Unit Dashboard</a>
+                                <a href="./CampaignAntiDrug.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Drug Campaign Reporting</a>
+                            </div>
+                        </div>
+                    </nav>
+                    <div class="flex items-center gap-4">
+                        <button class="p-2 rounded-full hover:bg-primary/10 transition-colors">
+                            <svg class="text-text-light" fill="currentColor" height="24" viewBox="0 0 256 256"
+                                width="24" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M221.8,175.94C216.25,166.38,208,139.33,208,104a80,80,0,1,0-160,0c0,35.34-8.26,62.38-13.81,71.94A16,16,0,0,0,48,200H88.81a40,40,0,0,0,78.38,0H208a16,16,0,0,0,13.8-24.06ZM128,216a24,24,0,0,1-22.62-16h45.24A24,24,0,0,1,128,216ZM48,184c7.7-13.24,16-43.92,16-80a64,64,0,1,1,128,0c0,36.05,8.28,66.73,16,80Z">
+                                </path>
+                            </svg>
+                        </button>
+                        <div class="size-10 rounded-full bg-cover bg-center ring-2 ring-primary/50"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCA7mUYYt0EhPlQAn-tZGF3Uk2IU_KR5BdUmRXL5v-rlRVWu_YI62XQbHY6QrclEp1ZtF1dshQNF9iX_vB1eGPPs18D0gKXH2z8wKQVjAfRLPhoh9EZ5eGU4lMVPeBapzU0UR1QPr6pcTonK9-otIfrRVzHaFYpJ44YS5Ja7Q88wKGLRmnC7POods-Ng_Yzq_NXfcZAZ3ITxNXNezsvJ0uCszJBWs-1xW1uPcRFl_MGpAgO8gCuQ0tvIJtF3EaKvBbv5aTE_bktvLCb");'>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main class="container mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="max-w-2xl mx-auto">
+                <div class="glassmorphism p-8 rounded-xl shadow-card border-primary/20">
+                    <div class="text-center mb-8">
+                        <h2 class="text-3xl font-bold tracking-tight text-text-light">Dead People Registration</h2>
+                        <p class="mt-2 text-sm text-subtle-light">For record-keeping and Qabar (grave) location
+                            management.</p>
+                    </div>
+                    <form action="#" class="space-y-6" method="POST">
+                        <div>
+                            <h3 class="text-lg font-semibold text-primary mb-4 border-b border-primary/20 pb-2">
+                                Deceased's Information</h3>
+                            <div class="space-y-4">
+                                <div>
+                                    <label class="block text-sm font-medium text-text-light" for="deceased-name">Full
+                                        Name</label>
+                                    <div class="mt-1">
+                                        <input
+                                            class="form-input w-full rounded border-0 bg-surface-light focus:ring-2 focus:ring-primary placeholder:text-subtle-light transition"
+                                            id="deceased-name" name="deceased-name" placeholder="Enter full name"
+                                            type="text" />
+                                    </div>
+                                </div>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-sm font-medium text-text-light" for="dob">Date of
+                                            Birth</label>
+                                        <div class="mt-1">
+                                            <input
+                                                class="form-input w-full rounded border-0 bg-surface-light focus:ring-2 focus:ring-primary placeholder:text-subtle-light transition"
+                                                id="dob" name="dob" type="date" />
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-medium text-text-light" for="dod">Date of
+                                            Death</label>
+                                        <div class="mt-1">
+                                            <input
+                                                class="form-input w-full rounded border-0 bg-surface-light focus:ring-2 focus:ring-primary placeholder:text-subtle-light transition"
+                                                id="dod" name="dod" type="date" />
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold text-primary mb-4 border-b border-primary/20 pb-2">Next of
+                                Kin's Information</h3>
+                            <div class="space-y-4">
+                                <div>
+                                    <label class="block text-sm font-medium text-text-light" for="kin-name">Full
+                                        Name</label>
+                                    <div class="mt-1">
+                                        <input
+                                            class="form-input w-full rounded border-0 bg-surface-light focus:ring-2 focus:ring-primary placeholder:text-subtle-light transition"
+                                            id="kin-name" name="kin-name" placeholder="Enter full name" type="text" />
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-text-light"
+                                        for="relationship">Relationship to Deceased</label>
+                                    <div class="mt-1">
+                                        <input
+                                            class="form-input w-full rounded border-0 bg-surface-light focus:ring-2 focus:ring-primary placeholder:text-subtle-light transition"
+                                            id="relationship" name="relationship"
+                                            placeholder="e.g., Spouse, Child, Sibling" type="text" />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold text-primary mb-4 border-b border-primary/20 pb-2">Burial
+                                Information</h3>
+                            <div class="space-y-4">
+                                <div>
+                                    <label class="block text-sm font-medium text-text-light" for="grave-location">Grave
+                                        Location (if known)</label>
+                                    <div class="mt-1">
+                                        <input
+                                            class="form-input w-full rounded border-0 bg-surface-light focus:ring-2 focus:ring-primary placeholder:text-subtle-light transition"
+                                            id="grave-location" name="grave-location"
+                                            placeholder="Enter location or leave blank" type="text" />
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-text-light" for="burial-date">Burial
+                                        Date</label>
+                                    <div class="mt-1">
+                                        <input
+                                            class="form-input w-full rounded border-0 bg-surface-light focus:ring-2 focus:ring-primary placeholder:text-subtle-light transition"
+                                            id="burial-date" name="burial-date" type="date" />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="pt-6">
+                            <button
+                                class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-sm text-base font-semibold text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary transition-all duration-300 transform hover:scale-105"
+                                type="submit">
+                                Register Deceased
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>

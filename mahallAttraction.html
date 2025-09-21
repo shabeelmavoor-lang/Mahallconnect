@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>MahalluConnect - Explore</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .masonry-grid {
+                column-count: 3;
+                column-gap: 1.5rem;
+            }
+            .masonry-grid-item {
+                break-inside: avoid;
+                margin-bottom: 1.5rem;
+            }
+            @media (max-width: 1024px) {
+                .masonry-grid {
+                    column-count: 2;
+                }
+            }
+            @media (max-width: 640px) {
+                .masonry-grid {
+                    column-count: 1;
+                }
+            }
+        }
+        :root {
+            --brand-primary: #a7c957;
+            --brand-background: #FFFFFF;
+            --brand-primary-light: #d4e3bb;
+            --brand-primary-dark: #82a047;
+            --brand-text-primary: #1a202c;
+            --brand-text-secondary: #4a5568;
+            --brand-background-light: #f7fafc;
+            --brand-background-lighter: #f7fafc;
+        }
+        body {
+            font-family: 'Sora', sans-serif;
+            background-color: var(--brand-background);
+            color: var(--brand-text-primary);
+        }
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+
+<body class="bg-[var(--brand-background)]">
+    <div class="flex min-h-screen w-full flex-col">
+        <header class="sticky top-0 z-50 bg-[var(--brand-background)]/80 backdrop-blur-sm">
+            <div class="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8 py-3">
+                <div class="flex items-center gap-4">
+                    <a class="flex items-center gap-2" href="#">
+                        <svg class="h-8 w-8 text-[var(--brand-primary)]" fill="none" viewBox="0 0 48 48"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path clip-rule="evenodd"
+                                d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z"
+                                fill="currentColor" fill-rule="evenodd"></path>
+                        </svg>
+                        <h1 class="text-xl font-bold text-[var(--brand-text-primary)]">MahalluConnect</h1>
+                    </a>
+                </div>
+                <nav class="hidden lg:flex items-center gap-2 text-sm font-medium">
+                    <a class="text-[var(--brand-text-secondary)] hover:text-[var(--brand-primary)] transition-colors px-3 py-2 rounded-md" href="./homepage.html">Home</a>
+                    <div class="relative group">
+                        <button class="text-[var(--brand-text-secondary)] hover:text-[var(--brand-primary)] transition-colors px-3 py-2 rounded-md flex items-center">
+                            <span>About Us</span>
+                            <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                        </button>
+                        <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Federation (SMF)</a>
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Vision & Mission</a>
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Leadership Team</a>
+                        </div>
+                    </div>
+                    <div class="relative group">
+                        <button class="text-[var(--brand-text-secondary)] hover:text-[var(--brand-primary)] transition-colors px-3 py-2 rounded-md flex items-center">
+                            <span>Services</span>
+                            <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                        </button>
+                        <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Community Support</a>
+                            <a href="./communityIssues.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Issues & Fatwas Hub</a>
+                            <a href="./MuslimAppeal.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Muslim Appeal</a>
+                            <a href="./aashwas.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Aashwas (Counselling)</a>
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Mahallu Help Desk</a>
+                        </div>
+                    </div>
+                    <div class="relative group">
+                        <button class="text-[var(--brand-text-secondary)] hover:text-[var(--brand-primary)] transition-colors px-3 py-2 rounded-md flex items-center">
+                            <span>Education</span>
+                            <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                        </button>
+                        <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-56 z-10">
+                            <a href="./educatinalHub.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Courses & Learning Hub</a>
+                            <a href="./CampaignAntiDrug.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Campaign Against Drug Addiction</a>
+                            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Career Guidance</a>
+                        </div>
+                    </div>
+                    <a class="text-[var(--brand-text-secondary)] hover:text-[var(--brand-primary)] transition-colors px-3 py-2 rounded-md" href="./sundookAndZakath.html">Financial</a>
+                    <a class="text-[var(--brand-primary)] font-bold px-3 py-2 rounded-md" href="./mahallDetails.html">Mahall Finder</a>
+                    <a class="text-[var(--brand-text-secondary)] hover:text-[var(--brand-primary)] transition-colors px-3 py-2 rounded-md" href="./SquadVisitor.html">Community</a>
+                </nav>
+                <div class="flex items-center gap-4">
+                    <button class="rounded-full p-2 hover:bg-gray-100 transition-colors">
+                        <span class="material-symbols-outlined text-[var(--brand-text-secondary)]">notifications</span>
+                    </button>
+                    <div class="h-10 w-10 rounded-full bg-cover bg-center border-2 border-white/80 shadow-md"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBQFx8lmsR2pkm22rqlstqXsRIIYdN_vfdGpjrYE5U_8KNjaGsuKk2A0bXUtAKi1FvY9CigkTZbd-ZUUYI8iwDqd5UxTIdltjrsA-YfuEfQDMYdiC9KkFUjciU0t-0htUILXcYRaJBSzgyPWLR53r6NDguyJVbnzEQzx9u03xXsO-hNSHhp_qSBdddXEzyIjAeO7Roe0ZayYcMAQVztoPP8xIQHYdLPdrPCT5Bqc2ugqxXEloLU2tyFAFNvWcwdYwJz29xwfP5hc7Z0");'>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main class="flex-grow">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+                <div class="text-center mb-16">
+                    <h2 class="text-5xl font-bold tracking-tight text-[var(--brand-text-primary)] sm:text-6xl">Mahall
+                        Attractions &amp; Events</h2>
+                    <p class="mt-4 text-lg text-[var(--brand-text-secondary)]">Explore the rich culture and history of
+                        our community.</p>
+                </div>
+                <div class="space-y-20">
+                    <section>
+                        <h3 class="text-4xl font-bold text-[var(--brand-text-primary)] mb-10">Attractions</h3>
+                        <div class="masonry-grid">
+                            <div
+                                class="masonry-grid-item group relative overflow-hidden rounded-xl shadow-lg transition-shadow hover:shadow-2xl">
+                                <img alt="Community Center"
+                                    class="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-110"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAn1kNhxGTjIUyQSmAZTp8lQly34qwLrG_y12mahTzSK95dPrj9-z03gEpeOzRbuM0OVLlSQFtfYxi6lvUtaE2Q5BoOwKTi2aENGwzfDPUToCIn1imYhEp-x2VvJAVnvu_VU25i5CYrEltOxgcn0i5nT1foraBD33Yxt0spO5X95EgZVC1vubjiJigLEFSXmK9dORa36cR-kOeOpT-g08L_VEkxncTX2JXIBlCoOKF08LR0yzPK5DyaIQCApJW2V02it0LDgHa8QEW" />
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                                <div class="absolute bottom-0 left-0 p-6 text-white">
+                                    <h4 class="text-2xl font-bold">Community Center</h4>
+                                    <p class="mt-1 text-sm opacity-80">A hub for community activities and gatherings.
+                                    </p>
+                                    <div class="flex items-center mt-4 gap-4 text-sm opacity-90">
+                                        <a class="flex items-center gap-1 hover:opacity-100 transition-opacity"
+                                            href="#"><span class="material-symbols-outlined text-base">map</span>View
+                                            Map</a>
+                                        <a class="flex items-center gap-1 hover:opacity-100 transition-opacity"
+                                            href="#"><span
+                                                class="material-symbols-outlined text-base">info</span>Visitor Info</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="masonry-grid-item group relative overflow-hidden rounded-xl shadow-lg transition-shadow hover:shadow-2xl">
+                                <img alt="Saint's Shrine"
+                                    class="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-110"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDg2gpDOtMkGbMcvkHUO8W_yZH41XUYNEr5VrHCu3yinu_zjqqHGSiJ1LWEGhe5JOSoD9sJ7AK6lBwSofAwu9K3pnYRQKtt_nLalqRiyuNBC1H2judZ8eitwb1NEu5o-3xFwNyR6oxnDnAj7cH0bsRYbvhtUanTbUJIN4Qp_OI3zyMkrHqkfe5EdLXkWNmCszJv594vrKNL3b98BNu89reZUOFnrC1Jjhvwk0E3GvWc5DOFyBxmoU63Aadjc3d9uPijaEFe47z4okw" />
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                                <div class="absolute bottom-0 left-0 p-6 text-white">
+                                    <h4 class="text-2xl font-bold">Saint's Shrine</h4>
+                                    <p class="mt-1 text-sm opacity-80">A shrine dedicated to a local saint.</p>
+                                    <div class="flex items-center mt-4 gap-4 text-sm opacity-90">
+                                        <a class="flex items-center gap-1 hover:opacity-100 transition-opacity"
+                                            href="#"><span class="material-symbols-outlined text-base">map</span>View
+                                            Map</a>
+                                        <a class="flex items-center gap-1 hover:opacity-100 transition-opacity"
+                                            href="#"><span
+                                                class="material-symbols-outlined text-base">info</span>Visitor Info</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="masonry-grid-item group relative overflow-hidden rounded-xl shadow-lg transition-shadow hover:shadow-2xl">
+                                <img alt="Historical Mosque"
+                                    class="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-110"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwRHnydNgX1hhOCeFj9vdZ7v8qEg9tahRjZ9Pqa6tS4nFpvlZLtWvL1_JtAIsb1IGjZ2A26DrF-3hvw2lIrnAmYmOEOJN8RxHAuf4osWG2WiU01Gik3YJvaOyOTNLBlXrXHdqlTVmvG7IULnGL8cOirEJ3hLyxIJYNZ4fTXQV_QDxCu09lfc84Awb7N5WwPW9uJPisFG4cx6tKKiUJ5uXZXFXFe7AhZNkB-aqoQL2OdMjG9mVNzQkK_2__s5iCL2yC2xB5PtHDRnPM" />
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                                <div class="absolute bottom-0 left-0 p-6 text-white">
+                                    <h4 class="text-2xl font-bold">Historical Mosque</h4>
+                                    <p class="mt-1 text-sm opacity-80">A historic mosque with beautiful architecture.
+                                    </p>
+                                    <div class="flex items-center mt-4 gap-4 text-sm opacity-90">
+                                        <a class="flex items-center gap-1 hover:opacity-100 transition-opacity"
+                                            href="#"><span class="material-symbols-outlined text-base">map</span>View
+                                            Map</a>
+                                        <a class="flex items-center gap-1 hover:opacity-100 transition-opacity"
+                                            href="#"><span
+                                                class="material-symbols-outlined text-base">info</span>Visitor Info</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="masonry-grid-item group relative overflow-hidden rounded-xl shadow-lg transition-shadow hover:shadow-2xl">
+                                <img alt="Old Fort Ruins"
+                                    class="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-110"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3qZ6u1svGzbbNGNrnkXdl-iH_gf5hnCVBjNwrQ0tMylpdezxkCtT4aGoVFPUpUznsbpWhqHUkuXMXjHwG9-47zq8tNeqCXg_eoM3_JLSTMFCXGv_jaGh2ZTZBsk1RXA-LhsdcdeKqPWZvYzU7slI-cnacT4bvKkPtYI3D1TiTNrHjQJ-cxFFlmwGTLyGe_n25u8nyljiQvPVDdk4J_1IdPtUmYvyttdo3DNJLHtPmjME4SsXBAINWJde88KdtQKTt1_ilzv_mAsWw" />
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                                <div class="absolute bottom-0 left-0 p-6 text-white">
+                                    <h4 class="text-2xl font-bold">Old Fort Ruins</h4>
+                                    <p class="mt-1 text-sm opacity-80">Ruins of an old fort with historical
+                                        significance.</p>
+                                    <div class="flex items-center mt-4 gap-4 text-sm opacity-90">
+                                        <a class="flex items-center gap-1 hover:opacity-100 transition-opacity"
+                                            href="#"><span class="material-symbols-outlined text-base">map</span>View
+                                            Map</a>
+                                        <a class="flex items-center gap-1 hover:opacity-100 transition-opacity"
+                                            href="#"><span
+                                                class="material-symbols-outlined text-base">info</span>Visitor Info</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="masonry-grid-item group relative overflow-hidden rounded-xl shadow-lg transition-shadow hover:shadow-2xl">
+                                <img alt="Heritage House"
+                                    class="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-110"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuChgzn7rTQs7pajgKBPPhjQ7rYkJTKGXvA-PO8nG47275nueXqDJL6PVkk1-chSs-RieRWZum-VSwrvsxgWOiHZhvUnIqV0PXn12LBjw12VpQN4dCGHokdl56P-SuSKofBpVzOkz8setssTaLeB_5w10kTlp4QH5qBRbP7PNN2NE4yKsDNRHVsTGr4Jz6fzpuUaq0Jsw1LauV6mNvA7br-AM-E7oI3tY9-5HDqbYGn_Il03Q1CjJH3DAAYw-6TAjEgawHKT4KPPGnqn" />
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                                <div class="absolute bottom-0 left-0 p-6 text-white">
+                                    <h4 class="text-2xl font-bold">Heritage House</h4>
+                                    <p class="mt-1 text-sm opacity-80">A heritage house showcasing local history.</p>
+                                    <div class="flex items-center mt-4 gap-4 text-sm opacity-90">
+                                        <a class="flex items-center gap-1 hover:opacity-100 transition-opacity"
+                                            href="#"><span class="material-symbols-outlined text-base">map</span>View
+                                            Map</a>
+                                        <a class="flex items-center gap-1 hover:opacity-100 transition-opacity"
+                                            href="#"><span
+                                                class="material-symbols-outlined text-base">info</span>Visitor Info</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="masonry-grid-item group relative overflow-hidden rounded-xl shadow-lg transition-shadow hover:shadow-2xl">
+                                <img alt="Local Dargah"
+                                    class="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-110"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbjbTu99y2qcve3Mzt9XbGCK5yrgHZdQFQ98q7vkEND8yzC13l5JLzWuE1rejv3L6tj-djj0DIHYDARvXIO1DyXgmdNhnPMd0B36EnUSxik_gL3Golzx_njnQBFN4aILuQMkG7Y2EyrlOcZ60mXe1gJS6C9r88DyX-RhlF0SN89_nRZx-FsMpJnd0DJfhPRGoep-Wx59dh78vbdPD7_xJZMTSOgj56jJGn8hx64Zbr_fNCkzEDJ8jiBsYTvCXJaX_N0DnrRKptyYJ_" />
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                                <div class="absolute bottom-0 left-0 p-6 text-white">
+                                    <h4 class="text-2xl font-bold">Local Dargah</h4>
+                                    <p class="mt-1 text-sm opacity-80">A dargah known for its spiritual significance.
+                                    </p>
+                                    <div class="flex items-center mt-4 gap-4 text-sm opacity-90">
+                                        <a class="flex items-center gap-1 hover:opacity-100 transition-opacity"
+                                            href="#"><span class="material-symbols-outlined text-base">map</span>View
+                                            Map</a>
+                                        <a class="flex items-center gap-1 hover:opacity-100 transition-opacity"
+                                            href="#"><span
+                                                class="material-symbols-outlined text-base">info</span>Visitor Info</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section>
+                        <h3 class="text-4xl font-bold text-[var(--brand-text-primary)] mb-10">Community Calendar</h3>
+                        <div
+                            class="glassmorphism rounded-2xl shadow-xl p-6 lg:p-8 bg-[var(--brand-background-lighter)]/50 border border-gray-200/50">
+                            <div class="flex flex-col lg:flex-row lg:gap-12">
+                                <div class="flex-1">
+                                    <div class="flex items-center justify-between mb-6">
+                                        <button class="p-2 rounded-full hover:bg-gray-200/50 transition-colors">
+                                            <span
+                                                class="material-symbols-outlined text-[var(--brand-text-secondary)]">chevron_left</span>
+                                        </button>
+                                        <h4 class="text-2xl font-bold text-[var(--brand-text-primary)]">July 2024</h4>
+                                        <button class="p-2 rounded-full hover:bg-gray-200/50 transition-colors">
+                                            <span
+                                                class="material-symbols-outlined text-[var(--brand-text-secondary)]">chevron_right</span>
+                                        </button>
+                                    </div>
+                                    <div class="grid grid-cols-7 gap-2 text-center text-sm">
+                                        <div class="font-semibold text-[var(--brand-text-secondary)] py-2">S</div>
+                                        <div class="font-semibold text-[var(--brand-text-secondary)] py-2">M</div>
+                                        <div class="font-semibold text-[var(--brand-text-secondary)] py-2">T</div>
+                                        <div class="font-semibold text-[var(--brand-text-secondary)] py-2">W</div>
+                                        <div class="font-semibold text-[var(--brand-text-secondary)] py-2">T</div>
+                                        <div class="font-semibold text-[var(--brand-text-secondary)] py-2">F</div>
+                                        <div class="font-semibold text-[var(--brand-text-secondary)] py-2">S</div>
+                                        <div class="col-start-2 py-2 text-gray-400">1</div>
+                                        <div class="py-2 text-gray-400">2</div>
+                                        <div class="py-2 text-gray-400">3</div>
+                                        <div class="py-2 text-gray-400">4</div>
+                                        <div class="py-2 text-gray-400">5</div>
+                                        <div class="py-2 text-gray-400">6</div>
+                                        <div class="py-2 text-[var(--brand-text-secondary)]">7</div>
+                                        <div class="py-2 text-[var(--brand-text-secondary)]">8</div>
+                                        <div class="py-2 text-[var(--brand-text-secondary)]">9</div>
+                                        <div class="py-2 text-[var(--brand-text-secondary)]">10</div>
+                                        <div class="py-2 text-[var(--brand-text-secondary)]">11</div>
+                                        <div class="py-2 text-[var(--brand-text-secondary)]">12</div>
+                                        <div class="py-2 text-[var(--brand-text-secondary)]">13</div>
+                                        <div class="py-2 text-[var(--brand-text-secondary)]">14</div>
+                                        <button
+                                            class="bg-[var(--brand-primary)] text-white rounded-full w-10 h-10 mx-auto flex items-center justify-center font-bold shadow-lg">15</button>
+                                        <div class="py-2 text-[var(--brand-text-secondary)]">16</div>
+                                        <div class="py-2 text-[var(--brand-text-secondary)]">17</div>
+                                        <div class="py-2 text-[var(--brand-text-secondary)]">18</div>
+                                        <div class="relative py-2 text-[var(--brand-text-secondary)]"><span
+                                                class="absolute top-2 right-2 w-1.5 h-1.5 bg-red-500 rounded-full"></span>19
+                                        </div>
+                                        <button
+                                            class="bg-[var(--brand-primary-light)]/40 rounded-full w-10 h-10 mx-auto flex items-center justify-center font-bold text-[var(--brand-primary-dark)] relative">20
+                                            <span
+                                                class="absolute top-1 right-1 w-2 h-2 bg-green-500 rounded-full border-2 border-white"></span></button>
+                                        <div class="py-2 text-[var(--brand-text-secondary)]">21</div>
+                                        <div class="py-2 text-[var(--brand-text-secondary)]">22</div>
+                                        <div class="py-2 text-[var(--brand-text-secondary)]">23</div>
+                                        <div class="py-2 text-[var(--brand-text-secondary)]">24</div>
+                                        <div class="py-2 text-[var(--brand-text-secondary)]">25</div>
+                                        <div class="py-2 text-[var(--brand-text-secondary)]">26</div>
+                                        <div class="py-2 text-[var(--brand-text-secondary)]">27</div>
+                                        <div class="py-2 text-[var(--brand-text-secondary)]">28</div>
+                                        <div class="py-2 text-[var(--brand-text-secondary)]">29</div>
+                                        <div class="py-2 text-[var(--brand-text-secondary)]">30</div>
+                                        <div class="py-2 text-[var(--brand-text-secondary)]">31</div>
+                                    </div>
+                                </div>
+                                <div class="mt-10 lg:mt-0 lg:w-2/5 lg:border-l lg:border-gray-200/50 lg:pl-12">
+                                    <h4 class="text-2xl font-bold text-[var(--brand-text-primary)] mb-6">Upcoming Events
+                                    </h4>
+                                    <div class="space-y-6">
+                                        <div class="flex items-start gap-4">
+                                            <div class="flex-shrink-0 w-16 text-center">
+                                                <p class="text-sm font-semibold text-[var(--brand-text-secondary)]">JUL
+                                                </p>
+                                                <p class="text-3xl font-bold text-[var(--brand-primary)]">15</p>
+                                            </div>
+                                            <div class="flex-grow p-4 rounded-xl bg-white/60 border border-gray-200/70">
+                                                <h5 class="font-bold text-[var(--brand-text-primary)]">Community Meeting
+                                                </h5>
+                                                <p class="text-sm text-[var(--brand-text-secondary)]">7:00 PM @
+                                                    Community Center</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex items-start gap-4">
+                                            <div class="flex-shrink-0 w-16 text-center">
+                                                <p class="text-sm font-semibold text-[var(--brand-text-secondary)]">JUL
+                                                </p>
+                                                <p class="text-3xl font-bold text-[var(--brand-primary)]">19</p>
+                                            </div>
+                                            <div class="flex-grow p-4 rounded-xl bg-white/60 border border-red-500/30">
+                                                <div class="flex justify-between items-center">
+                                                    <h5 class="font-bold text-[var(--brand-text-primary)]">Live: Special
+                                                        Lecture</h5>
+                                                    <span
+                                                        class="flex items-center gap-1.5 text-xs text-red-600 font-semibold"><span
+                                                            class="w-2 h-2 bg-red-500 rounded-full animate-pulse"></span>LIVE</span>
+                                                </div>
+                                                <p class="text-sm text-[var(--brand-text-secondary)]">Starts at 9:00 PM
+                                                </p>
+                                                <a class="mt-2 inline-flex items-center gap-2 px-3 py-1 text-sm font-medium rounded-full bg-red-100 text-red-700 hover:bg-red-200 transition-colors"
+                                                    href="#">
+                                                    <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M21.582,6.186c-0.23-0.86-0.908-1.538-1.768-1.768C18.25,4,12,4,12,4S5.75,4,4.186,4.418C3.326,4.648,2.648,5.326,2.418,6.186C2,7.75,2,12,2,12s0,4.25,0.418,5.814c0.23,0.86,0.908,1.538,1.768,1.768C5.75,20,12,20,12,20s6.25,0,7.814-0.418c0.86-0.23,1.538-0.908,1.768-1.768C22,16.25,22,12,22,12S22,7.75,21.582,6.186z M10,15.464V8.536L16,12L10,15.464z">
+                                                        </path>
+                                                    </svg>
+                                                    Watch on YouTube
+                                                </a>
+                                            </div>
+                                        </div>
+                                        <div class="flex items-start gap-4">
+                                            <div class="flex-shrink-0 w-16 text-center">
+                                                <p class="text-sm font-semibold text-[var(--brand-text-secondary)]">JUL
+                                                </p>
+                                                <p class="text-3xl font-bold text-[var(--brand-primary)]">20</p>
+                                            </div>
+                                            <div class="flex-grow p-4 rounded-xl bg-white/60 border border-gray-200/70">
+                                                <div class="flex justify-between items-center">
+                                                    <h5 class="font-bold text-[var(--brand-text-primary)]">Religious
+                                                        Lecture</h5>
+                                                    <span
+                                                        class="flex items-center gap-1.5 text-xs text-green-600 font-semibold"><span
+                                                            class="w-2 h-2 bg-green-500 rounded-full"></span>ONLINE</span>
+                                                </div>
+                                                <p class="text-sm text-[var(--brand-text-secondary)]">8:00 PM @ Main
+                                                    Mosque</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+        <footer class="bg-[var(--brand-background-light)] border-t border-gray-200/80">
+            <div class="mx-auto max-w-7xl py-12 px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-center space-x-8">
+                    <a class="text-gray-500 hover:text-gray-700 transition" href="#">About</a>
+                    <a class="text-gray-500 hover:text-gray-700 transition" href="#">Contact</a>
+                    <a class="text-gray-500 hover:text-gray-700 transition" href="#">Privacy Policy</a>
+                    <a class="text-gray-500 hover:text-gray-700 transition" href="#">Terms of Service</a>
+                </div>
+                <p class="mt-8 text-center text-sm text-gray-400">© 2024 MahalluConnect. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+</body>
+
+</html>

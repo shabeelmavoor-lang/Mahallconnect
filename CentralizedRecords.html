@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <link crossorigin="anonymous" href="https://fonts.gstatic.com/" rel="preconnect" />
+    <link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Sora:wght@400;500;600;700"
+        rel="stylesheet" />
+    <title>MahalluConnect - Centralized Records</title>
+    <link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <style type="text/tailwindcss">
+        :root {
+      --brand-primary: #a7c957;
+      --brand-background: #ffffff;
+      --brand-primary-light: #bde07c;
+      --brand-primary-dark: #8aa648;
+      --brand-background-light: #f7f9f3;
+      --brand-background-dark: #eef2e7;
+    }
+    body {
+      font-family: 'Sora', sans-serif;
+    }
+    .glassmorphism {
+      background: rgba(255, 255, 255, 0.6);
+      border-radius: 16px;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+  </style>
+</head>
+
+<body class="bg-[var(--brand-background)] text-gray-800">
+    <div
+        class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden bg-[var(--brand-background)]">
+        <div class="flex h-full grow flex-row">
+            <nav class="flex flex-col bg-white text-gray-800 w-64 p-6 shrink-0 border-r border-gray-200">
+                <div class="flex items-center gap-3 mb-10">
+                    <div class="size-8 text-[var(--brand-primary)]">
+                        <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                            <path clip-rule="evenodd"
+                                d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z"
+                                fill="currentColor" fill-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <h2 class="text-xl font-bold leading-tight tracking-[-0.015em]">MahalluConnect</h2>
+                </div>
+                <div class="flex flex-col gap-2">
+                    <a class="flex items-center gap-3 rounded-lg px-4 py-2 text-gray-500 hover:bg-[var(--brand-background-light)] hover:text-gray-900" href="./homepage.html">
+                        <span class="material-symbols-outlined">dashboard</span>
+                        <span>Home</span>
+                    </a>
+                    <a class="flex items-center gap-3 rounded-lg px-4 py-2 text-gray-500 hover:bg-[var(--brand-background-light)] hover:text-gray-900" href="#">
+                        <span class="material-symbols-outlined">info</span>
+                        <span>About Us</span>
+                    </a>
+                    <a class="flex items-center gap-3 rounded-lg px-4 py-2 text-gray-500 hover:bg-[var(--brand-background-light)] hover:text-gray-900" href="#">
+                        <span class="material-symbols-outlined">support_agent</span>
+                        <span>Services</span>
+                    </a>
+                    <a class="flex items-center gap-3 rounded-lg px-4 py-2 text-gray-500 hover:bg-[var(--brand-background-light)] hover:text-gray-900" href="./educatinalHub.html">
+                        <span class="material-symbols-outlined">school</span>
+                        <span>Education</span>
+                    </a>
+                    <a class="flex items-center gap-3 rounded-lg bg-[var(--brand-background-dark)] px-4 py-2 font-semibold text-gray-900" href="./sundookAndZakath.html">
+                        <span class="material-symbols-outlined">account_balance_wallet</span>
+                        <span>Financial</span>
+                    </a>
+                    <a class="flex items-center gap-3 rounded-lg px-4 py-2 text-gray-500 hover:bg-[var(--brand-background-light)] hover:text-gray-900" href="./mahallDetails.html">
+                        <span class="material-symbols-outlined">travel_explore</span>
+                        <span>Mahall Finder</span>
+                    </a>
+                    <a class="flex items-center gap-3 rounded-lg px-4 py-2 text-gray-500 hover:bg-[var(--brand-background-light)] hover:text-gray-900"
+                        href="#">
+                        <span class="material-symbols-outlined">volunteer_activism</span>
+                        <span>Social Welfare</span>
+                    </a>
+                    <a class="flex items-center gap-3 rounded-lg px-4 py-2 text-gray-500 hover:bg-[var(--brand-background-light)] hover:text-gray-900"
+                        href="#">
+                        <span class="material-symbols-outlined">groups</span>
+                        <span>Community Engagement</span>
+                    </a>
+                </div>
+                <div class="mt-auto">
+                    <a class="flex items-center gap-3 rounded-lg px-4 py-2 text-gray-500 hover:bg-[var(--brand-background-light)] hover:text-gray-900"
+                        href="#">
+                        <span class="material-symbols-outlined">logout</span>
+                        <span>Logout</span>
+                    </a>
+                </div>
+            </nav>
+            <div class="flex-1 flex flex-col bg-[var(--brand-background-light)]">
+                <header
+                    class="flex items-center justify-end whitespace-nowrap px-10 py-4 h-20 bg-white border-b border-gray-200">
+                    <div class="flex items-center gap-4">
+                        <button
+                            class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-full text-gray-600 hover:bg-gray-100">
+                            <span class="material-symbols-outlined">notifications</span>
+                        </button>
+                        <div class="flex items-center gap-3">
+                            <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDD-T3S-3Q9dM3BE50oKVFLn45SK_3QC4VtGHTdWNfcFCMkpzrqtKypUw7kuSAo9sgQVclwlTcdnYyiHDZDjL106NOF6kWoiSCDtQbzPf4MrlbgaQeZU0tnLGPCPtlHHNfjbQinMPCvdP76quTiy0Nz-twNm-gMRW2m8VeSEaNv0uwbJsxG7GkYN9Gbj4qVXF59F5T-AsLWmkCQXYmeJj-379yFhLp_AzDl83EdMUzEyjSiwxzACbfAp3W1zOxf3NtRWiZTfrE4ZdUV");'>
+                            </div>
+                            <div class="text-sm">
+                                <div class="font-semibold text-gray-800">Admin User</div>
+                                <div class="text-gray-500">admin@mahalluconnect.org</div>
+                            </div>
+                        </div>
+                    </div>
+                </header>
+                <main class="flex-1 p-8">
+                    <div class="mb-8">
+                        <h1 class="text-4xl font-bold tracking-tight text-gray-800">Centralized Records</h1>
+                        <p class="mt-2 text-lg text-gray-600">Manage Nikah certificates and Qabar locations with
+                            security and ease.</p>
+                    </div>
+                    <div class="glassmorphism p-6 rounded-2xl border border-gray-200/80">
+                        <div class="border-b border-gray-200">
+                            <nav aria-label="Tabs" class="-mb-px flex space-x-8">
+                                <a class="border-[var(--brand-primary)] text-[var(--brand-primary)] whitespace-nowrap border-b-2 py-4 px-1 text-base font-semibold"
+                                    href="#"> Nikah Certificates </a>
+                                <a class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 whitespace-nowrap border-b-2 py-4 px-1 text-base font-medium"
+                                    href="#"> Qabar (Grave) Locations </a>
+                            </nav>
+                        </div>
+                        <div class="mt-6 flex justify-between items-center">
+                            <div class="relative w-full max-w-md">
+                                <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
+                                    <span class="material-symbols-outlined text-gray-400">search</span>
+                                </div>
+                                <input
+                                    class="block w-full rounded-lg border-gray-300 bg-white/80 py-3 pl-10 pr-3 text-gray-800 placeholder:text-gray-500 focus:ring-2 focus:ring-inset focus:ring-[var(--brand-primary)] sm:text-sm"
+                                    id="search" name="search" placeholder="Search by name, certificate number, or date"
+                                    type="text" />
+                            </div>
+                            <button
+                                class="flex items-center gap-2 rounded-lg bg-[var(--brand-primary)] px-4 py-2.5 text-sm font-semibold text-white shadow-lg hover:shadow-xl transition-shadow duration-300">
+                                <span class="material-symbols-outlined">add_circle</span>
+                                <span>Add New Certificate</span>
+                            </button>
+                        </div>
+                        <div class="mt-8 flow-root">
+                            <div class="-mx-4 -my-2 overflow-x-auto sm:-mx-6 lg:-mx-8">
+                                <div class="inline-block min-w-full py-2 align-middle sm:px-6 lg:px-8">
+                                    <div class="overflow-hidden rounded-lg shadow-sm ring-1 ring-black ring-opacity-5">
+                                        <table class="min-w-full divide-y divide-gray-200">
+                                            <thead class="bg-gray-50">
+                                                <tr>
+                                                    <th class="py-3.5 pl-4 pr-3 text-left text-sm font-semibold text-gray-900 sm:pl-6"
+                                                        scope="col">Certificate No.</th>
+                                                    <th class="px-3 py-3.5 text-left text-sm font-semibold text-gray-900"
+                                                        scope="col">Groom's Name</th>
+                                                    <th class="px-3 py-3.5 text-left text-sm font-semibold text-gray-900"
+                                                        scope="col">Bride's Name</th>
+                                                    <th class="px-3 py-3.5 text-left text-sm font-semibold text-gray-900"
+                                                        scope="col">Date of Nikah</th>
+                                                    <th class="px-3 py-3.5 text-left text-sm font-semibold text-gray-900"
+                                                        scope="col">Registered By</th>
+                                                    <th class="relative py-3.5 pl-3 pr-4 sm:pr-6" scope="col">
+                                                        <span class="sr-only">Actions</span>
+                                                    </th>
+                                                </tr>
+                                            </thead>
+                                            <tbody class="divide-y divide-gray-200 bg-white">
+                                                <tr>
+                                                    <td
+                                                        class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-gray-900 sm:pl-6">
+                                                        MC-2023-001</td>
+                                                    <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">Omar
+                                                        Hassan</td>
+                                                    <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">Fatima
+                                                        Khan</td>
+                                                    <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">
+                                                        2023-05-15</td>
+                                                    <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">Imam
+                                                        Ali</td>
+                                                    <td
+                                                        class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6">
+                                                        <a class="text-[var(--brand-primary)] hover:text-[var(--brand-primary-dark)] font-semibold"
+                                                            href="#">View Details</a>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td
+                                                        class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-gray-900 sm:pl-6">
+                                                        MC-2023-002</td>
+                                                    <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">Ahmed
+                                                        Ibrahim</td>
+                                                    <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">Aisha
+                                                        Rahman</td>
+                                                    <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">
+                                                        2023-06-20</td>
+                                                    <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">Imam
+                                                        Hassan</td>
+                                                    <td
+                                                        class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6">
+                                                        <a class="text-[var(--brand-primary)] hover:text-[var(--brand-primary-dark)] font-semibold"
+                                                            href="#">View Details</a>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td
+                                                        class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-gray-900 sm:pl-6">
+                                                        MC-2023-003</td>
+                                                    <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">Yusuf
+                                                        Ali</td>
+                                                    <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">Zainab
+                                                        Ahmed</td>
+                                                    <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">
+                                                        2023-07-10</td>
+                                                    <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">Imam
+                                                        Ali</td>
+                                                    <td
+                                                        class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6">
+                                                        <a class="text-[var(--brand-primary)] hover:text-[var(--brand-primary-dark)] font-semibold"
+                                                            href="#">View Details</a>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td
+                                                        class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-gray-900 sm:pl-6">
+                                                        MC-2023-004</td>
+                                                    <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">Bilal
+                                                        Khan</td>
+                                                    <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">Safiya
+                                                        Ibrahim</td>
+                                                    <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">
+                                                        2023-08-05</td>
+                                                    <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">Imam
+                                                        Hassan</td>
+                                                    <td
+                                                        class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6">
+                                                        <a class="text-[var(--brand-primary)] hover:text-[var(--brand-primary-dark)] font-semibold"
+                                                            href="#">View Details</a>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td
+                                                        class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-gray-900 sm:pl-6">
+                                                        MC-2023-005</td>
+                                                    <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">Hamza
+                                                        Rahman</td>
+                                                    <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">Hafsa
+                                                        Ali</td>
+                                                    <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">
+                                                        2023-09-12</td>
+                                                    <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">Imam
+                                                        Ali</td>
+                                                    <td
+                                                        class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6">
+                                                        <a class="text-[var(--brand-primary)] hover:text-[var(--brand-primary-dark)] font-semibold"
+                                                            href="#">View Details</a>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-8 flex items-center justify-between border-t border-gray-200 pt-4">
+                            <div>
+                                <p class="text-sm text-gray-600">
+                                    Showing
+                                    <span class="font-semibold text-gray-800">1</span>
+                                    to
+                                    <span class="font-semibold text-gray-800">5</span>
+                                    of
+                                    <span class="font-semibold text-gray-800">20</span>
+                                    results
+                                </p>
+                            </div>
+                            <div>
+                                <nav aria-label="Pagination"
+                                    class="isolate inline-flex -space-x-px rounded-lg shadow-sm">
+                                    <a class="relative inline-flex items-center rounded-l-lg px-2 py-2 text-gray-400 ring-1 ring-inset ring-gray-300 hover:bg-gray-50 focus:z-20 focus:outline-offset-0"
+                                        href="#">
+                                        <span class="sr-only">Previous</span>
+                                        <span class="material-symbols-outlined h-5 w-5">chevron_left</span>
+                                    </a>
+                                    <a aria-current="page"
+                                        class="relative z-10 inline-flex items-center bg-[var(--brand-primary)] px-4 py-2 text-sm font-semibold text-white focus:z-20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--brand-primary)]"
+                                        href="#">1</a>
+                                    <a class="relative inline-flex items-center px-4 py-2 text-sm font-semibold text-gray-900 ring-1 ring-inset ring-gray-300 hover:bg-gray-50 focus:z-20 focus:outline-offset-0"
+                                        href="#">2</a>
+                                    <a class="relative hidden items-center px-4 py-2 text-sm font-semibold text-gray-900 ring-1 ring-inset ring-gray-300 hover:bg-gray-50 focus:z-20 focus:outline-offset-0 md:inline-flex"
+                                        href="#">3</a>
+                                    <span
+                                        class="relative inline-flex items-center px-4 py-2 text-sm font-semibold text-gray-700 ring-1 ring-inset ring-gray-300">...</span>
+                                    <a class="relative hidden items-center px-4 py-2 text-sm font-semibold text-gray-900 ring-1 ring-inset ring-gray-300 hover:bg-gray-50 focus:z-20 focus:outline-offset-0 md:inline-flex"
+                                        href="#">10</a>
+                                    <a class="relative inline-flex items-center rounded-r-lg px-2 py-2 text-gray-400 ring-1 ring-inset ring-gray-300 hover:bg-gray-50 focus:z-20 focus:outline-offset-0"
+                                        href="#">
+                                        <span class="sr-only">Next</span>
+                                        <span class="material-symbols-outlined h-5 w-5">chevron_right</span>
+                                    </a>
+                                </nav>
+                            </div>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
