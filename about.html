@@ -53,50 +53,110 @@
 <body class="bg-background-light dark:bg-background-dark font-display text-foreground-light dark:text-foreground-dark">
     <div class="relative min-h-screen w-full overflow-x-hidden">
         <div class="absolute top-0 left-0 w-full h-[60vh] bg-primary/20 dark:bg-primary/10 blur-3xl -z-10"></div>
-        <header
-            class="sticky top-0 z-50 bg-card-light/80 dark:bg-card-dark/80 backdrop-blur-xl border-b border-border-light dark:border-border-dark">
-            <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
-                <div class="flex items-center gap-3">
-                    <svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48"
-                        xmlns="http://www.w3.org/2000/svg">
-                        <path clip-rule="evenodd"
-                            d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z"
-                            fill="currentColor" fill-rule="evenodd"></path>
-                    </svg>
-                    <h1 class="text-xl font-bold text-foreground-light dark:text-foreground-dark">MahalluConnect</h1>
-                </div>
-                <div class="hidden lg:flex items-center gap-6 text-sm font-medium">
-                    <a class="hover:text-primary transition-colors" href="#">Governance</a>
-                    <a class="hover:text-primary transition-colors" href="#">Social Welfare</a>
-                    <a class="hover:text-primary transition-colors" href="#">Legal Guidance</a>
-                    <a class="hover:text-primary transition-colors" href="#">Financial Management</a>
-                    <a class="hover:text-primary transition-colors" href="#">Community</a>
-                    <a class="hover:text-primary transition-colors" href="#">Sufi Thareeqa</a>
-                </div>
-                <div class="flex items-center gap-3">
-                    <button class="p-2 rounded-full hover:bg-primary/20 transition-colors">
-                        <svg fill="currentColor" height="20" viewBox="0 0 256 256" width="20"
-                            xmlns="http://www.w3.org/2000/svg">
-                            <path
-                                d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z">
-                            </path>
-                        </svg>
-                    </button>
-                    <button class="p-2 rounded-full hover:bg-primary/20 transition-colors">
-                        <svg fill="currentColor" height="20" viewBox="0 0 256 256" width="20"
-                            xmlns="http://www.w3.org/2000/svg">
-                            <path
-                                d="M221.8,175.94C216.25,166.38,208,139.33,208,104a80,80,0,1,0-160,0c0,35.34-8.26,62.38-13.81,71.94A16,16,0,0,0,48,200H88.81a40,40,0,0,0,78.38,0H208a16,16,0,0,0,13.8-24.06ZM128,216a24,24,0,0,1-22.62-16h45.24A24,24,0,0,1,128,216ZM48,184c7.7-13.24,16-43.92,16-80a64,64,0,1,1,128,0c0,36.05,8.28,66.73,16,80Z">
-                            </path>
-                        </svg>
-                    </button>
-                    <div class="w-10 h-10 rounded-full bg-cover bg-center"
-                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBO2xDiitvu6usJVWZzUzTbUCwKWjzNPMrXXpK4-vGoH1u5iLGfw76VZkqGvq7-NQ206kPokSfCkpqcCM_x2SGPPYmllsfpJBHNN34oNx-KLQjkJyQHOj6bDFhxszZVfI6Ve9BtxaTFOdpZKTObm8-jNDWPiFNpB-XbwCZxQN_EAUom9oexHRvFZWNWd8I7oW6B2OmcGk0r5JRLAglAAR1gvQ2LJDP48TcVGBSgT31AmT0ObWCs-IeCtFjdh1Ze7sXnbNpg1lG1WQjY");'>
+        <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4">
+            <div class="container mx-auto px-6">
+                <div
+                    class="flex items-center justify-between rounded-full px-4 py-2 glassmorphism border-2 border-white/80 shadow-lg">
+                    <div class="flex items-center gap-3">
+                        <div
+                            class="size-10 flex items-center justify-center rounded-full bg-primary/20 text-primary">
+                            <svg class="w-6 h-6" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                <path clip-rule="evenodd"
+                                    d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z"
+                                    fill="currentColor" fill-rule="evenodd"></path>
+                            </svg>
+                        </div>
+                        <h2 class="text-xl font-bold leading-tight tracking-tight text-text-dark">MahalluConnect
+                        </h2>
+                    </div>
+                    <nav class="hidden md:flex items-center gap-1">
+                        <a class="text-sm font-medium text-text-light hover:text-text-dark px-3 py-2 rounded-full transition-colors duration-300" href="./index.html">Home</a>
+                        <div class="relative group">
+                            <button class="text-sm font-medium text-text-light hover:text-text-dark px-3 py-2 rounded-full transition-colors duration-300 flex items-center">
+                                <span>About Us</span>
+                                <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                                <a href="https://smfkerala.com/" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Federation (SMF)</a>
+                                <a href="./about.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Vision & Mission</a>
+                                <a href="./about.html#leadership" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Leadership Team</a>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="text-sm font-medium text-text-light hover:text-text-dark px-3 py-2 rounded-full transition-colors duration-300 flex items-center">
+                                <span>Services</span>
+                                <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-48 z-10">
+                                <a href="./communityIssues.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Community & Fatwa Hub</a>
+                                <a href="./MuslimAppeal.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Muslim Appeal</a>
+                                <a href="./aashwas.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Aashwas (Counselling)</a>
+                                <a href="./getInTouch.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Mahallu Help Desk</a>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="text-sm font-medium text-text-light hover:text-text-dark px-3 py-2 rounded-full transition-colors duration-300 flex items-center">
+                                <span>Education</span>
+                                <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-56 z-10">
+                                <a href="./educatinalHub.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Courses & Learning Hub</a>
+                                <a href="./CampaignAntiDrug.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Campaign Against Drug Addiction</a>
+                                <a href="./careergauidace.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Career Guidance</a>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="text-sm font-medium text-text-light hover:text-text-dark px-3 py-2 rounded-full transition-colors duration-300 flex items-center">
+                                <span>Registrations</span>
+                                <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-56 z-10">
+                                <a href="./DeadPeopleRegistration.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Dead People Registration</a>
+                                <a href="./NikahRegistration.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Nikah Registration</a>
+                                <a href="./WaqfRegistration.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Waqf Registration</a>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="text-sm font-medium text-text-light hover:text-text-dark px-3 py-2 rounded-full transition-colors duration-300 flex items-center">
+                                <span>Finance</span>
+                                <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-56 z-10">
+                                <a href="./sundookAndZakath.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Sundook & Zakat Overview</a>
+                                <a href="./Sadaqah.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Sadaqah</a>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="text-sm font-medium text-text-light hover:text-text-dark px-3 py-2 rounded-full transition-colors duration-300 flex items-center">
+                                <span>Mahall</span>
+                                <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white rounded-md shadow-lg py-2 w-56 z-10">
+                                <a href="./mahallAttraction.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Mahall Attractions & Events</a>
+                                <a href="./mahallDetails.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Mahall Finder</a>
+                                <a href="./mahalluhelpdesk.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Mahal Help Desk</a>
+                            </div>
+                        </div>
+                        <a class="text-sm font-medium text-text-light hover:text-text-dark px-3 py-2 rounded-full transition-colors duration-300" href="./SquadVisitor.html">Community</a>
+                        <a class="text-sm font-medium text-text-light hover:text-text-dark px-3 py-2 rounded-full transition-colors duration-300" href="./aiChatbot.html">AI Chat bot</a>
+                    </nav>
+                    <div class="flex items-center gap-4">
+                        <button
+                            class="hidden md:flex h-11 items-center justify-center rounded-full bg-primary px-5 text-sm font-bold text-white shadow-lg shadow-primary/20 transition-all duration-300 hover:bg-primary-dark hover:scale-105"
+                            onclick="location.href='./logIn.html'">
+                            Login / Register
+                        </button>
+                        <div class="h-11 w-11 rounded-full bg-cover bg-center border-2 border-primary"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAYPd0gF9wRzx1DTGdmBWD9KaEdUABMlx0mzSvoHtRdcWvN2WI0847ov4AjTB32y1soRi9SuXJc8raQPJswUyreFtWJpXWgbrjVEoyvbTlfU2HZKj8aju7pvfnSW0wXDoTj5A_s2Jrr1xRXjQmSRV1MkqrTg8IvU0meKEYd5M9caziEeP4ARTBv54SSRhJGPPVuUlr_m-qz87BqlPC5ma6iQIZZoiJeB8Rq4Tpbt9hJqpZiKq_5sNOFDtDMe-2QdslutngiBPU7Nwja");'>
+                        </div>
+                        <button class="md:hidden text-text-dark">
+                            <span class="material-symbols-outlined">menu</span>
+                        </button>
                     </div>
                 </div>
-            </nav>
+            </div>
         </header>
-        <main class="container mx-auto px-6 py-16 sm:py-24 lg:py-32">
+        <main class="container mx-auto px-6 pt-28 sm:pt-32 lg:pt-40">
             <div class="max-w-4xl mx-auto">
                 <div class="text-center mb-16">
                     <h1
@@ -141,7 +201,7 @@
                             <div
                                 class="p-6 bg-card-light dark:bg-card-dark backdrop-blur-xl border border-border-light dark:border-border-dark rounded-xl shadow-lg flex flex-col items-center text-center">
                                 <div class="w-32 h-32 rounded-full mb-4 bg-cover bg-center ring-4 ring-primary/50"
-                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBzQP_k7GtAccuR3c3LqQpj06HhfPaAL_qLo8bAq1C_fzd3F2LJj6rqgz0FFZ1FFg3n6OR5unC_3c-3ODiTBcTwZdSPhpKAQKH1XbSTpGwoW673ixezywywdx4V7U_M7C2MQL_QUD2-UuzAMUDyww-gD_XLWICV-rp5dCINUQ_g8gYXk7r9XXn-HSGFeYFWAxV0SDkv733GWwy90KDo698FC-gBRhpSdRYnjbnkis8XBvL7KFJpFPXzDMo5Ldn5628u769xY49iaQO2");'>
+                                    style='background-image: url("./assets/usthad.jpg");'>
                                 </div>
                                 <h3 class="text-xl font-bold">Bahaudheen Muhammed Nadawi</h3>
                                 <p class="text-primary font-semibold">General Secretary</p>
@@ -151,7 +211,7 @@
                             <div
                                 class="p-6 bg-card-light dark:bg-card-dark backdrop-blur-xl border border-border-light dark:border-border-dark rounded-xl shadow-lg flex flex-col items-center text-center">
                                 <div class="w-32 h-32 rounded-full mb-4 bg-cover bg-center ring-4 ring-primary/50"
-                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDks3bVtOE2EOU0DwWUDTv2YILfJrHW8BeosjjHJsswhARh-OV4me2-wquyOUVJxFscECFT-1HYFbNxm1jUpKfAnPs7OOD_PjTvutyggrg6GXoZ-3Omq49xGqspWMMdog5jcYMugYrh6XLLfvESeddYSpquu259PjsIEvBJP2DGmVT-Me8rL_1KSUkHFzYre_f7CcInByhm3aGWyDjwDFQju5ZcMlGmsfO17mtGkZsEoqwNwmls2xJEVCyEcVjVcbhD96EtQxZBXcDK");'>
+                                    style='background-image: url("./assets/Sayyid\ Muahammed\ Koya\ Thangal\ Jamalullayli.jpg");'>
                                 </div>
                                 <h3 class="text-xl font-bold">Sayyid Muahammed Koya Thangal Jamalullayli</h3>
                                 <p class="text-primary font-semibold">Treasurer</p>
@@ -161,7 +221,7 @@
                             <div
                                 class="p-6 bg-card-light dark:bg-card-dark backdrop-blur-xl border border-border-light dark:border-border-dark rounded-xl shadow-lg flex flex-col items-center text-center">
                                 <div class="w-32 h-32 rounded-full mb-4 bg-cover bg-center ring-4 ring-primary/50"
-                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD7hxdlxTiNtZI8fciVWJhin7ImVN5lqXOQ_Nu-AevvT_E31gNvKtIlwrDiyhXg3Lo5b8RvglvORToaBhy2uLSCd1c7xziX13rHmkByuCpGCC_tzlP0-B0tZ-ivGdAxeYznUHQcVv92YA-WBqcsHIAva3MqpaK7aIEice4m5S-BkRGJEq0oDmp_-hJEdjNiEMWnRkq4Z2drRKYmj_rI7YZaXJVZyJ7ZamyJ-H2R9TtEzRZDTgiwEhfLW_mZRgQWs9saNmpnhKRjrnXi");'>
+                                    style='background-image: url("./assets/sadik\ ali\ thangal.webp");'>
                                 </div>
                                 <h3 class="text-xl font-bold">Kunjhalikkutti Sahib</h3>
                                 <p class="text-primary font-semibold">Executive Member</p>

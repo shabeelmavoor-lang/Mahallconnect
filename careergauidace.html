@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#a7c957",
+              "background-light": "#f8f9fa",
+              "background-dark": "#121212",
+              "surface-light": "rgba(255, 255, 255, 0.5)",
+              "surface-dark": "rgba(30, 30, 30, 0.5)",
+              "border-light": "rgba(255, 255, 255, 0.7)",
+              "border-dark": "rgba(40, 40, 40, 0.7)",
+              "text-light": "#0f172a",
+              "text-dark": "#e2e8f0",
+              "text-secondary-light": "#64748b",
+              "text-secondary-dark": "#94a3b8",
+            },
+            fontFamily: {
+              display: ["Sora", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+              lg: "0.75rem",
+              xl: "1rem",
+              full: "9999px",
+            },
+            boxShadow: {
+              "glass-light": "0 8px 32px 0 rgba(31, 38, 135, 0.37)",
+              "glass-dark": "0 8px 32px 0 rgba(0, 0, 0, 0.37)",
+            },
+          },
+        },
+      };
+    </script>
+<style>
+      .glassmorphism {
+        background: var(--surface-bg);
+        -webkit-backdrop-filter: blur(10px);
+        backdrop-filter: blur(10px);
+        border: 1px solid var(--border-color);
+        box-shadow: var(--shadow);
+      }
+      .light .glassmorphism {
+        --surface-bg: rgba(255, 255, 255, 0.5);
+        --border-color: rgba(255, 255, 255, 0.7);
+        --shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.1);
+      }
+      .dark .glassmorphism {
+        --surface-bg: rgba(30, 30, 30, 0.5);
+        --border-color: rgba(255, 255, 255, 0.18);
+        --shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+      }
+    </style>
+</head>
+<body class="font-display bg-background-light text-text-light dark:bg-background-dark dark:text-text-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<header class="fixed top-0 left-0 right-0 z-50 glassmorphism">
+<div class="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8 py-3">
+<div class="flex items-center gap-2">
+<svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+<h1 class="text-xl font-bold text-text-light dark:text-text-dark">MahalluConnect</h1>
+</div>
+<nav class="hidden lg:flex items-center gap-6 text-sm font-medium">
+<a class="text-text-secondary-light hover:text-primary dark:text-text-secondary-dark dark:hover:text-primary transition-colors" href="#">Governance</a>
+<a class="text-text-secondary-light hover:text-primary dark:text-text-secondary-dark dark:hover:text-primary transition-colors" href="#">Social Welfare</a>
+<a class="text-text-secondary-light hover:text-primary dark:text-text-secondary-dark dark:hover:text-primary transition-colors" href="#">Legal Guidance</a>
+<a class="text-text-secondary-light hover:text-primary dark:text-text-secondary-dark dark:hover:text-primary transition-colors" href="#">Financial Management</a>
+<a class="text-text-secondary-light hover:text-primary dark:text-text-secondary-dark dark:hover:text-primary transition-colors" href="#">Community Engagement</a>
+<a class="text-text-secondary-light hover:text-primary dark:text-text-secondary-dark dark:hover:text-primary transition-colors" href="#">Sufi Thareeqa</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="relative rounded-full p-2 text-text-secondary-light hover:bg-primary/20 dark:text-text-secondary-dark dark:hover:bg-primary/30 transition-colors">
+<span class="material-symbols-outlined"> notifications </span>
+</button>
+<div class="h-10 w-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCBMxTL3YCVazSUnGllJ3ojlrPAcM7285XhtWQaSeArf7yk6GntmlAJKPhHvL5larNrx9U9AlpKOHrsC1tW1MD2GxwpQdbM309gv4CT-TmNz3ZjxNL8ejAGo7IaKFgw7VyEy0M0Qah4ma5bpf30L7qkTzbVpbu7Ta0uJA5U0vvIGwZb5QKA-I7PBXML3GGn9s29XFDcP_G2tTySIEUIlarVnzTVA1q7rso4AGhJwiGYTZKv1dTTkyHPXLj41FmStWh6zQKUWKChV_5x");'></div>
+</div>
+</div>
+</header>
+<main class="pt-24">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10">
+<div class="mb-12 text-center">
+<h1 class="text-4xl font-bold tracking-tight text-text-light dark:text-text-dark sm:text-5xl">Career Guidance</h1>
+<p class="mt-4 text-lg text-text-secondary-light dark:text-text-secondary-dark">
+              Explore resources for career planning, entrepreneurship, and essential job skills tailored for youth.
+            </p>
+</div>
+<section class="mb-16">
+<h2 class="text-3xl font-bold mb-8 text-text-light dark:text-text-dark">Career Paths</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="glassmorphism rounded-xl p-6 flex flex-col items-center text-center group transition-all duration-300 hover:scale-105">
+<div class="w-16 h-16 rounded-lg bg-cover bg-center mb-4" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBl5KGoysqzv9ZWrFqhGHknonpf5jk8YFPBpqqUA97RtpFb7k9kQAF_ispGU-WJ2cjTnsIuBKbKZPJbaDQ_UI4hYJ6PsK3KznE6WTzviUTuBY34cyCwW8jhL21_9CkCvsdJuky91e8VUn0kNOseuu6PzqWWrBk6BFsnPnHjwydFFB6iurQT0-3p1juYtYegg60G2xb4RviWqo0qC5t1e9HQjhqMR_tRug6LnrhY8BHQIYRkF8O8w1U8MwrLr2jLNxGtcocCYt3iMTQ3");'></div>
+<h3 class="text-lg font-semibold text-text-light dark:text-text-dark">Technology</h3>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark mt-1">Explore tech careers</p>
+</div>
+<div class="glassmorphism rounded-xl p-6 flex flex-col items-center text-center group transition-all duration-300 hover:scale-105">
+<div class="w-16 h-16 rounded-lg bg-cover bg-center mb-4" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA1-fMR8DaWoE5-kVngZnOenpXHacRWN_KIyZ8ANQfrlIO1s3yJoH9Rx88kpfjiAtTztDgAfAEbXtK3AY3nv2vZYIqoFJ8H_pSqcQ7s2pcPkqUPRg11OKo5nOAStlKY2DEWfz5wGG3Gq3B1PuHpQFGfYl_1mhdkvInKR11DithjywnZxu_ISod97eKZRmYYNPOeQQaJGbZ2L_MFEcHKTi0yUh4rm9QG9BBspqQc9BzlPk6I4oxLqzKbnzCm5SmdsHrGiUh2rtwlB6fa");'></div>
+<h3 class="text-lg font-semibold text-text-light dark:text-text-dark">Healthcare</h3>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark mt-1">Explore healthcare careers</p>
+</div>
+<div class="glassmorphism rounded-xl p-6 flex flex-col items-center text-center group transition-all duration-300 hover:scale-105">
+<div class="w-16 h-16 rounded-lg bg-cover bg-center mb-4" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAc5BgV4TPT-nXQE2lwc8AF7A1Ou-YyXJBGtLouyOkHcCOtw6hFXs6xmIDrrLneJpFeYaqYYaB0mdugKyTB-dYdG9_ekkatXaJmkwK9bfO68vEXD5gjM0hixzIvWkX3rlHIfwU6LL6bmN-TtHAUOtihadrEcdfmZNhYF-mY1z_DVcapOyqD5Tnaf3wp45xMA-mlsBrNa0pQTUobnH_CN7MRoJuaR58bgenPjQoD3d3sGXTrFfh-cqx8f5hrG2zznFg1_jBVW_oODpNf");'></div>
+<h3 class="text-lg font-semibold text-text-light dark:text-text-dark">Education</h3>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark mt-1">Explore education careers</p>
+</div>
+<div class="glassmorphism rounded-xl p-6 flex flex-col items-center text-center group transition-all duration-300 hover:scale-105">
+<div class="w-16 h-16 rounded-lg bg-cover bg-center mb-4" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCluZhlTwyxyJlg0UDxi8efgzBbkFNhsLw0pNhtfIdv2m0VFq96cMoRhWYl2vWaKRpxB4Mjve1F5fSl4Tp11CUp9adlG11vlPPiCe5DtV02XwlRPb3oksS7HELnv7C0BDWg7eadsOqc10swtIWJMNUeI0ydqHpgYklxu9l4o8wmDeoTxwDQyJS94tid-Q9xTb657Pst0urqySWxU848RAKJblduOXWoqowy2zMfJ1cFXzVos9habsN6eUQasxgw9NIpNRt1STM_g-XT");'></div>
+<h3 class="text-lg font-semibold text-text-light dark:text-text-dark">Arts</h3>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark mt-1">Explore arts careers</p>
+</div>
+</div>
+</section>
+<section class="mb-16">
+<h2 class="text-3xl font-bold mb-8 text-text-light dark:text-text-dark">Skill Development Modules</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="glassmorphism rounded-xl overflow-hidden group">
+<div class="aspect-square w-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDvJgvizPycKGoyd6_vFCxYHl6J82K8Hs3E9a8ZIA5ttUPkzk3SBV0Nq_7sfkJrOQXqDjeO7tjp7e4G_kc88YtOC1RSjJ71xkHoUvAMakhTUsJnVpzY5X30pPEs7IhQbbw1lI_HVCeEqeVJc5f8CdkEbyj_7Cp2tEBWyAvTfs76rd2cRyzofQoypAR5CGV_zaV-RfqXME7ao_Hzj-9QrYkMwxreCK_WdLM3x451vD0fjJ9obO33akZePWc8k28YsyYKSGagaYa6K3Fg");'></div>
+<div class="p-6">
+<h3 class="text-lg font-semibold text-text-light dark:text-text-dark">Coding Basics</h3>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark mt-1">Learn the fundamentals of coding.</p>
+</div>
+</div>
+<div class="glassmorphism rounded-xl overflow-hidden group">
+<div class="aspect-square w-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCwBG_P1C0ov0KzwDu49bZFPhRO3fSg8JgksCGykwD4kEqAjbgJagpjO0Rt5cCRtvNU2RhHEjsLMrCTStG7XZA7iELSStpetnpX3cva9qYfFfU4PgBEMiV1_Cv50dwXUWCngCokJiL4wuArsPcIi_R1Ev48Wy-HLHTZ5PDsHKxRY9p9S5ebMaTNTWsN_jy8KypRdG35Bc4K4WUsFNMVJsyknYYwhDY6WVaz8P_pxdevoHodiscQL_LWvJjJ0oHqt1nd3thhvMjslSg3");'></div>
+<div class="p-6">
+<h3 class="text-lg font-semibold text-text-light dark:text-text-dark">Effective Communication</h3>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark mt-1">Improve your communication skills.</p>
+</div>
+</div>
+<div class="glassmorphism rounded-xl overflow-hidden group">
+<div class="aspect-square w-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAHnaE_KvIGWJDhW8lF5EZQiMF8pk5fX9Qwf1Q_Hzb7ERi5FE9W1UOTDPNfgHMm9wUNZYA5051NTlJOJIow9ZNGxNSwNiq3aMVy_tS8BGM72NslsgdMTfSCX7ceqoSRmqtx1psQmyEDmk5ALgm79QxBOAnWvoJ-Fshqwu2uJXlzDQmuSuPp9zgsMo7hmgb2tAYFWzD-6ctOwlZL4R8DL5QnjWMTmQFIZ1XFg_G-FLRtfQZx4F69BwvU9SqJkZeNI55mxL8xudoRIXzB");'></div>
+<div class="p-6">
+<h3 class="text-lg font-semibold text-text-light dark:text-text-dark">Financial Literacy</h3>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark mt-1">Understand personal finance.</p>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-3xl font-bold mb-8 text-text-light dark:text-text-dark">Job Listings &amp; Mentorship</h2>
+<div class="space-y-8">
+<div class="glassmorphism rounded-xl p-6 flex flex-col md:flex-row items-center gap-6">
+<div class="md:w-2/3">
+<span class="text-xs font-bold uppercase tracking-wider text-primary">Featured Job</span>
+<h3 class="text-xl font-bold mt-2 text-text-light dark:text-text-dark">Software Engineer Internship</h3>
+<p class="mt-2 text-text-secondary-light dark:text-text-secondary-dark">Tech Solutions Inc. is seeking a motivated intern to join our engineering team.</p>
+<button class="mt-4 inline-block bg-primary text-background-dark font-semibold px-6 py-2 rounded-lg hover:bg-primary/80 transition-colors">Apply Now</button>
+</div>
+<div class="md:w-1/3 w-full aspect-video rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCyFBiKb7IZKY-noh4Q4EUjfdiHW44-u3HCBlQNClqyiiU1xsTBtvlMTT9R4PUg-fX7zjKeUi9Fu7TAl4yDlFdHUsa36RbyUXfjsBtfJTVFApKW5_zKvzlpd913wx6WNi_eJCpBBhz7JwHHQQ2xuIUadQiYU2FAqMZZjCPUuaFVL-ikts9q8ru1lQj17Yk49g7wF-VinExA9ipt3rnO3gcG7h1XO3a0216A38mQ9bsPkEQbTlBw9Gh5nHgXkqYtkP9AvSCEgZt8omnB");'></div>
+</div>
+<div class="glassmorphism rounded-xl p-6 flex flex-col md:flex-row items-center gap-6">
+<div class="md:w-2/3">
+<span class="text-xs font-bold uppercase tracking-wider text-primary">Mentorship</span>
+<h3 class="text-xl font-bold mt-2 text-text-light dark:text-text-dark">Career Mentorship Program</h3>
+<p class="mt-2 text-text-secondary-light dark:text-text-secondary-dark">Connect with experienced professionals for guidance and support in your career journey.</p>
+<button class="mt-4 inline-block bg-primary text-background-dark font-semibold px-6 py-2 rounded-lg hover:bg-primary/80 transition-colors">Learn More</button>
+</div>
+<div class="md:w-1/3 w-full aspect-video rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC66n6ouTe6f0mAQmAmNi-wEzddfZWsUf1ZhuPzwlrPV_CVzFWwCI9aXS-2teQT5SjCrbrcIa8oUPDxqKnEbfzEwui3Y3lGWJ6uwA4qvaaVJwfgWGUMGba6oHzhRkYBPJp4Jlntr7dCkWbWxtRn5CIdyXOJ5fQ06qfez2vxPHdPn_BfucdHIXqetJvp6_EzKXgXACMTA9NN-o-lAAsQ4uU_EV39ihm4twjQGuf8lu5Rxkvi4qzytw23WsiGOZrzjBOAgkpPO3Zlg3Er");'></div>
+</div>
+</div>
+</section>
+</div>
+</main>
+</div>
+
+</body></html>
